@@ -1,0 +1,64 @@
+{
+  "datum": "2026-11-23",
+  "gruppen": {
+    "gaming-pcs": {
+      "systemtreff-ryzen-5-4500-rtx-3050": [
+        "847.90",
+        true,
+        "Laut Händler versandfertig in 10–12 Werktagen"
+      ],
+      "csl-sprint-5538-rx-9060": [
+        "848.85",
+        true,
+        "Laut Händler versandbereit in 3–5 Arbeitstagen"
+      ],
+      "systemtreff-ryzen-5-5500-rtx-5060": [
+        "979.80",
+        true,
+        "Laut Händler versandfertig in 10–12 Werktagen"
+      ],
+      "dubaro-ryzen-5-5600-rx-7600": [
+        "1118.90",
+        true,
+        "Laut Händler versandbereit in 3–5 Arbeitstagen"
+      ],
+      "systemtreff-ryzen-5-8400f-rtx-5060": [
+        "1344.80",
+        true,
+        "Laut Händler versandfertig in 10–12 Werktagen"
+      ],
+      "csl-sprint-5772-rtx-5070": [
+        "1488.85",
+        true,
+        "Laut Händler versandbereit in 3–5 Arbeitstagen"
+      ],
+      "csl-sprint-5546-rtx-5070": [
+        "1588.85",
+        true,
+        "Laut Händler versandbereit in 3–5 Arbeitstagen"
+      ],
+      "systemtreff-ryzen-7-5700x-rtx-5070": [
+        "1859.80",
+        true,
+        "Laut Händler versandfertig in 10–12 Werktagen"
+      ]
+    },
+    "pc-teile": {
+      "kingston-nv3-1tb": [
+        "154.89",
+        true,
+        "Laut Händler auf Lager beim Preischeck"
+      ],
+      "patriot-viper-venom-ddr5-32gb": [
+        "517.90",
+        true,
+        "Laut Händler auf Lager beim Preischeck"
+      ],
+      "sapphire-pulse-rx-9060-xt-16gb": [
+        "671.89",
+        true,
+        "Laut Händler auf Lager beim Preischeck"
+      ]
+    }
+  }
+}
