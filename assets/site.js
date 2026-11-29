@@ -75,9 +75,10 @@
     if (changed) {
       activeRoute = route;
       if (offline) setMetadata(route);
+      const navRoute = route.startsWith('/vergleiche/gaming-pcs/') ? '/gaming-pcs/' : route;
       navItems.forEach(item => {
         const base = item.dataset.route;
-        const matches = base === route || (base !== '/' && route.startsWith(base));
+        const matches = base === navRoute || (base !== '/' && navRoute.startsWith(base));
         item.classList.toggle('section-on', !!matches);
         item.removeAttribute('aria-current');
         if (matches) item.setAttribute('aria-current', base === route ? 'page' : 'location');
@@ -122,6 +123,41 @@
       const direction = select.value === 'price-down' ? -1 : 1;
       const cards = [...grid.children].sort((a,b) => direction * (Number(a.dataset.price) - Number(b.dataset.price)));
       grid.append(...cards);
+    });
+  }
+
+  for (const group of main.querySelectorAll('[data-vergleichsvorschau]')) {
+    const grid = group.querySelector('.cmp-hub-cards');
+    const defaults = [...grid.children];
+    const moreCards = group.querySelector('template').content.children;
+    const cards = new Map([...defaults, ...moreCards].map(card => [card.getAttribute('href'), card]));
+    const reset = group.querySelector('.cmp-preview-reset');
+    const status = group.querySelector('[role="status"]');
+    const options = new Map();
+
+    function choose(button) {
+      const card = options.get(button);
+      grid.replaceChildren(...(card ? [card] : defaults));
+      reset.hidden = !card;
+      options.forEach((_, option) => option.setAttribute('aria-pressed', String(option === button)));
+      status.textContent = card ? card.querySelector('h3').textContent : 'Die ursprüngliche Auswahl wird angezeigt.';
+    }
+    for (const link of group.querySelectorAll('.cmp-price-ranges a')) {
+      const card = cards.get(link.getAttribute('href'));
+      if (!card) continue;
+      const option = document.createElement('button');
+      option.type = 'button';
+      option.textContent = link.textContent;
+      option.setAttribute('aria-pressed', 'false');
+      option.setAttribute('aria-controls', grid.id);
+      options.set(option, card);
+      option.addEventListener('click', () => choose(option.getAttribute('aria-pressed') === 'true' ? null : option));
+      link.replaceWith(option);
+    }
+    reset.addEventListener('click', () => {
+      const active = group.querySelector('button[aria-pressed="true"]');
+      choose(null);
+      if (active) active.focus();
     });
   }
 

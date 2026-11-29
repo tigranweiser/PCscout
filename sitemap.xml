@@ -1,30 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pcscout.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://pcscout.com/</loc><lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/pc-teile/</loc>
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://pcscout.com/ratgeber/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://pcscout.com/ratgeber/</loc><lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/datenschutz/</loc>
   </url>
   <url>
     <loc>https://pcscout.com/gaming-pcs/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/impressum/</loc>
   </url>
   <url>
     <loc>https://pcscout.com/so-vergleichen-wir/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/gaming-pcs/ab-2000-euro/</loc>
@@ -72,7 +70,7 @@
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/nvidia-oder-amd-2026/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/ram-oder-ssd-aufruesten/</loc>
@@ -88,11 +86,10 @@
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/16-oder-32-gb-ram-2026/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://pcscout.com/ratgeber/nvidia-nach-ceo-ruecktritt-2026/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://pcscout.com/ratgeber/nvidia-nach-ceo-ruecktritt-2026/</loc><lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/ram-guenstig-kaufen-2026/</loc>
@@ -100,15 +97,14 @@
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/black-friday-pc-angebote-pruefen/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
-    <loc>https://pcscout.com/ratgeber/gta-6-pc-anforderungen-60-fps/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://pcscout.com/ratgeber/gta-6-pc-anforderungen-60-fps/</loc><lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/gaming-pc-weihnachten-2026/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://pcscout.com/ratgeber/grafikkarte-guenstig-kaufen-2026/</loc>
@@ -154,4 +150,32 @@
     <loc>https://pcscout.com/gaming-pcs/angebote/csl-sprint-5772-rtx-5070/</loc>
     <lastmod>2026-11-24</lastmod>
   </url>
+  <url><loc>https://pcscout.com/vergleiche/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-pcs/rtx-5060-oder-rtx-5070-fertig-pcs/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/cs2/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/fortnite/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/league-of-legends/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/vergleiche/gaming-maeuse/valorant/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://pcscout.com/ratgeber/geschenke-fuer-streamer/</loc></url>
+  <url><loc>https://pcscout.com/ratgeber/last-minute-geschenke-fuer-gamer/</loc></url>
+  <url><loc>https://pcscout.com/ratgeber/weihnachtsgeschenke-fuer-gamer/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/headsets/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/headsets/cs2/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/headsets/fortnite/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/headsets/valorant/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/mauspads/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/mauspads/mauspad-geheimtipps/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/monitore/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/monitore/cs2/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/monitore/fortnite/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/monitore/valorant/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/tastaturen/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/tastaturen/cs2/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/tastaturen/fortnite/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/tastaturen/valorant/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/webcams/</loc></url>
+  <url><loc>https://pcscout.com/vergleiche/webcams/beste-webcams-zum-streamen/</loc></url>
 </urlset>

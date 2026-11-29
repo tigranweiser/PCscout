@@ -1,47 +1,54 @@
-# PCScout veröffentlichen
+# PCScout auf GitHub Pages
 
-Diese Version enthält die vollständige Website mit 36 HTML-Seiten, darunter alle 13 Ratgeber. Die Suchmaschinensperre wurde aus allen Seiten entfernt. Ein Build oder eine Installation ist nicht erforderlich.
+Diese Website besteht aus fertigen HTML-Dateien. Die Startseite zeigt zuerst die Fertig-PCs der Woche, anschließend Vergleiche und Ratgeber. Unter `gaming-pcs/` stehen die PC-Budgetseiten und PC-Duelle. Der Reiter Vergleiche bündelt das Zubehör. Neue Kaufvergleiche stehen unter `vergleiche/<kategorie>/<thema>/`.
 
-## 1. Dateien hochladen
+## Das Update veröffentlichen
 
-Entpacke PCScout_Live.zip. Öffne dein PCScout-Repository auf GitHub und wähle **Add file → Upload files**. Ziehe alle entpackten Dateien und Ordner hinein und bestätige mit **Commit changes**.
+Entpacke das GitHub-Paket. Öffne dein Repository in GitHub Desktop auf dem Branch `main` und kopiere den entpackten Inhalt in den lokalen Repository-Ordner. Dort liegen dann `index.html`, `CNAME`, `.nojekyll` und die Ordner `assets`, `gaming-pcs`, `pc-teile`, `ratgeber`, `vergleiche` und `_pflege` nebeneinander. Übernimm die Änderungen mit **Commit to main** und **Push origin**. Die vorhandenen Einstellungen für GitHub Pages und die Domain gelten weiter.
 
-`index.html`, `assets`, `ratgeber`, `gaming-pcs` und `pc-teile` müssen direkt im Hauptverzeichnis liegen. Lade den Inhalt des entpackten Ordners hoch. Die ZIP selbst und die alte Datei PCScout_Vorschau.html sind keine Startseite.
+Für den Upload im Browser kannst du **Add file → Upload files** nutzen und die Dateien in mehreren Durchgängen in ihre jeweiligen Ordner hochladen. GitHub erlaubt im Browser höchstens 100 Dateien pro Upload. [GitHub-Dokumentation](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 
-## 2. Website einschalten
+Die einzelne HTML-Vorschau ist zum Öffnen auf deinem Rechner gedacht. Das ZIP enthält die aufrufbaren Seiten für Google und die lokalen Bilder, Schriften und Skripte.
 
-Gehe zu **Settings → Pages**. Wähle bei Source **Deploy from a branch**, dann deinen Hauptbranch (meist `main`) und **/(root)**. Klicke auf **Save**. Nach erfolgreicher Bereitstellung zeigt GitHub unter Pages den Link zur Website.
+## Einen Partnerlink oder ein Produktmerkmal ändern
 
-Die internen Links, Bilder und Schriften funktionieren auch unter einer GitHub-Projektadresse. Wenn schon eine eigene Domain eingerichtet ist, behalte diese Einstellung bei.
+Der Vergleich von fünf PCs mit RTX 5060 oder RTX 5070 verwendet die vorhandenen PC-Angebote. Die Gaming-Mäuse stehen in `_pflege/produkte/gaming-maeuse.json`. Suche den Modellnamen und ändere zum Beispiel den Eintrag `angebot.url`. Derselbe Datensatz speist Budgetvergleiche, Direktvergleiche und E-Sport-Artikel. `affiliate: true` kennzeichnet den Button für Leser und Suchmaschinen. Die Mäuse haben bewusst keinen laufend zu pflegenden Amazon-Preis.
 
-## 3. PCScout.com verbinden
+Tastaturen, Monitore, Headsets, Webcams, Mauspads und die Produkte aus den Geschenkeratgebern stehen gemeinsam in `_pflege/produkte/zubehoer.json`. Dort werden Kaufbutton, Produktfoto, Bildmaße und Bildquelle gepflegt. Die Artikeltexte stehen in `_pflege/redaktion/`. Ihre Metadaten liegen in `_pflege/vergleiche/<kategorie>/` oder `_pflege/ratgeber/`. Mit `@@bild:produkt-id@@` und `@@angebot:produkt-id@@` greifen Artikel auf dasselbe Produktfoto und denselben Kaufbutton zu.
 
-Als Hauptadresse für Google sind `https://pcscout.com/` und die dazugehörigen Unterseiten eingetragen. Damit die Website unter dieser Domain erreichbar wird, muss sie mit diesem Repository verbunden sein.
+Der FPS-Rechner gruppiert die Monitore aus der Artikelauswahl anhand der Zahl in `bildwiederholrate`. Wenn du einen Monitor ergänzt, trage dort seine Hertz-Zahl ein.
 
-Falls noch nicht eingerichtet: Unter **Settings → Pages → Custom domain** `pcscout.com` eintragen und speichern. GitHub legt dabei die Datei `CNAME` an. Beim Domainanbieter die A-Einträge für die Hauptdomain (`@`) auf diese vier GitHub-Pages-Adressen setzen:
+Um die Seiten nach einer Datenänderung zu erzeugen, führe im entpackten Projekt mit Python 3.9 oder neuer einen Befehl aus.
 
-- 185.199.108.153
-- 185.199.109.153
-- 185.199.110.153
-- 185.199.111.153
+```sh
+python3 _pflege/bauen.py
+```
 
-Für `www` einen CNAME auf die von GitHub angegebene Benutzer-Domain setzen (`BENUTZERNAME.github.io`, ohne Repository-Pfad). Bereits vorhandene widersprechende Website-A/AAAA-Einträge oder Weiterleitungen berücksichtigen; Mail-Einträge nicht verändern. Wenn GitHub die Domain und das Zertifikat bestätigt, **Enforce HTTPS** aktivieren.
+Unter Windows funktioniert bei installiertem Python auch `py _pflege/bauen.py`. Zusätzliche Pakete sind für den Aufbau nicht erforderlich. Lade nach dem Durchlauf die geänderten Daten und HTML-Dateien sowie die Sitemap zusammen hoch. Nur das fertige Paket zu veröffentlichen erfordert kein Python.
 
-Dieses Paket erzwingt die eigene Domain nicht vorzeitig: Es enthält keine voreingestellte CNAME-Datei. Wenn bereits eine CNAME-Datei im Repository liegt, bleibt sie beim Hochladen erhalten. Die github.io-Adresse eignet sich zur Vorschau; für den geplanten Google-Auftritt soll PCScout.com erreichbar sein.
+## PC- und Teileangebote pflegen
 
-## 4. Google die Website zeigen
+Die bestehenden Angebote stehen modellweise in `_pflege/angebote/gaming-pcs.json` und `pc-teile.json`. Der geprüfte Gesamtpreis in `preis_euro` hat zwei Nachkommastellen mit Punkt, etwa `"979.80"`. Übernimm bei einer Prüfung auch den Stand in `geprueft` und die Lieferangabe in `lieferinfo`. Beim erneuten Bauen erscheinen Preis, Link und Ausstattung auf der Detailseite und in den passenden Listen. Bei PCs folgt die Preisklasse automatisch dem Preis. Genau 1.000 Euro gehören zur ersten Klasse, genau 1.500 Euro zur zweiten und genau 2.000 Euro zur dritten.
 
-Sobald PCScout.com erreichbar ist, die Domain in der Google Search Console bestätigen und `https://pcscout.com/sitemap.xml` einreichen. Alle Inhalte und Links stehen direkt im HTML. Google entscheidet selbst über Aufnahme und Platzierung; der Upload allein garantiert keine Rankings.
+Für ein neues Modell kopierst du einen passenden Datensatz und vergibst einen neuen URL-Namen als Schlüssel. Trage eigene Angaben zu Ausstattung, Eignung, Kompromissen und Quellen ein. Auf der Detailseite erscheinen die Absätze aus `einordnung`. In den PC-Karten bis 1.500 € stehen zusätzlich die Texte `passt` und `abwägen`. Der Aufbau erzeugt die Angebotsseite und nimmt sie in die Sitemap auf. Für ausverkaufte Angebote setzt du `aktiv` auf `false`. Die frühere Adresse bleibt mit den Modellinformationen erreichbar. Eine Auswahl für die Startseite trägst du in `angebote/wochenansicht.json` ein.
 
-## Später aktualisieren
+Ausformulierte Einschätzungen können sich erübrigen, wenn ein anderes Gerät dazukommt. Die Redaktion hat die ursprünglichen Preisbeispiele deshalb mit ihrem damaligen Angebotsstand verknüpft. Weichen die Angebote davon ab, kennzeichnet der Aufbau diese Einordnungen mit ihrem Bezugsdatum. Der dokumentierte Stand in `angebote/redaktionsstand.json` gehört zu diesen Texten. Aktualisiere ihn erst, wenn du auch die zugehörigen Einordnungen wirklich geprüft hast.
 
-Die Preise und Prüfstände sind aus deiner zuletzt freigegebenen Version übernommen. Änderungen am sichtbaren Preis auch in zugehörigen Übersichten und strukturierten Angebotsdaten nachziehen. Für neue Affiliate-Links die Kennzeichnung beim Link und passende `rel="sponsored"`-Attribute ergänzen.
+## Einen Vergleich veröffentlichen
 
-Die Datei .nojekyll gehört zum Paket. Bilder und Schriftdateien werden lokal mitgeliefert. Unter assets/fonts liegt die Lizenz der Schrift. Im öffentlichen Menü erscheinen keine Projektanleitungen.
+1. Ergänze die beteiligten Modelle in der Produktdatei der Kategorie. Ein Produkt kann in beliebig vielen Vergleichen vorkommen. Eintrag, Bild und Händlerlink werden über seine ID wiederverwendet.
+2. Kopiere eine passende JSON-Datei aus `_pflege/vergleiche/gaming-maeuse/` in `_pflege/vergleiche/<kategorie>/`. Der Dateiname bildet die dauerhafte URL. Setze `typ` auf `direkt` für zwei Produkte, `top5` für fünf oder `budget` für eine Preisauswahl. Die Reihenfolge in `auswahl` ist die sichtbare Reihenfolge.
+3. Formuliere Seitentitel, Beschreibung, Einleitung und Kaufempfehlungen für genau diese Entscheidung. Trage Merkmale der Produkte in der Produktdatei ein. Der Artikel enthält das Urteil und die Begründung pro Modell. In `abschnitte` und `fragen` kannst du Schwerpunkte frei setzen. `finder` ist ein optionaler Zusatz für den bestehenden Drei-Mäuse-Vergleich. Bei einer Kopie für ein anderes Thema lässt du das Feld weg. Als Abbildung ist ein eigenes Titelbild möglich. Ohne eigenes Titelbild nutzt die Vorlage die Abbildungen der ausgewählten Produkte. Für einen visuellen Größenvergleich mit vorbereiteten Mäusen setzt du im Artikel `groessenvergleich` auf `true`. Maße in Millimetern, Draufsicht und Kontur kommen aus dem gemeinsamen Produktkatalog. Die Fotos in `bild` nutzt die Redaktion für die Einzelporträts. Für Übersichtskarten mit eigenem Bild hinterlegst du im Artikel `bild.karte` mit Pfad, Breite und Höhe.
+4. Verlinke in `weiter` einen passenden anderen Vergleich. Ergänze im thematisch passenden Ratgeber einen normalen HTML-Link, wenn dort die nächste Kaufentscheidung ansteht. Erzeuge die Seiten mit dem Befehl oben.
 
-## Offizielle Hilfen
+## Die vier E-Sport-Vergleiche pflegen
 
-- GitHub Pages aktivieren: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-- Eigene Domain: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
-- HTTPS: https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https
-- Google Search Console und Sitemap: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+Unter `_pflege/vergleiche/gaming-maeuse/` liegen `fortnite.json`, `cs2.json`, `valorant.json` und `league-of-legends.json`. Pro Spiel stehen in `esport.gesamt` die Größe der Stichprobe und in `auswahl` die Spielerzahl pro Modell sowie die zugehörigen Profile. Der Aufbau berechnet die Prozentwerte und vergibt bei gleichen Zahlen denselben Platz. Überprüfe bei einer neuen Erhebung die Modellreihenfolge, die Beschreibungen und den Datenstand. Sondermodelle und Budgettipps lassen sich im Größenvergleich auswählen.
+
+## Eine weitere Kategorie hinzufügen
+
+Die Kategorien stehen in `_pflege/kategorien.json`. Der Filter der Vergleichsübersicht übernimmt ihre Reihenfolge. Über `filtername` kannst du einen kürzeren Namen wie „Mäuse“ anzeigen. Eine neue Kategorie erscheint mit ihrem ersten Vergleich im Filter und bekommt dann auch ihre eigene öffentliche Seite. Lege dafür einen Katalog unter `_pflege/produkte/` oder über `katalog` einen Verweis auf vorhandene Daten an. Die Gaming-PCs verwenden `angebote/gaming-pcs.json` und ihre bestehende Kategorieseite. Ab dem 17. Vergleich verteilt der Aufbau die Beiträge auf mehrere verlinkte Kategorieseiten.
+
+Für die Budgetzeile einer Zubehörkategorie trägst du unter `budgetlinks` den Dateinamen des gewünschten Vergleichs ohne `.json` und die Beschriftung ein. Bei Mäusen führt „Bis 50 €“ so zum Vergleich der drei kabellosen Modelle. Die Übersicht zeigt zunächst zwei Vergleiche je Kategorie. Mit der Budget- oder Spielauswahl lässt sich die passende Karte einblenden. Auf der Kategorieseite führen diese Links direkt zu den Artikeln. Die Reihenfolge der Einträge bestimmt die Reihenfolge der Links.
+
+Jeder öffentliche Vergleich erhält einen eigenen Titel, eine Beschreibung, eine Canonical-Adresse, strukturierte Daten und einen Sitemap-Eintrag. Dasselbe Modellpaar in umgekehrter Reihenfolge wird beim Bauen erkannt. Die vorhandenen Gaming-PC-Budgetseiten bleiben die Ziele für kaufnahe Suchanfragen dieser Preisklassen.
