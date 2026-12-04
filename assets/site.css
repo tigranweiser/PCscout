@@ -13,7 +13,7 @@ h1,h2,h3,p,figure,ol,ul{margin:0}
 h1,h2,h3{line-height:1.055;letter-spacing:-.054em}
 img{max-width:100%;display:block}
 .icon{width:1.15em;height:1.15em;flex:none;vertical-align:middle}
-.wrap{width:min(var(--max),calc(100% - clamp(44px,9.2vw,152px)));margin-inline:auto}
+.wrap{width:min(var(--max),calc(100% - clamp(44px,9.2vw,152px)));margin-left:auto;margin-right:auto;margin-inline:auto}
 .skip,.sr{position:absolute;overflow:hidden;white-space:nowrap;width:1px;height:1px;clip:rect(0,0,0,0)}
 .skip:focus{z-index:10;top:5px;left:5px;width:auto;height:auto;clip:auto;background:#fff;color:#111;padding:12px}
 .mast{background:#f9faf7;border-bottom:1px solid #dbded7;position:relative;z-index:5}
@@ -190,7 +190,10 @@ select{max-width:100%;color:var(--ink);background:#fff;border:1px solid var(--ru
   --bar: 69px;
 }
 html { scroll-behavior: auto; scroll-padding-top: calc(var(--bar) + 12px); }
-body { overflow-wrap: break-word; }
+body { overflow-wrap: normal; word-break: normal; }
+:lang(de):is(h1, h2, h3, h4, h5, h6, p, dd, dt, li, figcaption, summary) {
+  -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3;
+}
 .wrap { width: min(var(--max), calc(100% - clamp(44px, 10vw, 160px))); }
 .mast { position: sticky; top: 0; z-index: 20; background: #0d1011; color: #fafcf8; border-bottom: 1px solid #ffffff22; }
 .mast-inner { height: var(--bar); }
@@ -326,9 +329,9 @@ a:hover .guide-more .icon, a.text-link:hover .icon { transform:translateX(3px); 
 .shop { background: #202823; }
 footer { background: #101414; }
 .offline-view { display: none; min-width: 0; }
-.startseite { display: block; }
-.offline-view:target { display: block; }
-main:has(.offline-view:target,.offline-view :target) > .startseite:not(:target):not(:has(:target)) { display: none; }
+.offline-default, .offline-view:target, .js .offline-view:not([hidden]) { display: block; }
+.offline-view:target ~ .offline-default { display: none; }
+main:has(.offline-view:target,.offline-view :target) > .offline-default:not(:target):not(:has(:target)) { display: none; }
 .offline-view:has(:target) { display: block; }
 .js [data-js-only] { display: flex; }
 html:not(.js) [data-js-only] { display: none; }
@@ -409,14 +412,18 @@ html:not(.js) [data-js-only] { display: none; }
   *,*::before,*::after { animation-duration: 0s !important; transition-duration: 0s !important; }
 }
 
-html:not(.js) body[data-offline]:not(:has(.offline-view:target, .offline-view :target)) .main-nav a[data-route="/"],
-html:not(.js) body[data-offline]:has(.startseite:target) .main-nav a[data-route="/"],
+html:not(.js) body[data-offline]:not(:has(.offline-view:target, .offline-view :target)) .main-nav a[data-preview-default],
+html:not(.js) body[data-offline]:has([data-page="/"]:target, [data-page="/"] :target) .main-nav a[data-route="/"],
+html:not(.js) body[data-offline]:has([data-page^="/vergleiche/"]:not([data-page^="/vergleiche/gaming-pcs/"]):target, [data-page^="/vergleiche/"]:not([data-page^="/vergleiche/gaming-pcs/"]) :target) .main-nav a[data-route="/vergleiche/"],
+html:not(.js) body[data-offline]:has([data-page^="/vergleiche/gaming-pcs/"]:target, [data-page^="/vergleiche/gaming-pcs/"] :target) .main-nav a[data-route="/gaming-pcs/"],
 html:not(.js) body[data-offline]:has([data-page^="/gaming-pcs/"]:target,[data-page^="/gaming-pcs/"] :target) .main-nav a[data-route="/gaming-pcs/"],
 html:not(.js) body[data-offline]:has([data-page^="/pc-teile/"]:target,[data-page^="/pc-teile/"] :target) .main-nav a[data-route="/pc-teile/"],
 html:not(.js) body[data-offline]:has([data-page^="/ratgeber/"]:target,[data-page^="/ratgeber/"] :target) .main-nav a[data-route="/ratgeber/"] { background: #282d2c; color: white; }
 @media (max-width: 680px) {
   html:not(.js) { --bar: 100px; }
   html:not(.js) .mast-inner { min-height: 62px; }
+  .mast .main-nav { min-width: 0; gap: 0; justify-content: space-between; }
+  .mast .main-nav a { min-height: 44px; padding: 6px clamp(2px, .7vw, 5px); }
 }
 @media (max-width: 375px) {
   .hero h1 { font-size: clamp(37px,12vw,45px); }
@@ -434,7 +441,6 @@ html:not(.js) body[data-offline]:has([data-page^="/ratgeber/"]:target,[data-page
 /* Readable subheadings for the expanded buying guides. */
 .article-page .prose h3{font-size:20px;font-weight:650;line-height:1.35;margin:25px 0 10px}
 .article-page .prose a:not(.btn){text-decoration:underline;text-underline-offset:3px}
-.article-page .prose p{overflow-wrap:break-word}
 @media(max-width:680px){.article-page .prose h3{font-size:18px}}
 
 /* Focused additions for the offer comparisons. */
