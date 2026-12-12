@@ -1,5 +1,6 @@
 """PCScout-Redaktion: lokale Daten in fertige statische Vergleichsseiten übersetzen."""
 from html import escape
+from hashlib import sha256
 from pathlib import Path
 from string import Template
 from urllib.parse import urlsplit
@@ -73,6 +74,12 @@ def atomic_write(path, value):
         os.replace(temp, path)
     finally:
         Path(temp).unlink(missing_ok=True)
+
+
+def mit_assetversion(html, versionen):
+    # Nach einem Update laden Browser genau die zum HTML gehörenden Styles und Skripte.
+    verweis = r'\b((?:href|src)="(?:\.\.?/)*/*assets/([\w.-]+\.(?:css|js)))(?:\?v=[0-9a-f]+)?"'
+    return re.sub(verweis, lambda m: f'{m[1]}?v={versionen[m[2]]}"', html)
 
 
 def daten():
@@ -177,44 +184,65 @@ def auswahlnavigation(gruppen, name):
     return ''.join(ausgabe)
 
 
-def kategoriefilter(kategorien):
-    auswahl = []
-    for slug, cfg in [('alle', {'name': 'Alle'}), *kategorien.items()]:
+def rubrikenleiste(kategorien, aktiv=None, seite=1):
+    links = []
+    sprungziele = []
+    aktuelle_rubrik = 'Alle Kategorien'
+    for slug, cfg in [(None, {'name': 'Alle'}), *kategorien.items()]:
         name = cfg.get('filtername', cfg['name'])
-        checked = ' checked' if slug == 'alle' else ''
-        foto = cfg.get('filterbild')
-        motiv = (f'<img src="{Q(foto)}" alt="" width="144" height="74" decoding="async">'
-                 if foto else '<i class="cmp-all-mark" aria-hidden="true"></i>')
-        auswahl.append(f'<label class="cmp-category-choice"><input type="radio" name="vergleichskategorie" '
-                       f'value="{slug}"{checked}><span class="cmp-cat-face">{motiv}<b>{Q(name)}</b></span></label>')
-    return ('<fieldset class="cmp-category-filter"><legend>Produktkategorie</legend>'
-            '<div class="cmp-category-options">' + ''.join(auswahl) + '</div></fieldset>')
+        ziel = kategorie_pfad(slug, bestand=cfg.get('bestandsseite')) if slug else HUB
+        status = ''
+        if slug == aktiv:
+            status = ' aria-current="page"' if seite == 1 else ' aria-current="location"'
+            if slug:
+                aktuelle_rubrik = name
+        bild_url = cfg.get('filterbild')
+        bild = f'<img src="{Q(bild_url)}" alt="" width="58" height="36" decoding="async">' if bild_url else ''
+        # Alte Sprunglinks erreichen die Auswahl auch bei geschlossenem Mobilmenü.
+        if slug and aktiv is None:
+            sprungziele.extend(f'<span class="cmp-bookmark" id="{prefix}-{slug}" aria-hidden="true"></span>'
+                               for prefix in ('gruppe', 'karten'))
+        links.append(f'<li><a href="{Q(ziel)}"{status}>{bild}<span>{Q(name)}</span></a></li>')
+    auswahl = ''.join(links)
+    return ('<nav class="cmp-rubrics" aria-label="Vergleichskategorien">' + ''.join(sprungziele)
+            + f'<ul class="cmp-rubrics-wide" role="list">{auswahl}</ul><details>'
+            f'<summary><span>Kategorie</span><strong>{Q(aktuelle_rubrik)}</strong></summary>'
+            f'<ul role="list">{auswahl}</ul></details></nav>')
 
 
-def filterstil(kategorien):
-    # Native Optionen funktionieren auch in der eigenständigen Vorschau ohne JavaScript.
-    rules = [f'.cmp-directory:has(input[value="{slug}"]:checked) > [data-kategorie="{slug}"] '
-             '{ display: block; }' for slug in kategorien]
-    return '<style data-kategoriefilter>\n' + '\n'.join(rules) + '\n</style>\n'
+def redaktionskopf(titel, einleitung, kategorien, aktiv=None, seite=1):
+    return (f'<div class="wrap cmp-journal"><header class="cmp-journal-head"><h1>{Q(titel)}</h1>'
+            f'<p>{Q(einleitung)}</p></header>' + rubrikenleiste(kategorien, aktiv, seite))
 
 
-def vergleichsgruppe(slug, cfg, items, katalog, gruppen):
-    name = Q(cfg.get('filtername', cfg['name']))
-    title = f'<h2 id="gruppe-{slug}">{name}</h2>'
-    section = f'<section class="cmp-hub-group" data-kategorie="{slug}" aria-labelledby="gruppe-{slug}"'
-    ziel = kategorie_pfad(slug, bestand=cfg.get('bestandsseite'))
-    if items and cfg.get('bestandsseite'):
-        ziel += '#produktvergleiche'
-    group_link = f'<a href="{Q(ziel)}">{Q(cfg.get("linktext", "Zur Kategorie"))}</a>'
-    head = f'<div class="cmp-section-head">{title}{group_link}</div>'
-    vorschlaege = ''.join(karte(item, katalog, HUB) for item in items[:2])
-    filterziele = {ziel for _, links in gruppen for ziel, _ in links}
-    weitere = ''.join(karte(item, katalog, HUB) for item in items[2:] if item['route'] in filterziele)
-    return (section + ' data-vergleichsvorschau>' + head + auswahlnavigation(gruppen, cfg['name'])
-            + '<button type="button" class="cmp-preview-reset" hidden>Auswahl zurücksetzen</button>'
-            + '<span class="sr-only" role="status"></span>'
-            + f'<div class="cmp-collection cmp-hub-cards" id="karten-{slug}">{vorschlaege}</div>'
-            + f'<template>{weitere}</template></section>')
+def beitragsvorschau(item, katalog, route, rubrik='', aufmacher=False):
+    klasse = 'cmp-story cmp-story-lead' if aufmacher else 'cmp-story'
+    titel = item.get('aufmachertitel', item['kurztitel']) if rubrik else item['kurztitel']
+    foto = hero_bild(item, katalog, route, eager=aufmacher, card=True)
+    label = f'<span class="cmp-story-rubric">{Q(rubrik)}</span>' if rubrik else ''
+    weiterlesen = '<span class="cmp-story-read">Zum Vergleich <span aria-hidden="true">→</span></span>' if aufmacher else ''
+    return (f'<article class="{klasse}"><div class="cmp-story-photo">{foto}</div>'
+            f'<div class="cmp-story-text">{label}<h2><a href="{Q(item["route"])}">{Q(titel)}</a></h2>'
+            f'<p>{Q(item["teaser"])}</p>{weiterlesen}</div></article>')
+
+
+def beitragszeile(item, katalog, rubrik):
+    cover = item.get('bild', {})
+    # Für kleine Vorschaubilder das Produktfoto ohne eingeblendete Bildunterschrift verwenden.
+    motiv = cover.get('artikel', cover)
+    foto = motiv.get('klein') or motiv.get('src') or katalog[item['auswahl'][0]['produkt']]['bild']
+    return (f'<li><a class="cmp-list-link" href="{Q(item["route"])}">'
+            f'<img src="{Q(foto)}" alt="" width="128" height="72" loading="lazy" decoding="async">'
+            f'<div><span class="cmp-story-rubric">{Q(rubrik)}</span>'
+            f'<h2>{Q(item["kurztitel"])}</h2></div></a></li>')
+
+
+def themenwahl(gruppen, name):
+    if not gruppen:
+        return ''
+    themen = ' oder '.join(titel.removeprefix('Nach ') for titel, _ in gruppen)
+    return (f'<details class="cmp-topics"><summary>{Q(themen)} wählen</summary>'
+            + '<div>' + auswahlnavigation(gruppen, name) + '</div></details>')
 
 
 def button(product, linktext=None):
@@ -225,12 +253,18 @@ def button(product, linktext=None):
     rel = ' rel="sponsored nofollow noopener"' if sponsored else ''
     marker = '<small>Werbelink</small>' if sponsored else ''
     if a.get('suche'):
-        return (f'<div class="mouse-buy"><a class="btn btn-lime" href="{Q(a["url"])}"{rel} '
-                f'aria-label="{Q(product["name"])} bei Amazon suchen">Modell bei Amazon suchen</a>{marker}</div>')
-    aria = f'Aktuellen Preis für {product["kurz"]} bei {a["shop"]} prüfen'
-    text = linktext or f'Aktuellen Preis bei {a["shop"]} prüfen'
-    return (f'<div class="mouse-buy"><a class="btn btn-lime" href="{Q(a["url"])}"{rel} aria-label="{Q(aria)}">'
-            f'{Q(text)}</a>{marker}</div>')
+        aria = f'{product["name"]} bei Amazon suchen'
+        text = 'Modell bei Amazon suchen'
+    elif product.get("asin") and a["shop"] == "Amazon":
+        text = "Preis prüfen"
+        aria = f'Preis prüfen – {product["kurz"]} bei Amazon'
+    else:
+        aria = f'Aktuellen Preis für {product["kurz"]} bei {a["shop"]} prüfen'
+        text = linktext or f'Aktuellen Preis bei {a["shop"]} prüfen'
+    return (f'<div class="mouse-buy"><a class="btn btn-shop" href="{Q(a["url"])}"{rel} aria-label="{Q(aria)}">'
+            f'<span>{Q(text)}</span><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" '
+            'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+            f'<path d="M6 18 18 6M6 6h12v12"/></svg></a>{marker}</div>')
 
 
 def modellkarte(pick, p, ausstattung, detail=None):
@@ -320,7 +354,8 @@ def artikel_inhalt(item, cat, katalog):
     for p in modelle:
         source = dict(p['quelle'], url=p['quelle'].get('url', p['angebot']['url']))
         if cat.get('detailbasis'):
-            source['titel'] = p['kurz'] + ' bei ' + p['angebot']['shop']
+            source['titel'] = p['kurz'] + ' – technische Daten'
+            source['url'] = cat['detailbasis'] + p['anker'] + '/' 
         sources.append(source)
     links = ''.join(f'<li><a href="{Q(s["url"])}">{Q(s["titel"])}</a></li>' for s in sources)
     out.append(f'<section class="mouse-sources"><h2>So vergleichen wir</h2><p>{Q(item["methode"])}</p><ul>{links}</ul></section>')
@@ -377,7 +412,12 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
         ogtyp='article' if item else 'website',ogbild=ORIGIN+ogbild,schema=schema,route=route,
         navstate='page' if route==HUB else 'location',brot='<div class="wrap"><nav class="bread" aria-label="Brotkrumennavigation"><ol class="cmp-crumbs">'+bread+'</ol></nav></div>',
         inhalt=inhalt,skript=script,seitenstil=seitenstil)
-    if route.startswith('/vergleiche/gaming-pcs/'):
+    if route.startswith(('/gaming-pcs/', '/pc-teile/')):
+        base = '/' + route.split('/')[1] + '/'
+        status = 'page' if route == base else 'location'
+        text = text.replace('data-route="/vergleiche/" aria-current="location"', 'data-route="/vergleiche/"')
+        text = text.replace(f'data-route="{base}">', f'data-route="{base}" aria-current="{status}">', 1)
+    elif route.startswith('/vergleiche/gaming-pcs/'):
         text = text.replace('data-route="/vergleiche/" aria-current="location"', 'data-route="/vergleiche/"')
         text = text.replace('data-route="/gaming-pcs/">Fertig-PCs', 'data-route="/gaming-pcs/" aria-current="location">Fertig-PCs')
     elif route.startswith(redaktion.RATGEBER):
@@ -427,21 +467,35 @@ def bauen():
     start = lesen('start.json')
     highlights = [articles[route] for route in start['vergleiche'][:2]]
     pages = {}
-    legacy = produktseiten(SITE,lesen,lokal,layout,ORIGIN)
+    legacy = produktseiten(SITE,lesen,lokal,layout,ORIGIN,button)
     startcrumb = [('Startseite','/'),('Vergleiche',HUB)]
     intro = 'Welches Zubehör passt zu dir? Vergleiche Modelle nach Form, Ausstattung und Preisrahmen.'
     aktive_kategorien = {cat: cfg for cat, cfg in cats.items() if cat in products}
     zubehoer = {cat: cfg for cat, cfg in aktive_kategorien.items() if cfg.get('vergleichsuebersicht', True)}
-    overview = [index_kopf('Zubehör im Vergleich', intro), '<div class="cmp-directory">']
-    if len(zubehoer) > 1:
-        overview.append(kategoriefilter(zubehoer))
+    nach_kategorie = {}
+    for item in sorted(articles.values(), key=lambda it: (it.get('reihenfolge',99), it['kurztitel'].casefold())):
+        nach_kategorie.setdefault(item['kategorie'], []).append(item)
+    zubehoer_artikel = {it['route']: it for cat in zubehoer for it in nach_kategorie[cat]}
+    prioritaet = start.get('zubehoer_auswahl', start['vergleiche'])
+    auswahl = [zubehoer_artikel[r] for r in dict.fromkeys([*prioritaet, *zubehoer_artikel]) if r in zubehoer_artikel]
+    overview = redaktionskopf('Zubehör im Vergleich', intro, zubehoer)
+    if auswahl:
+        aufmacher = auswahl[0]
+        cat = aufmacher['kategorie']
+        overview += '<section class="cmp-stories" aria-label="Alle Zubehörvergleiche">'
+        overview += beitragsvorschau(aufmacher, products[cat], HUB, zubehoer[cat]['name'], aufmacher=True)
+        if len(auswahl) > 1:
+            zeilen = []
+            for item in auswahl[1:]:
+                cat = item['kategorie']
+                rubrik = zubehoer[cat].get('filtername', zubehoer[cat]['name'])
+                zeilen.append(beitragszeile(item, products[cat], rubrik))
+            overview += '<ul class="cmp-story-list" role="list">' + ''.join(zeilen) + '</ul>'
+        overview += '</section>'
+    overview += '</div>'
     for cat, cfg in aktive_kategorien.items():
-        items = [item for item in articles.values() if item['kategorie']==cat]
-        items.sort(key=lambda x:(x.get('reihenfolge',99),x['kurztitel'].casefold()))
+        items = nach_kategorie[cat]
         gruppen = auswahlgruppen(cat, cfg, items)
-        preislinks = auswahlnavigation(gruppen, cfg['name'])
-        if cat in zubehoer:
-            overview.append(vergleichsgruppe(cat, cfg, items, products[cat], gruppen))
         if not items:
             continue
         bestand = cfg.get('bestandsseite')
@@ -456,8 +510,6 @@ def bauen():
             crumbs = list(catcrumb)
             if n>1:
                 crumbs.append((f'Seite {n}',route))
-            contents = (index_kopf(cfg['h1']+suffix,desc)+preislinks+'<h2 class="sr-only">Vergleiche zur Auswahl</h2><div class="cmp-collection">'
-                        +''.join(karte(it,products[cat],route) for it in segment)+'</div>'+seitennavi(cat,n,total,bestand)+'</div>')
             first = segment[0]
             share = first.get('bild',{}).get('src',products[cat][first['auswahl'][0]['produkt']]['bild'])
             if bestand and n == 1:
@@ -471,6 +523,17 @@ def bauen():
                            +grid+'</div>'+seitennavi(cat,n,total,bestand)+'</section>')
                 legacy[bestand] = old.split(slot_start)[0]+slot_start+lokal(section,route)+end+old.split(end)[1]
                 continue
+            if cat in zubehoer:
+                kopf = redaktionskopf(cfg['h1']+suffix, desc, zubehoer, cat, n)
+                artikelwahl = ''.join(beitragsvorschau(it, products[cat], route, aufmacher=len(items) == 1)
+                                      for it in segment)
+                contents = (kopf + themenwahl(gruppen, cfg['name'])
+                            + f'<section class="cmp-stories" aria-label="Vergleiche">{artikelwahl}</section>')
+            else:
+                contents = (index_kopf(cfg['h1']+suffix, desc) + auswahlnavigation(gruppen, cfg['name'])
+                            + '<h2 class="sr-only">Vergleiche zur Auswahl</h2><div class="cmp-collection">'
+                            + ''.join(karte(it, products[cat], route) for it in segment) + '</div>')
+            contents += seitennavi(cat, n, total, bestand) + '</div>'
             pages[route] = layout(route,cfg['titel']+suffix,desc,crumbs,contents,share,
                                   liste=[(it['kurztitel'],ORIGIN+it['route']) for it in segment])
         for item in items:
@@ -481,8 +544,12 @@ def bauen():
             share = item.get('bild',{}).get('src',models[0]['bild'])
             pages[route] = layout(route,item['titel'],item['beschreibung'],crumbs,artikel_inhalt(item,cfg,catalog),share,
                                   item=item,liste=[(p['name'],ORIGIN+route+'#'+p['anker']) for p in models])
-    pages[HUB] = layout(HUB,'Zubehör im Vergleich',intro,startcrumb,
-                        ''.join(overview)+'</div></div>', highlights[0]['bild']['src'], seitenstil=filterstil(zubehoer) if len(zubehoer) > 1 else '')
+    titelbeitrag = auswahl[0] if auswahl else highlights[0]
+    titelbild = (titelbeitrag.get('bild', {}).get('src')
+                 or products[titelbeitrag['kategorie']][titelbeitrag['auswahl'][0]['produkt']]['bild'])
+    hub_liste = [(it.get('aufmachertitel', it['kurztitel']) if i == 0 else it['kurztitel'], ORIGIN+it['route'])
+                 for i, it in enumerate(auswahl)]
+    pages[HUB] = layout(HUB,'Zubehör im Vergleich',intro,startcrumb,overview,titelbild,liste=hub_liste)
     ratgeber = sorted(redaktion.ratgeber_daten(lesen, check_slug), key=lambda item: item['reihenfolge'])
     if ratgeber:
         katalog = lesen('produkte/zubehoer.json')
@@ -504,9 +571,12 @@ def bauen():
         raise ValueError('Vergleichsbereich in index.html fehlt.')
     home = home.split(begin)[0] + begin + '\n' + lokal(home_section,'/') + '\n' + end + home.split(end)[1]
     xml = sitemap(set(pages) | set(legacy))
-    for route, output in {**legacy, **pages}.items():
-        atomic_write(pfad(route),output)
-    atomic_write(pfad('/'),home)
+    dateien = {pfad(route): output for route, output in {**legacy, **pages, '/': home}.items()}
+    versionen = {datei.name: sha256(datei.read_bytes()).hexdigest()[:12]
+                 for datei in (SITE/'assets').iterdir() if datei.suffix in ('.css', '.js')}
+    for datei in set(dateien).union(SITE.rglob('index.html'), [SITE/'404.html']):
+        output = dateien[datei] if datei in dateien else datei.read_text(encoding='utf-8')
+        atomic_write(datei, mit_assetversion(output, versionen))
     atomic_write(SITE/'sitemap.xml',xml)
     print(f'{len(articles)} redaktionelle Vergleiche und {len(ratgeber)} neue Ratgeber.')
 

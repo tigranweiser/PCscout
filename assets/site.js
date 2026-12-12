@@ -123,8 +123,10 @@
     if (!grid) continue;
     select.closest('label').hidden = false;
     select.addEventListener('change', () => {
-      const direction = select.value === 'price-down' ? -1 : 1;
-      const cards = [...grid.children].sort((a,b) => direction * (Number(a.dataset.price) - Number(b.dataset.price)));
+      const direction = select.value === 'za' ? -1 : 1;
+      const cards = [...grid.children].sort((a,b) => select.value === 'standard'
+        ? Number(a.dataset.rank) - Number(b.dataset.rank)
+        : direction * a.dataset.model.localeCompare(b.dataset.model, 'de', {numeric: true}));
       grid.append(...cards);
     });
   }

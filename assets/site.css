@@ -612,3 +612,132 @@ html:not(.js) body[data-offline]:has([data-page^="/ratgeber/"]:target,[data-page
   .mag-grid:not(.is-filtered) > .featured-guide .guide-text { grid-area: 2 / 1; padding: 18px 23px 26px; }
   .mag-grid:not(.is-filtered) > .featured-guide h2 { font-size: clamp(1.8rem, 7.25vw, 2.35rem); line-height: 1.08; }
 }
+
+/* Die Auswahl und die Zielseite verwenden dieselben Hardware-Abbildungen. */
+.catalog-card { display: flex; flex-direction: column; min-width: 0; }
+.catalog-card .card-main { flex: 1 1 auto; height: auto; }
+.catalog-card .card-photo, .catalog-detail .product-figure {
+  background: #e9edf0; overflow: hidden;
+}
+.catalog-card .card-photo img, .catalog-detail .product-figure img {
+  filter: none; mix-blend-mode: darken; object-fit: contain;
+}
+.catalog-card .card-photo { height: clamp(210px, 18.5vw, 275px); }
+.catalog-card .card-photo img { width: 96%; height: 93%; }
+.catalog-card .illustration { font-size: 10px; color: #53606a; padding: 1px 3px; background: #e9edf0ec; }
+.catalog-card .budget-tag { background: #192522; font-size: 11px; }
+.catalog-card .card-body { padding: 18px 20px 10px; }
+.catalog-card .store { color:#405c33; font-size: 10px; letter-spacing: .075em; }
+.catalog-card .catalog-name {
+  font-size: clamp(1.3rem, 1.65vw, 1.64rem); font-weight: 720; line-height: 1.15;
+  margin: 7px 0 12px; text-wrap: balance; letter-spacing: -.042em; hyphens: manual;
+}
+.catalog-card .card-main:hover .catalog-name { text-decoration:underline; text-underline-offset:.14em; }
+.catalog-card:hover .card-main:not(:hover) .catalog-name { text-decoration:none; }
+.catalog-card .spec-label { font: 500 .72rem/1.35 var(--mono); min-width: 2rem; margin-right: .48rem; }
+.catalog-card .card-body p { font-size:.875rem; gap:0; }
+.catalog-card .specs { margin: 9px -2px 0; gap:0; }
+.catalog-card .specs span { font-size:.69rem; margin:2px; }
+.catalog-card .card-einordnung { font-size: .865rem; line-height:1.55; }
+.catalog-card .card-einordnung dd { margin-bottom:.55rem; }
+.catalog-card .card-details {
+  color: #36502b; padding: 3px 20px 15px; font-size:.875rem;
+  display: inline-flex; align-items: center;
+}
+.catalog-card .card-foot { margin-inline: 20px; padding: 14px 0 17px; }
+.catalog-card .card-foot .mouse-buy { width:100%; margin:0; justify-content:space-between; gap:0; }
+.catalog-card .card-foot .btn-shop { flex:1 1 auto; padding:.62rem .8rem; font-size:.83rem; min-height:44px; gap:0; }
+.catalog-card .card-foot small { font-size:.695rem; }
+.catalog-note { color:var(--muted); line-height:1.6; font-size: .79rem; margin-top:1rem; max-width: 96ch; }
+.catalog-detail .product-figure { min-width: 0; }
+.catalog-detail .product-figure figcaption { right:0; bottom:0; padding:7px 12px; font-size:.68rem; background:#e9edf0ee; }
+.catalog-detail .buy-side,.catalog-detail .detail-bottom > * { min-width: 0; }
+.catalog-detail .buy-side h1 { margin-top: 12px; line-height: 1.08; letter-spacing: -.05em; text-wrap:balance; hyphens:manual; }
+.catalog-detail .detail-sub { font-weight: 590; line-height: 1.5; color: #395632; }
+.catalog-detail .catalog-purpose { font-size:1.02rem; line-height:1.62; max-width:54ch; color:#37413f; }
+.catalog-detail .catalog-note { margin-top: 10px; }
+.catalog-detail .mouse-buy { margin-top: 1.35rem; }
+.catalog-detail .model-next { border-top: 1px solid var(--rule); padding: 18px 0 0; margin-top: 22px; display:grid; gap:5px; }
+.catalog-detail .model-next a { font-size:1rem; }
+.catalog-detail .detail-bottom p .text-link { font-size:inherit; }
+.catalog-detail .fact-list dt { -webkit-hyphens:auto; hyphens:auto; }
+.catalog-detail .fact-list > div { grid-template-columns: minmax(0, .9fr) minmax(0,1.35fr); line-height:1.5; }
+.catalog-archive { margin-top:1.4rem; border-block:1px solid var(--rule); color:var(--muted); }
+.catalog-archive summary { cursor:pointer; padding:1rem 0; font-size:.93rem; font-weight:600; }
+.catalog-archive ul { column-count:2; padding:0 0 1rem 1.15rem; line-height:2; font-size:.9rem; }
+.catalog-archive a:hover { text-decoration:underline; }
+.catalog-pair { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.hero .focus-config { grid-template-columns:minmax(0,1fr) auto; }
+body[data-route^="/vergleiche/gaming-pcs/"] .mouse-model-art { background:#e9edf0; padding:10px; }
+body[data-route^="/vergleiche/gaming-pcs/"] .mouse-model-art img { mix-blend-mode:darken; height: auto; aspect-ratio:1; max-height:330px; }
+@media (min-width: 931px) and (max-width: 1110px) {
+  .catalog-card .card-body { padding-inline:15px; }
+  .catalog-card .card-foot { margin-inline:15px; }
+  .catalog-card .card-details { padding-inline:15px; }
+  .catalog-card .card-foot .btn-shop { font-size:.79rem; }
+}
+@media (max-width:930px) {
+  .catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .catalog-card .card-body { padding-inline:16px; }
+  .catalog-card .card-foot { margin-inline:16px; }
+  .catalog-card .card-details { padding-inline:16px; }
+  .catalog-detail .buy-side h1 { font-size:clamp(1.95rem,4.7vw,2.4rem); }
+}
+@media (max-width:700px) {
+   .catalog-grid { grid-template-columns:minmax(0,1fr); gap:1.3rem; }
+  .catalog-card .card-photo { height:clamp(205px,55vw,254px); }
+  .catalog-card .catalog-name { font-size:1.42rem; }
+  .catalog-detail .detail-top,.catalog-detail .detail-bottom { grid-template-columns:minmax(0,1fr); }
+  .catalog-detail .detail-top { padding-top:18px; gap:20px; }
+  .catalog-detail .product-figure { min-height:0; height:clamp(202px,64vw,300px); }
+  .catalog-detail .product-figure img { height:90%; margin-bottom:16px; }
+  .catalog-detail .product-figure figcaption { font-size:.625rem; line-height:1.2; text-align:center; width:100%; }
+  .catalog-detail .buy-side h1 { font-size:clamp(1.85rem,8vw,2.32rem); }
+  .catalog-detail .detail-sub { font-size:.92rem; margin:.7rem 0; }
+  .catalog-detail .catalog-purpose { font-size:.975rem; }
+  .catalog-detail .mouse-buy .btn-shop { flex:1 1 auto; }
+  .catalog-archive ul { column-count:1; }
+  .catalog-detail .fact-list > div { grid-template-columns:42% minmax(0,1fr); gap: 9px; font-size: .815rem; }
+  .catalog-detail .fact-list dt { overflow-wrap:break-word; }
+}
+
+.catalog-card .card-details span, .catalog-detail .model-next a span { margin-left:.36rem; }
+.catalog-card .btn-shop svg, .catalog-detail .btn-shop svg { margin-left:.55rem; }
+.catalog-detail .mouse-buy, .catalog-detail .mouse-buy .btn-shop, .catalog-detail .model-next a { gap:0; }
+.catalog-card .mouse-buy small, .catalog-detail .mouse-buy small { margin:4px 0 4px .6rem; }
+.catalog-detail .gpu-name { white-space:nowrap; }
+.listing-controls .filters, .home-pcs .filters { gap:0; margin: -3px; }
+.listing-controls .chip, .home-pcs .chip { margin:3px; gap:0; }
+.listing-controls .chip .icon, .home-pcs .chip .icon { margin-right:6px; }
+.listing-controls .sort { gap:0; }
+.listing-controls .sort select { margin-left:.6rem; }
+@media (min-width: 931px) {
+  .listing .page-intro h1 { max-width:100%; font-size:clamp(42px,4.4vw,63px); }
+}
+@media (max-width: 930px) {
+  .listing-controls .sort { margin-top:10px; }
+  .listing-controls { row-gap:0; }
+}
+@media (max-width: 700px) {
+  .catalog-detail .mouse-buy { display:grid; grid-template-columns:minmax(0,1fr); }
+  .catalog-detail .mouse-buy small { margin: 5px 0 0; }
+  .listing-controls .filters, .home-pcs .filters { margin:-3px; }
+  .listing-controls .chip, .home-pcs .chip { padding:7px 10px; font-size:11.5px; }
+  .listing-controls .sort { margin-top:14px; }
+  .listing-controls .sort select { min-height:34px; font-size:13px; }
+}
+@media (max-width: 374px), (min-width:931px) and (max-width:1110px) {
+  .catalog-card .card-foot .mouse-buy { display:grid; grid-template-columns:minmax(0,1fr); }
+  .catalog-card .card-foot .mouse-buy small { margin: 4px 0 0; }
+}
+
+/* Fallbacks für ältere WebViews ohne CSS-Seitenverhältnisse und Flex-Abstände. */
+@supports not (aspect-ratio: 1 / 1) {
+  .block { padding: clamp(32px, 4.8vw, 75px) 0; }
+  .hero .hero-wrap { padding: clamp(26px, 3.4vw, 54px) 0; }
+  .hero-actions .btn svg, .sect-head a svg { margin-left:.6rem; }
+  .foot nav a { margin: 4px 16px 4px 0; }
+  .catalog-card .card-foot { margin-left:16px; margin-right:16px; }
+  .catalog-card .card-details { padding-left:16px; padding-right:16px; }
+  .catalog-card .card-body { padding-left:16px; padding-right:16px; }
+}

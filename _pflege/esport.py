@@ -4,9 +4,6 @@ from mausgroesse import groessenvergleich
 
 ROOT = '/vergleiche/gaming-maeuse/'
 
-def anteil(wert, gesamt):
-    return f'{wert * 100 / gesamt:.2f}'.replace('.', ',') + ' %'
-
 def rangfolge(picks):
     vorher, platz = None, 0
     for pos, pick in enumerate(picks, 1):
@@ -20,25 +17,21 @@ def textblock(kennung, titel, text):
 
 def diagramm(item, katalog):
     e, gesamt = item['esport'], item['esport']['gesamt']
-    achse = 25
-    while max(x['anzahl'] for x in item['auswahl']) * 100 / gesamt > achse:
-        achse += 25
     rows = []
     for platz, pick in rangfolge(item['auswahl']):
-        p, n = katalog[pick['produkt']], pick['anzahl']
-        breite = n * 10000 / (gesamt * achse)
+        p = katalog[pick['produkt']]
+        anteil = pick['anzahl'] * 100 / gesamt
+        prozent = f'{anteil:.2f}'.rstrip('0').rstrip('.').replace('.', ',')
         rows.append(f'<li><span class="es-rank">{platz}.</span><div class="es-plot-row">'
-                    f'<a href="#{q(p["anker"])}">{q(p["name"])}</a><span class="es-value">{anteil(n,gesamt)}</span>'
-                    f'<span class="es-track" aria-hidden="true"><i style="width:{breite:.3f}%"></i></span>'
-                    f'<span class="es-count">{n} Spieler</span></div></li>')
+                    f'<a href="#{q(p["anker"])}">{q(p["name"])}</a><span class="es-value">{prozent} %</span>'
+                    f'<span class="es-track" aria-hidden="true"><i style="width:{anteil:.3f}%"></i></span></div></li>')
     return (f'<section class="mouse-section es-stat" id="nutzung"><h2>Welche Mäuse benutzen die {q(e["spiel"])}-Pros?</h2>'
-            f'<p>Die Balken zeigen, wie oft die einzelnen Modelle in den <strong>{gesamt} erfassten Spielerprofilen</strong> vorkommen. '
-            'Über den Modellnamen gelangst du zur Kaufempfehlung.</p><figure class="es-plot"><figcaption>'
-            f'Anteil der erfassten Spieler <span>0 bis {achse} %</span></figcaption>'
+            '<p>Das sind die fünf häufigsten Mäuse in den erfassten Spielerprofilen. '
+            'Über den Modellnamen kommst du direkt zur Kaufempfehlung.</p><figure class="es-plot"><figcaption>'
+            'Anteil der erfassten Spieler</figcaption>'
             '<ol class="es-bars">'+''.join(rows)+'</ol></figure></section>')
 
-def modellkarte(platz, pick, p, gesamt, bild, button):
-    n=pick['anzahl']
+def modellkarte(platz, pick, p, bild, button):
     profiles=[]
     for spieler in pick['spieler']:
         name=q(spieler['name'])
@@ -52,7 +45,7 @@ def modellkarte(platz, pick, p, gesamt, bild, button):
             f'<div class="es-model-title"><span class="cmp-label">Platz {platz}</span>'
             f'<h3>{q(p["name"])}</h3><ul class="es-specs">{merkmale}</ul></div>'
             f'<aside class="es-pros" aria-label="Spieler mit diesem Modell"><h4>Wer spielt damit?</h4>'
-            f'<p><strong>{n} von {gesamt}</strong> erfassten Spielern</p><ul>{"".join(profiles)}</ul></aside>'
+            f'<ul>{"".join(profiles)}</ul></aside>'
             f'<div class="es-model-body"><p>{q(pick["kommentar"])}</p>'
             f'<dl class="es-trade"><dt>Stärken</dt><dd>{q(s["plus"])}</dd>'
             f'<dt>Gut zu wissen</dt><dd>{q(s["hinweis"])}</dd></dl>{button(p)}</div></section>')
@@ -78,7 +71,7 @@ def inhalt(item, katalog, hero, bild, button):
     if any(p['angebot'].get('affiliate') for p in models+zusatz):
         out.append('<p class="mouse-disclosure">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Partnerlinks sind als Werbelink gekennzeichnet.</p>')
     for rang,pick in rangfolge(item['auswahl']):
-        out.append(modellkarte(rang,pick,katalog[pick['produkt']],e['gesamt'],bild,button))
+        out.append(modellkarte(rang,pick,katalog[pick['produkt']],bild,button))
     out.append('</section>')
     for info in e['sondermodelle']:
         p=katalog[info['produkt']]
@@ -98,7 +91,7 @@ def inhalt(item, katalog, hero, bild, button):
         out.append(f'<details class="mouse-expand"{anker}><summary>{q(frage)}</summary><p>{q(antwort)}</p>'
                    + (button(produkt, f'{produkt["kurz"]} bei {produkt["angebot"]["shop"]} ansehen') if produkt else '') + '</details>')
     out.append('</section><section class="mouse-sources"><h2>Quellen und Methodik</h2>'
-               f'<p>Die Rangfolge basiert auf der ProSettings-Auswertung vom {q(e["datenstand"])}. Für das Ranking zählen nur Profile mit bekanntem Mausmodell. '
+               f'<p>Die Rangfolge basiert auf {e["gesamt"]} Spielerprofilen mit bekanntem Mausmodell aus der ProSettings-Auswertung vom {q(e["datenstand"])}. '
                'Dazu gehören auch ehemalige Profis und Creator. Da Spieler ihre Ausrüstung wechseln können, beziehen sich die Zahlen auf diesen Stand. '
                'Für unsere Kaufempfehlungen berücksichtigen wir außerdem die technischen Angaben der Hersteller. Die verlinkten Angebote können das Modell in einer anderen Farbe zeigen als das Produktfoto.</p>'
                f'<ul><li><a href="{q(e["quelle"])}">Mausstatistik für {q(spiel)}</a></li>'

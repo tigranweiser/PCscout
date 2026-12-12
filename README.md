@@ -1,6 +1,6 @@
 # PCScout auf GitHub Pages
 
-Diese Website besteht aus fertigen HTML-Dateien. Die Startseite zeigt zuerst die Fertig-PCs der Woche, anschließend Vergleiche und Ratgeber. Unter `gaming-pcs/` stehen die PC-Budgetseiten und PC-Duelle. Der Reiter Vergleiche bündelt das Zubehör. Neue Kaufvergleiche stehen unter `vergleiche/<kategorie>/<thema>/`.
+Diese Website besteht aus fertigen HTML-Dateien. Die Startseite zeigt zuerst drei ausgewählte Fertig-PCs, anschließend Vergleiche und Ratgeber. Unter `gaming-pcs/` stehen die PC-Budgetseiten und PC-Duelle. Der Reiter Vergleiche bündelt das Zubehör. Neue Kaufvergleiche stehen unter `vergleiche/<kategorie>/<thema>/`.
 
 ## Das Update veröffentlichen
 
@@ -12,7 +12,9 @@ Die einzelne HTML-Vorschau ist zum Öffnen auf deinem Rechner gedacht. Das ZIP e
 
 ## Einen Partnerlink oder ein Produktmerkmal ändern
 
-Der Vergleich von fünf PCs mit RTX 5060 oder RTX 5070 verwendet die vorhandenen PC-Angebote. Die Gaming-Mäuse stehen in `_pflege/produkte/gaming-maeuse.json`. Suche den Modellnamen und ändere zum Beispiel den Eintrag `angebot.url`. Derselbe Datensatz speist Budgetvergleiche, Direktvergleiche und E-Sport-Artikel. `affiliate: true` kennzeichnet den Button für Leser und Suchmaschinen. Die Mäuse haben bewusst keinen laufend zu pflegenden Amazon-Preis.
+Die zehn aktiven Fertig-PCs stehen in `_pflege/angebote/gaming-pcs.json` und die sechs Komponenten in `_pflege/angebote/pc-teile.json`. Suche das gewünschte Modell. `angebot.url` enthält den Partnerlink, `angebot.affiliate` bleibt auf `true`. Die ASIN identifiziert die genaue Variante. In `quelle.url` bleibt die Produktseite ohne Partnerkennung hinterlegt. Prüfe bei jedem Linkwechsel, ob genau die gewählte Variante geöffnet wird. Der Aufbau prüft die Eingaben lokal und ruft Amazon selbst nicht auf.
+
+Die Gaming-Mäuse stehen in `_pflege/produkte/gaming-maeuse.json`. Suche den Modellnamen und ändere zum Beispiel den Eintrag `angebot.url`. Derselbe Datensatz speist Budgetvergleiche, Direktvergleiche und E-Sport-Artikel. `affiliate: true` kennzeichnet den Button für Leser und Suchmaschinen. Die Mäuse haben bewusst keinen laufend zu pflegenden Amazon-Preis.
 
 Tastaturen, Monitore, Headsets, Webcams, Mauspads und die Produkte aus den Geschenkeratgebern stehen gemeinsam in `_pflege/produkte/zubehoer.json`. Dort werden Kaufbutton, Produktfoto, Bildmaße und Bildquelle gepflegt. Die Artikeltexte stehen in `_pflege/redaktion/`. Ihre Metadaten liegen in `_pflege/vergleiche/<kategorie>/` oder `_pflege/ratgeber/`. Mit `@@bild:produkt-id@@` und `@@angebot:produkt-id@@` greifen Artikel auf dasselbe Produktfoto und denselben Kaufbutton zu.
 
@@ -28,11 +30,11 @@ Unter Windows funktioniert bei installiertem Python auch `py _pflege/bauen.py`. 
 
 ## PC- und Teileangebote pflegen
 
-Die bestehenden Angebote stehen modellweise in `_pflege/angebote/gaming-pcs.json` und `pc-teile.json`. Der geprüfte Gesamtpreis in `preis_euro` hat zwei Nachkommastellen mit Punkt, etwa `"979.80"`. Übernimm bei einer Prüfung auch den Stand in `geprueft` und die Lieferangabe in `lieferinfo`. Beim erneuten Bauen erscheinen Preis, Link und Ausstattung auf der Detailseite und in den passenden Listen. Bei PCs folgt die Preisklasse automatisch dem Preis. Genau 1.000 Euro gehören zur ersten Klasse, genau 1.500 Euro zur zweiten und genau 2.000 Euro zur dritten.
-
-Für ein neues Modell kopierst du einen passenden Datensatz und vergibst einen neuen URL-Namen als Schlüssel. Trage eigene Angaben zu Ausstattung, Eignung, Kompromissen und Quellen ein. Auf der Detailseite erscheinen die Absätze aus `einordnung`. In den PC-Karten bis 1.500 € stehen zusätzlich die Texte `passt` und `abwägen`. Der Aufbau erzeugt die Angebotsseite und nimmt sie in die Sitemap auf. Für ausverkaufte Angebote setzt du `aktiv` auf `false`. Die frühere Adresse bleibt mit den Modellinformationen erreichbar. Eine Auswahl für die Startseite trägst du in `angebote/wochenansicht.json` ein.
-
-Ausformulierte Einschätzungen können sich erübrigen, wenn ein anderes Gerät dazukommt. Die Redaktion hat die ursprünglichen Preisbeispiele deshalb mit ihrem damaligen Angebotsstand verknüpft. Weichen die Angebote davon ab, kennzeichnet der Aufbau diese Einordnungen mit ihrem Bezugsdatum. Der dokumentierte Stand in `angebote/redaktionsstand.json` gehört zu diesen Texten. Aktualisiere ihn erst, wenn du auch die zugehörigen Einordnungen wirklich geprüft hast.
+1. Prüfe bei jeder Aktualisierung Preis, Lieferbarkeit, Versandkosten und technische Daten im Angebot. Erfasse das Datum in `geprueft` als JJJJ-MM-TT. PCScout verlinkt auf den aktuellen Preis und speichert keinen festen Amazon-Preis. Eine automatische Preis- oder Verfügbarkeitsabfrage findet nicht statt.
+2. Passe `kategorie` dem tatsächlichen Gesamtpreis an. Bis einschließlich 1.000 € gilt `bis-1000-euro`, danach bis 1.500 € `1000-bis-1500-euro`, bis 2.000 € `1500-bis-2000-euro` und darüber `ab-2000-euro`. Für Teile gelten `ssds`, `arbeitsspeicher` und `grafikkarten`. Prüfe nach einem Wechsel auch die Texte in `_pflege/angebote/seiten.json`. Wenn ein dort unter `bezugsmodelle` genanntes Modell die Gruppe verlässt, ersetzt der Aufbau die konkrete Empfehlung durch allgemeine Hinweise.
+3. Für neue Modelle kopierst du einen Datensatz. Gib dem Schlüssel und `anker` denselben neuen URL-Namen. Pflege auch `bild` und `kartenbild`, Maße, Alternativtext, Titel, Ausstattung, Beratung und `alternative`. Die aktuellen PC- und Teilebilder sind als Symbolbilder markierte Illustrationen. Für neue Abbildungen benötigst du die passenden Nutzungsrechte. Ergänze die URL-Liste in `redaktionsstand.json`, damit die Adresse bei weiteren Änderungen geschützt bleibt.
+4. Bei einem ausverkauften Angebot setzt du `aktiv` auf `false` und wählst über `alternative` ein verfügbares Modell. Die Detailseite bleibt erhalten. In `archiv.json` liegen die älteren Fertig-PCs. Prüfe die drei Modelle unter `woche` und das Hauptmodell unter `fokus` in `wochenansicht.json`. Beim Wechsel der Modelle im RTX-Vergleich passe auch `_pflege/vergleiche/gaming-pcs/` an.
+5. Baue die Website erneut mit `py _pflege/bauen.py` unter Windows oder `python3 _pflege/bauen.py`. Die generierten Seiten und die Sitemap gehören zusammen ins Repository. Aktualisiere `lastmod` nur bei inhaltlichen Änderungen.
 
 ## Einen Vergleich veröffentlichen
 

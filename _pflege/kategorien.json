@@ -12,7 +12,9 @@
       "Prozessor",
       "Arbeitsspeicher",
       "SSD",
-      "Betriebssystem"
+      "Betriebssystem",
+      "Netzwerk",
+      "Netzteil"
     ],
     "detailbasis": "/gaming-pcs/angebote/",
     "kurzwerte": {
@@ -31,6 +33,14 @@
       "SSD": [
         "stichworte",
         1
+      ],
+      "Netzwerk": [
+        "merkmale",
+        "Netzwerk"
+      ],
+      "Netzteil": [
+        "merkmale",
+        "Netzteil"
       ]
     },
     "vergleichsuebersicht": false

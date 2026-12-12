@@ -60,11 +60,12 @@ def artikel(item, katalog, photo, bild, button):
     body = SLOT.sub(ausfuellen, raw)
     if "@@fps-check@@" in body:
         body = body.replace("@@fps-check@@", fps_werkzeug(item, katalog))
+    anzeigetitel = escape(item["h1"]).replace("Weihnachtsgeschenke", "Weihnachts&shy;geschenke")
     return (
         '<article class="wrap mouse-page gear-article">'
         f'<header class="mouse-hero gear-hero"><div class="mouse-heading">'
         f'<span class="cmp-label">{escape(details["rubrik"])}</span>'
-        f'<h1>{escape(item["h1"])}</h1><p>{escape(item["einleitung"])}</p></div>'
+        f'<h1>{anzeigetitel}</h1><p>{escape(item["einleitung"])}</p></div>'
         f'<figure>{photo}</figure></header>'
         f'<div class="gear-prose">{body}</div>'
         '</article>'

@@ -8,7 +8,7 @@
   </ul>
 </nav>
 <section id="bis-50-euro">
-  <h2>Kleine Weihnachtsgeschenke bis etwa 50 €</h2>
+  <h2>Kleine Weihnachts&shy;geschenke bis etwa 50 €</h2>
   <p>Kleine Dinge lohnen sich besonders, wenn sie ein konkretes Problem lösen. Frag zum Beispiel, ob das Mauskabel stört oder ob die Person Musik bisher über den Monitor hört. Die Beträge bei den Ideen dienen dir als grobe Budgetplanung.</p>
 </section>
 <section class="gear-product" id="p-gigantus" data-product-id="gigantus">
