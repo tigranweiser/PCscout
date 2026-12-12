@@ -64,8 +64,8 @@
 .mouse-buy { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-top: 1rem; }
 .mouse-buy .btn-shop {
   display: inline-flex; justify-content: space-between; align-items: center; gap: 1.05rem;
-  min-height: 48px; max-width: 100%; padding: .7rem 1rem; border: 1px solid #182a22;
-  border-radius: 2px; color: #fff; background: #182a22; font-size: .9rem; font-weight: 700;
+  min-height: 3.375rem; max-width: 100%; padding: .8rem 1.125rem; border: 1px solid #182a22;
+  border-radius: 2px; color: #fff; background: #182a22; font-size: 1rem; font-weight: 700;
   line-height: 1.3; text-decoration: none; text-align: start;
 }
 .mouse-buy .btn-shop svg { flex: none; color: #cdff64; }
@@ -73,6 +73,10 @@
 .mouse-buy .btn-shop:active { background: #0c1812; }
 .mouse-buy .btn-shop:focus-visible { outline: 3px solid #316648; outline-offset: 3px; }
 .mouse-buy small { color: var(--muted); font-size: .82rem; }
+.mouse-model-copy > .amount { font-size: 1.375rem; font-weight: 680; letter-spacing: -.04em; }
+.mouse-model-copy > .amount + .mouse-buy .btn-shop {
+  width: min(16rem, 100%); min-height: 3.625rem; font-size: 1.125rem;
+}
 .cmp-specs { margin-top: .8rem; border-top: 1px solid var(--rule); }
 .cmp-specs .fact-list { margin: 0 0 .6rem; overflow-wrap: anywhere; }
 .cmp-specs .fact-list > div:last-child { border-bottom: 0; }

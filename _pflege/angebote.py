@@ -96,7 +96,7 @@ def detail(group,p,data):
         a=p['angebot']
         akc=(f'<div class="price-box"><div class="big-price">{q(geld(p))}</div></div>'
              f'<a class="btn btn-dark shop" href="{q(a["url"])}" rel="sponsored nofollow noopener" '
-             f'aria-label="Preis prüfen – {q(p["kurz"])} bei Amazon">Preis prüfen</a> <small class="affiliate">Werbelink</small>'
+             f'aria-label="Zum Angebot – {q(p["kurz"])} bei Amazon">Zum Angebot</a> <small class="affiliate">Werbelink</small>'
              f'<div class="offer-meta"><span>Gerundeter Richtwert. Den aktuellen Preis inklusive Versand siehst du bei Amazon.</span>'
              f'<span>{OFFENLEGUNG}</span></div>')
         captions='Symbolbild · Das Produkt kann abweichen.'

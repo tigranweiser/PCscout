@@ -255,9 +255,9 @@ def button(product, linktext=None):
     if a.get('suche'):
         aria = f'{product["name"]} bei Amazon suchen'
         text = 'Modell bei Amazon suchen'
-    elif product.get("asin") and a["shop"] == "Amazon":
-        text = "Preis prüfen"
-        aria = f'Preis prüfen – {product["kurz"]} bei Amazon'
+    elif a["shop"] == "Amazon" and not linktext:
+        text = "Zum Angebot"
+        aria = f'Zum Angebot – {product["kurz"]} bei Amazon'
     else:
         aria = f'Aktuellen Preis für {product["kurz"]} bei {a["shop"]} prüfen'
         text = linktext or f'Aktuellen Preis bei {a["shop"]} prüfen'
