@@ -12,8 +12,14 @@ def rangfolge(picks):
         yield platz, pick
         vorher = pick['anzahl']
 
-def textblock(kennung, titel, text):
-    return f'<section class="mouse-section mouse-content" id="{kennung}"><h2>{q(titel)}</h2><p>{q(text)}</p></section>'
+def textblock(kennung, titel, text, verweis=None):
+    inhalt = q(text)
+    if verweis:
+        wort, ziel = q(verweis['text']), q(verweis['pfad'])
+        if inhalt.count(wort) != 1 or not ziel.startswith('/vergleiche/'):
+            raise ValueError('Ungültiger Querverweis in der Kaufberatung')
+        inhalt = inhalt.replace(wort, f'<a href="{ziel}">{wort}</a>')
+    return f'<section class="mouse-section mouse-content" id="{kennung}"><h2>{q(titel)}</h2><p>{inhalt}</p></section>'
 
 def diagramm(item, katalog):
     e, gesamt = item['esport'], item['esport']['gesamt']
@@ -78,7 +84,7 @@ def inhalt(item, katalog, hero, bild, button):
         out.append(f'<section class="mouse-section" id="{q(p["anker"])}"><h2>{q(info["titel"])}</h2><p>{q(info["text"])} '
                    f'<a href="{q(info["quelle"])}">Zum Spielerprofil</a>.</p>{zusatzmodell(p,bild,button)}</section>')
     out.append(groessenvergleich(models+zusatz))
-    out.append(textblock('kaufberatung',f'Worauf kommt es bei einer Maus für {spiel} an?',e['rat']))
+    out.append(textblock('kaufberatung',f'Worauf kommt es bei einer Maus für {spiel} an?',e['rat'],e.get('rat_verweis')))
     budget=ROOT+'kabellose-gaming-maeuse-bis-50-euro/'
     out.append(f'<section class="mouse-section mouse-content" id="fazit"><h2>Unsere Empfehlung für {q(spiel)}</h2>'
                f'<p>{q(e["fazit"])}</p><p id="budget">{q(e["budgettext"])} '

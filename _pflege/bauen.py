@@ -480,7 +480,7 @@ def bauen():
     zubehoer_artikel = {it['route']: it for cat in zubehoer for it in nach_kategorie[cat]}
     prioritaet = start.get('zubehoer_auswahl', start['vergleiche'])
     auswahl = [zubehoer_artikel[r] for r in dict.fromkeys([*prioritaet, *zubehoer_artikel]) if r in zubehoer_artikel]
-    overview = redaktionskopf('Zubehör im Vergleich', intro, zubehoer)
+    overview = redaktionskopf('Gaming-Zubehör im Vergleich', intro, zubehoer)
     if auswahl:
         aufmacher = auswahl[0]
         cat = aufmacher['kategorie']
@@ -551,7 +551,10 @@ def bauen():
                  or products[titelbeitrag['kategorie']][titelbeitrag['auswahl'][0]['produkt']]['bild'])
     hub_liste = [(it.get('aufmachertitel', it['kurztitel']) if i == 0 else it['kurztitel'], ORIGIN+it['route'])
                  for i, it in enumerate(auswahl)]
-    pages[HUB] = layout(HUB,'Zubehör im Vergleich',intro,startcrumb,overview,titelbild,liste=hub_liste)
+    pages[HUB] = layout(
+        HUB, 'Gaming-Zubehör im Vergleich – Mäuse, Tastaturen und Monitore',
+        'Welche Ausrüstung nutzen die Profis? Vergleiche Gaming-Zubehör nach Spiel, lege Mausformen übereinander und finde heraus, welcher Monitor zu deinen FPS passt.',
+        startcrumb, overview, titelbild, liste=hub_liste)
     ratgeber = sorted(redaktion.ratgeber_daten(lesen, check_slug), key=lambda item: item['reihenfolge'])
     if ratgeber:
         katalog = lesen('produkte/zubehoer.json')

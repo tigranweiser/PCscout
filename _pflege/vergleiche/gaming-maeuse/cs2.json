@@ -137,7 +137,8 @@
       "g305"
     ],
     "budgettext": "Wenn du für deine erste CS2-Maus weniger ausgeben möchtest, vergleichen wir hier drei",
-    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Schieb die Tastatur etwas zur Seite, falls sie im Weg ist. Für saubere Schüsse zählen ein gut platziertes Fadenkreuz und Übung mit dem Rückstoß mehr als eine hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
+    "rat_verweis": {"text": "kompakte Tastatur", "pfad": "/vergleiche/tastaturen/cs2/"},
+    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Ist die Tastatur im Weg, schieb sie etwas zur Seite. Auf einem schmalen Tisch kann auch eine kompakte Tastatur helfen. Für saubere Schüsse zählen ein gut platziertes Fadenkreuz und Übung mit dem Rückstoß mehr als eine hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
     "fazit": "Die Superlight 2 ist unter den erfassten CS2-Spielern am beliebtesten und unser Allround-Tipp. Für mehr Auflage an der rechten Hand bietet sich die DeathAdder V4 Pro an. Wenn dir eine flachere Form besser liegt, lohnt sich ein Blick auf die Viper V3 Pro.",
     "fragen": [
       [
