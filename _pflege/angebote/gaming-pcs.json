@@ -6,6 +6,7 @@
     "aktiv": true,
     "kategorie": "bis-1000-euro",
     "asin": "B0F9FWBCS7",
+    "budget_ab_euro": 700,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -58,6 +59,7 @@
     "aktiv": true,
     "kategorie": "bis-1000-euro",
     "asin": "B0GYPB2TVJ",
+    "budget_ab_euro": 920,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -111,6 +113,7 @@
     "aktiv": true,
     "kategorie": "bis-1000-euro",
     "asin": "B0GYPHPMV4",
+    "budget_ab_euro": 1000,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -165,6 +168,7 @@
     "aktiv": true,
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0HK1BGCHG",
+    "budget_ab_euro": 1200,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -218,6 +222,7 @@
     "aktiv": true,
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0FD9YHHZN",
+    "budget_ab_euro": 1300,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -272,6 +277,7 @@
     "aktiv": true,
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0H5X51J92",
+    "budget_ab_euro": 1400,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -326,6 +332,7 @@
     "aktiv": true,
     "kategorie": "1500-bis-2000-euro",
     "asin": "B0F54QG69J",
+    "budget_ab_euro": 1670,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -379,6 +386,7 @@
     "aktiv": true,
     "kategorie": "1500-bis-2000-euro",
     "asin": "B0HM4443LH",
+    "budget_ab_euro": 1900,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -432,6 +440,7 @@
     "aktiv": true,
     "kategorie": "ab-2000-euro",
     "asin": "B0HFK7JQZ1",
+    "budget_ab_euro": 2060,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -487,6 +496,7 @@
     "aktiv": true,
     "kategorie": "ab-2000-euro",
     "asin": "B0HFKJK3TT",
+    "budget_ab_euro": 2950,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",

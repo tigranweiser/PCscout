@@ -6,6 +6,7 @@
     "aktiv": true,
     "kategorie": "ssds",
     "asin": "B0DBR3DZWG",
+    "budget_ab_euro": 160,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -55,6 +56,7 @@
     "aktiv": true,
     "kategorie": "ssds",
     "asin": "B0FXG7G7RH",
+    "budget_ab_euro": 270,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -104,6 +106,7 @@
     "aktiv": true,
     "kategorie": "arbeitsspeicher",
     "asin": "B07RW6Z692",
+    "budget_ab_euro": 260,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -152,6 +155,7 @@
     "aktiv": true,
     "kategorie": "arbeitsspeicher",
     "asin": "B0D4NLSP87",
+    "budget_ab_euro": 530,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -199,6 +203,7 @@
     "aktiv": true,
     "kategorie": "grafikkarten",
     "asin": "B0F32ND24S",
+    "budget_ab_euro": 570,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",
@@ -248,6 +253,7 @@
     "aktiv": true,
     "kategorie": "grafikkarten",
     "asin": "B0F8C6MWSY",
+    "budget_ab_euro": 770,
     "geprueft": "2026-12-12",
     "angebot": {
       "shop": "Amazon",

@@ -13,7 +13,7 @@ import tempfile
 import sys
 
 sys.dont_write_bytecode = True
-from angebote import BUDGETS, produktseiten
+from angebote import BUDGETS, produktseiten, geld
 from mausgroesse import groessenvergleich, masswert
 import esport
 import redaktion
@@ -269,6 +269,8 @@ def button(product, linktext=None):
 
 def modellkarte(pick, p, ausstattung, detail=None):
     paras = ''.join(f'<p>{s}</p>' for s in pick['absaetze'])
+    if p.get('aktiv') and p.get('budget_ab_euro'):
+        ausstattung += f'<div class="amount">{Q(geld(p))}</div>'
     more = f'<a class="cmp-detail-link" href="{Q(detail)}">Ausstattung und Angebotsdetails ansehen</a>' if detail else ''
     return (f'<section class="mouse-model" id="{Q(p["anker"])}" data-mouse-model="{Q(pick["produkt"])}">'
             f'<div class="mouse-model-art">{bild(p)}</div><div class="mouse-model-copy">'
@@ -467,7 +469,7 @@ def bauen():
     start = lesen('start.json')
     highlights = [articles[route] for route in start['vergleiche'][:2]]
     pages = {}
-    legacy = produktseiten(SITE,lesen,lokal,layout,ORIGIN,button)
+    legacy = produktseiten(SITE,lesen,lokal,layout,ORIGIN)
     startcrumb = [('Startseite','/'),('Vergleiche',HUB)]
     intro = 'Welches Zubehör passt zu dir? Vergleiche Modelle nach Form, Ausstattung und Preisrahmen.'
     aktive_kategorien = {cat: cfg for cat, cfg in cats.items() if cat in products}
