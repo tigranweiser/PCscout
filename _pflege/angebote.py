@@ -80,12 +80,74 @@ def karten(group, items, budgetberatung=False):
             '<p class="affiliate">Die Beträge sind gerundete Richtwerte. Den aktuellen Preis findest du beim Händler.</p>')
 
 
+def wahlhilfe(sub,items):
+    """Kurze Wege zu den gerade gelisteten PCs. Keine weiteren Produktdaten pflegen."""
+    if sub not in ('bis-1000-euro','1000-bis-1500-euro') or len(items)<2:
+        return ''
+    links=[]
+    used=set()
+    for slug,p in items:
+        gpu=p['karte']['GPU']
+        ram,ssd=p['stichworte'][:2]
+        net=p['merkmale'].get('Netzwerk','')
+        if sub=='bis-1000-euro':
+            if slug==items[0][0]:
+                title,spec='Günstig einsteigen',f'{geld(p)} · {gpu}'
+            elif ssd.startswith('1 TB'):
+                title,spec='Viele Spiele installieren',f'{ssd} · {gpu}'
+            elif ' · ' in gpu:
+                title,spec=gpu.split(' · ')[1]+' Grafikspeicher',f'{gpu.split(" · ")[0]} · {ssd}'
+            else:
+                continue
+        elif gpu.endswith('· 16 GB'):
+            title,spec='Hohe Grafikeinstellungen',f'{gpu} · {p["karte"]["CPU"]}'
+        elif net.startswith('Wi-Fi '):
+            title,spec='WLAN integriert',net.split(' und ')[0]+' · '+gpu
+        elif ram.startswith('32 GB'):
+            title,spec='Spielen mit OBS',f'{ram.split(" DDR")[0]} RAM · {gpu}'
+        else:
+            continue
+        if title in used:
+            continue
+        used.add(title)
+        links.append(f'<a href="/gaming-pcs/angebote/{slug}/"><strong>{q(title)}</strong>'
+                     f'<span>{q(p["kurz"])} <b aria-hidden="true">→</b></span><small>{q(spec)}</small></a>')
+        if len(links)==3:
+            break
+    if len(links)<2:
+        return ''
+    return '<nav class="pc-picks" aria-label="Direkt zum passenden PC">'+''.join(links)+'</nav>'
+
+
+def platzcheck(data):
+    rows=[]
+    for slug,p in data.items():
+        if not p['aktiv'] or p['kategorie']!='grafikkarten':
+            continue
+        length=re.fullmatch(r'(\d+) mm',p['merkmale'].get('Länge',''))
+        if not length:
+            continue
+        mm=length[1]
+        rows.append(f'<li data-length="{mm}"><a href="/pc-teile/angebote/{slug}/">{q(p["kurz"])}</a>'
+                    f'<span>{mm} mm</span><strong></strong></li>')
+    if not rows:
+        return ''
+    return ('<div class="gpu-check" hidden><label for="gpu-space">Platz im Gehäuse '
+            '<output for="gpu-space"></output></label>'
+            '<div id="gpu-measure">Miss vom hinteren Slotblech bis zum ersten Hindernis, etwa dem Frontlüfter.</div>'
+            '<input type="range" id="gpu-space" min="180" max="350" value="235" step="1" aria-describedby="gpu-measure">'
+            '<ul aria-live="polite" aria-atomic="true">'+''.join(rows)+'</ul>'
+            '<small>Der Vergleich prüft nur die Länge. Plane auch Platz für Breite, Höhe, Stromstecker, Kabel und den Einbau ein.</small></div>')
+
+
 def alternativlink(group,p,data):
     replacement=p.get('alternative')
     if not replacement or not data.get(replacement,{}).get('aktiv'):
         return f'<a class="text-link" href="/{group}/">Aktuelle {GRUPPEN[group]} ansehen</a>'
     lead='Auch interessant' if p['aktiv'] else 'Aktuelle Alternative'
-    return (f'<div class="method-line"><span class="store">{lead}</span>'
+    text=p.get('vergleich',{}).get(replacement) if not p['aktiv'] else None
+    diff=f'<p class="pc-diff">{q(text)}</p>' if text else ''
+    return (diff+f'<div class="method-line"><span class="store">{lead}</span>'
             f'<a href="/{group}/angebote/{replacement}/" class="text-link">{q(data[replacement]["name"])} <span aria-hidden="true">→</span></a></div>')
 
 
@@ -134,8 +196,16 @@ def beratung(group,sub,cfg,data):
     current=all(k in data and data[k]['aktiv'] and data[k]['kategorie']==sub for k in cfg['bezugsmodelle'])
     parts=[]
     if current:
-        for h,*paragraphs in cfg['abschnitte']:
-            parts.append('<section><h2>'+q(h)+'</h2>'+''.join('<p>'+t+'</p>' for t in paragraphs)+'</section>')
+        for i,(h,*paragraphs) in enumerate(cfg['abschnitte']):
+            text=''.join('<p>'+t+'</p>' for t in paragraphs)
+            if sub=='grafikkarten' and i==0:
+                # Das statische Beispiel bleibt erhalten, auch wenn das Skript nicht lädt.
+                parts.append('<section id="platzcheck"><h2>'+q(h)+'</h2>'+platzcheck(data)+text+'</section>')
+            else:
+                parts.append('<section><h2>'+q(h)+'</h2>'+text+'</section>')
+    elif sub=='grafikkarten':
+        parts.append('<section id="platzcheck"><h2>Welche Karte passt ins Gehäuse?</h2>'+platzcheck(data)
+                     +'<p>Vergleiche die Kartenlänge mit dem Abstand vom Slotblech bis zum ersten Hindernis. Plane etwas Spielraum für den Einbau ein.</p></section>')
     elif group!='gaming-pcs':
         parts.append('<section><h2>Was passt in deinen Rechner?</h2><p>Prüfe vor der Bestellung, ob die Maße und Anschlüsse zu deinem System passen. Die genauen Modellnummern findest du bei den technischen Daten.</p></section>')
     else:
@@ -181,7 +251,7 @@ def validieren(group,data,site,registry):
 
 
 def produktseiten(site,lesen,lokal,layout,origin):
-    picks=lesen('angebote/wochenansicht.json')
+    week=lesen('angebote/wochenansicht.json')
     registry=lesen('angebote/redaktionsstand.json')
     themes=lesen('angebote/seiten.json')
     output={}
@@ -204,9 +274,15 @@ def produktseiten(site,lesen,lokal,layout,origin):
             sort=('<label class="sort" hidden>Sortierung <select data-sort>'
                   '<option value="price-up">Preis aufsteigend</option><option value="price-down">Preis absteigend</option>'
                   '</select></label>') if len(items)>1 else ''
-            body=(f'<div class="wrap listing"><div class="page-intro"><h1>{q(cfg["h1"])}</h1><p>{q(cfg["einstieg"])}</p></div>'
+            picks=wahlhilfe(sub,items) if group==PCS else ''
+            style='<link rel="stylesheet" href="/assets/kaufhilfe.css">' if picks or sub=='grafikkarten' else ''
+            if sub=='grafikkarten':
+                style+='<script defer src="/assets/gehaeuse.js"></script>'
+            classes='wrap listing with-picks' if picks else 'wrap listing'
+            intro=f'<p>{q(cfg["einstieg"])}</p>' if cfg["einstieg"] else ''
+            body=(f'<div class="{classes}"><div class="page-intro"><h1>{q(cfg["h1"])}</h1>{intro}</div>'
                   f'<div class="listing-controls">{filterleiste(group,sub)}{sort}</div>'
-                  +karten(group,items,group==PCS and bool(sub))+beratung(group,sub,cfg,data))
+                  +picks+karten(group,items,group==PCS and bool(sub))+beratung(group,sub,cfg,data))
             if group==PCS and not sub:
                 earlier=''.join(f'<li><a href="/{group}/angebote/{k}/">{q(p["name"])}</a></li>' for k,p in data.items() if not p['aktiv'])
                 if earlier:
@@ -215,19 +291,20 @@ def produktseiten(site,lesen,lokal,layout,origin):
             if group==PCS and not sub:
                 body+='<!-- pcscout:kategorie-vergleiche --><!-- /pcscout:kategorie-vergleiche -->'
             ogbild=items[0][1]['bild'] if items else '/assets/img/hero.webp'
-            output[route]=layout(route,cfg['titel'],cfg['beschreibung'],crumbs,body,ogbild,
+            output[route]=layout(route,cfg['titel'],cfg['beschreibung'],crumbs,body,ogbild,seitenstil=style,
                                  liste=[(p['name'],f'{origin}/{group}/angebote/{k}/') for k,p in items])
         for k,p in data.items():
             route=f'/{group}/angebote/{k}/'
             sub=p['kategorie']
             crumbs=first+([(BEREICHE[group][sub],f'/{group}/{sub}/')] if p['aktiv'] else [])+[(p['kurz'],route)]
-            output[route]=layout(route,p['seo_titel'],p['seo_beschreibung'],crumbs,detail(group,p,data),p['bild'],item={'typ':'angebot'})
+            output[route]=layout(route,p['seo_titel'],p['seo_beschreibung'],crumbs,detail(group,p,data),p['bild'],item={'typ':'angebot'},
+                                 seitenstil='<link rel="stylesheet" href="/assets/kaufhilfe.css">' if p.get('vergleich') else '')
         if group!=PCS:
             continue
         home=(site/'index.html').read_text(encoding='utf-8')
-        keys=list(dict.fromkeys([k for k in picks['woche'] if k in active]+list(active)))[:3]
+        keys=list(dict.fromkeys([k for k in week["woche"] if k in active]+list(active)))[:3]
         home=slot(home,'liste',lokal(karten(group,[(k,data[k]) for k in keys]),'/'))
-        primary=picks['fokus'] if picks['fokus'] in active else next(iter(keys),None)
+        primary=week['fokus'] if week['fokus'] in active else next(iter(keys),None)
         feature=''
         if primary:
             pick = data[primary]

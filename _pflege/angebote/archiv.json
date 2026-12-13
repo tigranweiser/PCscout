@@ -35,7 +35,10 @@
     "alternative": "shinobee-8097-rtx-3050",
     "kategorie": "bis-1000-euro",
     "seo_titel": "Systemtreff RTX 3050 – Ausstattung und Alternative",
-    "seo_beschreibung": "Systemtreff RTX 3050 in der früheren PCScout-Auswahl. AMD Ryzen 5 4500 · GeForce RTX 3050 · 6 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "Systemtreff RTX 3050 in der früheren PCScout-Auswahl. AMD Ryzen 5 4500 · GeForce RTX 3050 · 6 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "shinobee-8097-rtx-3050": "Die RTX 3050 mit 6 GB und die 16 GB Arbeitsspeicher bleiben gleich. Im shinobee 8097 steckt ein Ryzen 5 3500 statt des Ryzen 5 4500. Die SSD bietet mit 512 statt 500 GB fast genauso viel Platz."
+    }
   },
   "csl-sprint-5538-rx-9060": {
     "name": "CSL Sprint 5538",
@@ -74,7 +77,10 @@
     "alternative": "csl-a16001-rtx-5050",
     "kategorie": "bis-1000-euro",
     "seo_titel": "CSL Sprint 5538 – Ausstattung und Alternative",
-    "seo_beschreibung": "CSL Sprint 5538 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · Radeon RX 9060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "CSL Sprint 5538 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · Radeon RX 9060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16001-rtx-5050": "Der CSL A16001 hat ebenfalls einen Ryzen 5 5500, 16 GB RAM und eine 500-GB-SSD. Er kommt mit einer RTX 5050 statt der RX 9060. Windows 11 Pro ist beim A16001 schon dabei."
+    }
   },
   "systemtreff-ryzen-5-5500-rtx-5060": {
     "name": "Systemtreff RTX 5060",
@@ -112,7 +118,10 @@
     "alternative": "csl-a16002-rtx-5060",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "Systemtreff RTX 5060 – Ausstattung und Alternative",
-    "seo_beschreibung": "Systemtreff RTX 5060 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "Systemtreff RTX 5060 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Die RTX 5060 mit 8 GB und die 16 GB RAM findest du auch im CSL A16002. Seine SSD bietet mit 1 TB doppelt so viel Platz für Spiele. Als Prozessor kommt ein Ryzen 7 5700 statt des Ryzen 5 5500 zum Einsatz."
+    }
   },
   "dubaro-ryzen-5-5600-rx-7600": {
     "name": "Dubaro Radeon RX 7600",
@@ -151,7 +160,10 @@
     "alternative": "shinobee-8690-rx-9060-xt",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "Dubaro Radeon RX 7600 – Ausstattung und Alternative",
-    "seo_beschreibung": "Dubaro Radeon RX 7600 in der früheren PCScout-Auswahl. AMD Ryzen 5 5600X · Radeon RX 7600 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "Dubaro Radeon RX 7600 in der früheren PCScout-Auswahl. AMD Ryzen 5 5600X · Radeon RX 7600 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "shinobee-8690-rx-9060-xt": "Die SSD fasst bei beiden PCs 1 TB. Im shinobee 8690 hat die RX 9060 XT mit 16 GB doppelt so viel Grafikspeicher wie die RX 7600. Auch der Arbeitsspeicher steigt von 16 auf 32 GB."
+    }
   },
   "systemtreff-ryzen-5-8400f-rtx-5060": {
     "name": "Systemtreff RTX 5060 DDR5",
@@ -190,7 +202,10 @@
     "alternative": "csl-a16002-rtx-5060",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "Systemtreff RTX 5060 DDR5 – Ausstattung und Alternative",
-    "seo_beschreibung": "Systemtreff RTX 5060 DDR5 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "Systemtreff RTX 5060 DDR5 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Die RTX 5060, 16 GB RAM und die 1-TB-SSD bekommst du auch beim CSL A16002. Anders als der Ryzen 5 8400F im Systemtreff nutzt der Ryzen 7 5700 im CSL DDR4. Falls du schon DDR5-Speicher hast, kannst du ihn dort nicht weiterverwenden."
+    }
   },
   "csl-sprint-5772-rtx-5070": {
     "name": "CSL Sprint 5772",
@@ -229,7 +244,10 @@
     "alternative": "megaport-falcon-408-de-rtx-5070",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "CSL Sprint 5772 – Ausstattung und Alternative",
-    "seo_beschreibung": "CSL Sprint 5772 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700 · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "CSL Sprint 5772 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700 · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Beide PCs haben eine RTX 5070 und eine 1-TB-SSD. Beim Megaport Falcon bekommst du 32 statt 16 GB RAM. Windows 11 ist dabei. Beim Sprint 5772 musstest du das Betriebssystem selbst besorgen."
+    }
   },
   "csl-sprint-5546-rtx-5070": {
     "name": "CSL Sprint 5546",
@@ -268,7 +286,10 @@
     "alternative": "megaport-falcon-408-de-rtx-5070",
     "kategorie": "1500-bis-2000-euro",
     "seo_titel": "CSL Sprint 5546 – Ausstattung und Alternative",
-    "seo_beschreibung": "CSL Sprint 5546 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "CSL Sprint 5546 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Auch im Megaport Falcon steckt eine RTX 5070. Für Spiele hast du auf der SSD 1 TB statt 500 GB Platz. Der Falcon hat 32 GB DDR4, der Sprint hatte 16 GB DDR5."
+    }
   },
   "systemtreff-ryzen-7-5700x-rtx-5070": {
     "name": "Systemtreff RTX 5070",
@@ -306,7 +327,10 @@
     "alternative": "megaport-falcon-408-de-rtx-5070",
     "kategorie": "ab-2000-euro",
     "seo_titel": "Systemtreff RTX 5070 – Ausstattung und Alternative",
-    "seo_beschreibung": "Systemtreff RTX 5070 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700X · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs."
+    "seo_beschreibung": "Systemtreff RTX 5070 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700X · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Ryzen 7 5700X, RTX 5070, 32 GB RAM und 1 TB SSD sind bei beiden gleich. Beim Systemtreff war Windows 11 Pro dabei. Falls du die Pro-Version brauchst, prüfe beim Megaport Falcon die Edition vor dem Kauf."
+    }
   },
   "captiva-r10-3113-rtx-5060": {
     "name": "CAPTIVA Entry Gaming R10-3113",
@@ -341,7 +365,10 @@
       "Zum Ryzen 7 5700X kam eine RTX 5060 mit 8 GB. Die 500-GB-SSD war der wichtigste Unterschied zu vielen Konfigurationen mit derselben Grafikkarte und 1 TB Speicher."
     ],
     "alternative": "csl-a16002-rtx-5060",
-    "kategorie": "bis-1000-euro"
+    "kategorie": "bis-1000-euro",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Der CSL A16002 hat ebenfalls eine RTX 5060 und 16 GB RAM. Seine SSD fasst 1 TB statt 500 GB. Im CSL steckt ein Ryzen 7 5700 statt des Ryzen 7 5700X."
+    }
   },
   "csl-sprint-5549-rx-9060-xt": {
     "name": "CSL Sprint 5549",
@@ -380,7 +407,10 @@
       "Der Sprint 5549 brachte eine RX 9060 XT mit 16 GB Grafikspeicher mit. Wer das System neu einrichten wollte, musste bei dieser Variante auch Windows und gegebenenfalls WLAN einplanen."
     ],
     "alternative": "shinobee-8690-rx-9060-xt",
-    "kategorie": "1000-bis-1500-euro"
+    "kategorie": "1000-bis-1500-euro",
+    "vergleich": {
+      "shinobee-8690-rx-9060-xt": "Im shinobee 8690 findest du ebenfalls eine RX 9060 XT mit 16 GB Grafikspeicher und eine 1-TB-SSD. Dazu kommen 32 statt 16 GB RAM. Windows 11 Pro und ein USB-WLAN-Adapter sind dabei."
+    }
   },
   "csl-speed-4521-rx-9070-xt": {
     "name": "CSL Speed 4521",
@@ -418,6 +448,9 @@
       "Der Speed 4521 kombinierte eine RX 9070 XT mit einem Intel Core Ultra 5 245KF und DDR5. WLAN war integriert, ein Betriebssystem gehörte bei dieser Ausführung nicht dazu."
     ],
     "alternative": "cyberpowerpc-ark-curve-rx-9070-xt",
-    "kategorie": "1500-bis-2000-euro"
+    "kategorie": "1500-bis-2000-euro",
+    "vergleich": {
+      "cyberpowerpc-ark-curve-rx-9070-xt": "Die RX 9070 XT und die 1-TB-SSD bleiben erhalten. Im CyberPowerPC Ark Curve arbeitet ein Ryzen 7 5700X mit 32 GB DDR4. Der Speed 4521 kombinierte einen Core Ultra 5 245KF mit 16 GB DDR5."
+    }
   }
 }
