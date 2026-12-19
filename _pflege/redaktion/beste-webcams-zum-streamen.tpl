@@ -12,52 +12,13 @@
 <section class="gear-product" id="p-mxbrio" data-product-id="mxbrio"><figure class="gear-product-image">@@bild:mxbrio@@</figure><div class="gear-product-copy"><div><div class="tag">Für Produktdetails und Ausschnitte</div><h3>Logitech MX Brio</h3><div class="specs">4K/30 FPS · 1080p/60 FPS · Autofokus</div><p>Die Logitech MX Brio kombiniert Autofokus mit 4K bei 30 FPS oder Full HD bei 60 FPS. Wenn du im Stream ein Produkt hochhältst und danach wieder in die Kamera sprichst, kann der Autofokus einen echten Unterschied machen. Für ein reines Gameplay-Overlay bleibt ein Teil der Auflösung ungenutzt.</p><p><strong>Vorteile:</strong> Vielseitig für Streaming, Calls und Aufnahmen.</p><p><strong>Zu beachten:</strong> Kein 4K60; kleine Facecam-Einblendung profitiert begrenzt.</p></div><div class="gear-source-data"><div class="price">ca. 154 €</div>
 <a class="small" href="https://1aus3.de/alle-modelle-im-direktvergleich/?a3vh=webcams" target="_blank" rel="noopener">Quelle zum Richtwert</a>
 </div><div>@@angebot:mxbrio@@</div></div></section>
-<section class="gear-product" id="p-face4k" data-product-id="face4k"><figure class="gear-product-image">@@bild:face4k@@</figure><div class="gear-product-copy"><div><div class="tag">4K60 für einen festen Kameraplatz</div><h3>Elgato Facecam 4K</h3><div class="specs">4K/60 FPS (MJPG) · HDR bis 4K/30 · Camera Hub</div><p>Die Elgato Facecam 4K eignet sich für einen festen Aufbau, in dem du aus einem breiten Bild einen engeren Ausschnitt gewinnen willst. Sie liefert 4K60 im MJPG-Modus. Möchtest du gleichzeitig HDR nutzen, liegt die Grenze bei 4K30. Prüfe vor dem Kauf den USB-Anschluss deines Rechners.</p><p><strong>Vorteile:</strong> Hohe Bildrate und flexible manuelle Einstellungen.</p><p><strong>Zu beachten:</strong> USB-Bandbreite und Licht wichtig; kein gleichzeitiges 4K60-HDR.</p></div><div class="gear-source-data"><div class="price">ca. 170 €</div>
+<section class="gear-product" id="p-face4k" data-product-id="face4k"><figure class="gear-product-image">@@bild:face4k@@</figure><div class="gear-product-copy"><div><div class="tag">4K60 für einen festen Kameraplatz</div><h3>Elgato Facecam 4K</h3><div class="specs">4K/60 FPS (MJPG) · HDR bis 4K/30 · Camera Hub</div><p>Die Elgato Facecam 4K eignet sich für einen festen Aufbau, bei dem du einen kleineren Bildausschnitt für deinen Stream brauchst. Sie liefert 4K mit 60 FPS im MJPG-Modus. Möchtest du gleichzeitig HDR nutzen, sind in 4K bis zu 30 FPS möglich. Prüfe vor dem Kauf den USB-Anschluss deines Rechners.</p><p><strong>Vorteile:</strong> Hohe Bildrate und flexible manuelle Einstellungen.</p><p><strong>Zu beachten:</strong> USB-Bandbreite und Licht wichtig; kein gleichzeitiges 4K60-HDR.</p></div><div class="gear-source-data"><div class="price">ca. 170 €</div>
 <a class="small" href="https://1aus3.de/alle-modelle-im-direktvergleich/?a3vh=webcams" target="_blank" rel="noopener">Quelle zum Richtwert</a>
 </div><div>@@angebot:face4k@@</div></div></section>
 <section class="gear-product" id="p-facepro" data-product-id="facepro"><figure class="gear-product-image gear-product-scene">@@bild:facepro@@</figure><div class="gear-product-copy"><div><div class="tag">4K60 mit Autofokus</div><h3>Elgato Facecam Pro</h3><div class="specs">4K60 · USB 3.0 · Autofokus</div><p>Die Elgato Facecam Pro verbindet 4K60 mit Autofokus. Sie ist besonders interessant für Just Chatting, große Kameraansichten oder Aufnahmen, bei denen du dich vor der Kamera bewegst. Wenn dein Gesicht im Stream dauerhaft nur eine kleine Ecke belegt, ist der Aufpreis schwerer zu begründen.</p><p><strong>Vorteile:</strong> Hohe Auflösung und Bildrate für große Kamerafenster.</p><p><strong>Zu beachten:</strong> Mehr Bandbreite, Licht und Rechenleistung erforderlich.</p></div><div class="gear-source-data"><div class="price">Preis prüfen</div>
 <a class="secondary" href="https://www.elgato.com/de-DE/de/de/p/facecam-pro" target="_blank" rel="noopener">Hersteller</a>
 </div><div>@@angebot:facepro@@</div></div></section>
-<section class="hardware-tool webcam-preview" id="kamerabild" data-hardware-tool="webcam" aria-labelledby="kamerabild-heading">
-  <div class="tool-heading">
-    <h2 id="kamerabild-heading">Wie viel Auflösung braucht dein Kamerabild?</h2>
-    <p>Wähle zwischen einer kleinen Facecam beim Zocken und einem großen Kamerabild. Zieh den Zoom-Regler und schau, ob Full HD für den Ausschnitt reicht oder 4K dir mehr Spielraum gibt.</p>
-  </div>
-  <div data-tool-ready hidden>
-    <div class="camera-controls">
-      <fieldset>
-        <legend>Kamera im Stream</legend>
-        <div class="camera-toggle">
-          <label><input type="radio" name="kamerabild-scene" value="corner" checked><span>Gaming</span></label>
-          <label><input type="radio" name="kamerabild-scene" value="large"><span>Just Chatting</span></label>
-        </div>
-      </fieldset>
-      <div class="camera-crop">
-        <label for="kamerabild-zoom">Zoom <output data-zoom-level for="kamerabild-zoom">2×</output></label>
-        <input id="kamerabild-zoom" data-zoom type="range" min="1" max="3" step="0.25" value="2">
-      </div>
-    </div>
-    <figure class="camera-figure">
-      <div class="camera-stage" data-scene="corner">
-        <div class="game-sample" aria-hidden="true"><span>Spielbild</span></div>
-        <div class="camera-frame">
-          <img src="/assets/stream-beispiel.webp" width="1672" height="941" alt="Fiktive Webcam-Szene mit einer Person am Schreibtisch" loading="lazy" decoding="async">
-        </div>
-      </div>
-      <figcaption><strong data-camera-target>Kamerafenster 480 × 270 px</strong><span>Beispielmotiv · Stream in Full HD</span></figcaption>
-    </figure>
-    <div class="camera-sources" aria-label="Quellauflösungen">
-      <div class="camera-source" data-camera-width="1920" data-camera-height="1080">
-        <strong>1080p-Webcam</strong><span data-remain></span><span class="pixel-status" data-pixel-status></span>
-      </div>
-      <div class="camera-source" data-camera-width="3840" data-camera-height="2160">
-        <strong>4K-Webcam</strong><span data-remain></span><span class="pixel-status" data-pixel-status></span>
-      </div>
-    </div>
-    <p class="tool-result" data-webcam-result aria-live="polite"></p>
-  </div>
-  <noscript><p class="tool-footnote">Bei zweifachem Digitalzoom bleiben von 1080p 960 × 540 Pixel übrig. Bei einer 4K-Quelle sind es 1920 × 1080 Pixel.</p></noscript>
-</section>
+@@webcam@@
 <h2>So wählst du eine Webcam für deine OBS-Szenen</h2>
 <section class="guide"><h3>Beurteile die Webcam im fertigen Stream-Layout</h3><p>Stell in OBS zuerst Gameplay, Chat und Kamerafenster in der Größe zusammen, in der Zuschauer sie später sehen. Mach eine kurze Aufnahme und öffne sie auf einem Handy. Ist dein Gesicht schon gut erkennbar, bringt dir besseres Licht häufig mehr als zusätzliche Pixel.</p><h3>Trenne Auflösung und Bildrate</h3><p>1080p oder 4K beschreiben, wie viele Bildpunkte die Kamera liefert. 30 oder 60 FPS sagen, wie viele einzelne Bilder sie in einer Sekunde aufnimmt. Für einen engen Ausschnitt lohnt sich Auflösung, bei schnellen Handbewegungen fällt eher die Bildrate auf. Bei der C922 musst du dich beispielsweise zwischen 1080p30 und 720p60 entscheiden.</p><h3>Prüfe Licht, Fokus und USB, bevor du aufrüstest</h3><p>Dreh eine Lampe oder deinen Sitzplatz so, dass weiches Licht von vorn oder leicht seitlich aufs Gesicht fällt. Probier danach aus, ob die Kamera bei deinem typischen Sitzabstand scharf bleibt. Für 4K60 solltest du außerdem prüfen, ob Kamera, USB-Anschluss und das in OBS gewählte Format diesen Modus gemeinsam unterstützen.</p></section>
 <h2>Fragen zu 1080p, 60 FPS und Streaming-Webcams</h2>
@@ -67,4 +28,4 @@
 <h2>Quellen und Auswahl</h2>
 <p class="small">Wir vergleichen die veröffentlichten Kameradaten nach Einsatz in OBS. Die Bildqualität wurde für diesen Vergleich nicht im eigenen Labor gemessen.</p>
 <ul class="sources"><li><a href="https://help.elgato.com/hc/en-us/articles/10342848394765-Elgato-Facecam-Products-Comparison-Chart" target="_blank" rel="noopener">Elgato · Ausstattung der Facecam-Modelle</a></li><li><a href="https://www.logitech.com/de-de/discover/a/best-webcams-for-home-office" target="_blank" rel="noopener">Logitech · Webcam-Modelle und Auflösungen</a></li><li><a href="https://www.logitech.com/de-de/shop/p/c922-pro-stream-webcam" target="_blank" rel="noopener">Logitech · technische Daten der C922</a></li></ul>
-<p class="gear-related"><a href="/ratgeber/geschenke-fuer-streamer/">Geschenkideen für Streamer</a></p>
+<p class="gear-related"><a href="/ratgeber/webcam-bild-beim-vergroessern-unscharf/">Warum wird mein Webcam-Bild beim Vergrößern unscharf?</a> · <a href="/ratgeber/geschenke-fuer-streamer/">Geschenkideen für Streamer</a></p>

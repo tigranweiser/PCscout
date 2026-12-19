@@ -328,6 +328,7 @@
   "memory-pc-de61238-rtx-5060-ti-16gb": {
     "name": "Memory PC DE61238 mit RTX 5060 Ti 16 GB",
     "kurz": "Memory PC DE61238",
+    "auswahlgrund": "Spielen mit Mods",
     "anker": "memory-pc-de61238-rtx-5060-ti-16gb",
     "aktiv": true,
     "kategorie": "1500-bis-2000-euro",
@@ -382,6 +383,8 @@
   "megaport-falcon-408-de-rtx-5070": {
     "name": "Megaport Falcon 408-DE mit RTX 5070",
     "kurz": "Megaport Falcon 408-DE",
+    "auswahlgrund": "Spielen in WQHD",
+    "linkname": "Megaport Falcon",
     "anker": "megaport-falcon-408-de-rtx-5070",
     "aktiv": true,
     "kategorie": "1500-bis-2000-euro",
@@ -436,6 +439,8 @@
   "cyberpowerpc-ark-curve-rx-9070-xt": {
     "name": "CyberPowerPC Ark Curve mit RX 9070 XT",
     "kurz": "CyberPowerPC Ark Curve · RX 9070 XT",
+    "auswahlgrund": "Spielen in 4K",
+    "linkname": "Ark Curve RX 9070 XT",
     "anker": "cyberpowerpc-ark-curve-rx-9070-xt",
     "aktiv": true,
     "kategorie": "ab-2000-euro",
@@ -492,6 +497,8 @@
   "cyberpowerpc-ark-curve-rtx-5070-ti": {
     "name": "CyberPowerPC Ark Curve mit RTX 5070 Ti",
     "kurz": "CyberPowerPC Ark Curve · RTX 5070 Ti",
+    "auswahlgrund": "Schnelle Shooter",
+    "linkname": "Ark Curve RTX 5070 Ti",
     "anker": "cyberpowerpc-ark-curve-rtx-5070-ti",
     "aktiv": true,
     "kategorie": "ab-2000-euro",

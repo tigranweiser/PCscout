@@ -52,27 +52,31 @@ def foto(p):
 def karten(group, items, budgetberatung=False):
     cards = []
     for key,p in items:
-        tag = BEREICHE[group][p['kategorie']]
         shop = p['angebot']['shop']
-        if group == 'gaming-pcs':
-            lines = ''.join(f'<p><span class="spec-label">{q(k)}</span>{q(v)}</p>' for k,v in p['karte'].items())
+        if group == PCS:
             label = shop
+            badge = ''
+            # Kurzangaben auf allen PC-Karten im selben Format ausgeben.
+            ram, ssd = p['stichworte'][:2]
+            specs = [*p['karte'].items(), ('RAM', ram), ('SSD', ssd.removesuffix(' SSD'))]
+            if budgetberatung:
+                specs.append(('System', p['merkmale'].get('Betriebssystem', 'Keine Angabe')))
+            lines = ''.join(f'<p><span class="spec-label">{q(k)}</span>{q(v)}</p>' for k,v in specs)
         else:
-            lines = f'<p>{q(shop)}</p><p>{q(p["details"])}</p>'
-            label = tag
-        tags = ''.join(f'<span>{q(v)}</span>' for v in p['stichworte'])
+            label = BEREICHE[group][p['kategorie']]
+            badge = f'<span class="budget-tag">{q(label)}</span>'
+            tags = ''.join(f'<span>{q(v)}</span>' for v in p['stichworte'])
+            lines = f'<p>{q(shop)}</p><p>{q(p["details"])}</p><div class="specs">{tags}</div>'
         beratung = ''
         if budgetberatung:
-            system = p['merkmale'].get('Betriebssystem', 'Keine Angabe')
-            lines += f'<p><span class="spec-label">System</span>{q(system)}</p>'
             passt = p.get('passt', 'Einordnung auf der Angebotsseite.')
             abwaegen = p.get('abwägen', 'Lieferumfang beim Händler prüfen.')
             beratung = (f'<dl class="card-einordnung"><dt>Warum dieser PC?</dt><dd>{q(passt)}</dd>'
                         f'<dt>Vor dem Kauf</dt><dd>{q(abwaegen)}</dd></dl>')
         cards.append(f'<article class="offer-card" data-card data-price="{p["budget_ab_euro"]}"><a class="card-main" href="/{group}/angebote/{key}/">'
                      f'<div class="card-photo"><img src="{q(p["kartenbild"])}" alt="" width="{p["breite"]}" height="{p["hoehe"]}" loading="lazy" decoding="async">'
-                     f'<span class="budget-tag">{q(tag)}</span><span class="illustration">Symbolbild</span></div><div class="card-body">'
-                     f'<div class="store">{q(label)}</div><h3>{q(p["kurz"])}</h3>{lines}<div class="specs">{tags}</div>{beratung}</div>'
+                     f'{badge}<span class="illustration">Symbolbild</span></div><div class="card-body">'
+                     f'<div class="store">{q(label)}</div><h3>{q(p["kurz"])}</h3>{lines}{beratung}</div>'
                      f'<div class="card-foot"><div class="amount">{q(geld(p))}</div><span class="card-details">Details</span></div></a></article>')
     if not cards:
         return '<p class="empty">Für diese Auswahl liegt in dieser Ausgabe kein geprüftes Angebot vor.</p>'
@@ -80,9 +84,40 @@ def karten(group, items, budgetberatung=False):
             '<p class="affiliate">Die Beträge sind gerundete Richtwerte. Den aktuellen Preis findest du beim Händler.</p>')
 
 
+def budgetvergleich(items, cfg):
+    """Kompakter Datenvergleich aus denselben Modellangaben wie die Karten."""
+    if not items:
+        return ''
+    pick = cfg.get('empfehlung')
+    dates = [date.fromisoformat(p['geprueft']) for _, p in items]
+    datum = min(dates).strftime('%d.%m.%Y')
+    rows = []
+    for key, p in sorted(items, key=lambda x: (x[0] != pick, x[1]['budget_ab_euro'])):
+        specs = p['merkmale']
+        pc = f'<a href="/gaming-pcs/angebote/{key}/">{q(p["kurz"])}</a>'
+        if key == pick:
+            pc += '<small>Unsere Empfehlung</small>'
+        cells = [p['karte']['GPU'],p['karte']['CPU'],p['stichworte'][0],p['stichworte'][1],
+                 specs.get('Betriebssystem','Keine Angabe'),geld(p)]
+        row = ''.join(f'<td>{q(value)}</td>' for value in cells)
+        link = (f'<a class="btn btn-dark shop" href="{q(p["angebot"]["url"])}" rel="sponsored nofollow noopener" '
+                f'aria-label="Zum Angebot – {q(p["kurz"])} bei Amazon">Zum Angebot</a>'
+                '<small class="affiliate">Werbelink</small>')
+        rows.append(f'<tr><th scope="row">{pc}</th>{row}<td>{link}</td></tr>')
+    heads = ''.join(f'<th scope="col">{h}</th>' for h in
+                    ('Gaming-PC','Grafikkarte','Prozessor','RAM','SSD','Windows','Richtwert','Angebot'))
+    return ('<section class="budget-compare"><h2>Die Gaming-PCs im direkten Vergleich</h2>'
+            f'<p class="budget-stand">Datenstand: {datum} · Den aktuellen Preis findest du beim Händler.</p>'
+            '<p class="budget-swipe">Wische seitlich, um alle Angaben zu sehen.</p>'
+            '<div class="budget-table-scroll" tabindex="0" role="region" aria-label="Technische Daten und Angebote im Vergleich">'
+            '<table class="budget-table" aria-label="Ausstattung der ausgewählten Gaming-PCs">'
+            f'<thead><tr>{heads}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p class="affiliate">{OFFENLEGUNG}</p></section>')
+
+
 def wahlhilfe(sub,items):
-    """Kurze Wege zu den gerade gelisteten PCs. Keine weiteren Produktdaten pflegen."""
-    if sub not in ('bis-1000-euro','1000-bis-1500-euro') or len(items)<2:
+    """Pro Angebot nur den Auswahlgrund und das verlinkte Modell zeigen."""
+    if not sub or len(items)<2:
         return ''
     links=[]
     used=set()
@@ -90,28 +125,27 @@ def wahlhilfe(sub,items):
         gpu=p['karte']['GPU']
         ram,ssd=p['stichworte'][:2]
         net=p['merkmale'].get('Netzwerk','')
+        title=p.get('auswahlgrund')
         if sub=='bis-1000-euro':
             if slug==items[0][0]:
-                title,spec='Günstig einsteigen',f'{geld(p)} · {gpu}'
+                title='Günstig einsteigen'
             elif ssd.startswith('1 TB'):
-                title,spec='Viele Spiele installieren',f'{ssd} · {gpu}'
+                title='Viele Spiele installieren'
             elif ' · ' in gpu:
-                title,spec=gpu.split(' · ')[1]+' Grafikspeicher',f'{gpu.split(" · ")[0]} · {ssd}'
-            else:
-                continue
-        elif gpu.endswith('· 16 GB'):
-            title,spec='Hohe Grafikeinstellungen',f'{gpu} · {p["karte"]["CPU"]}'
-        elif net.startswith('Wi-Fi '):
-            title,spec='WLAN integriert',net.split(' und ')[0]+' · '+gpu
-        elif ram.startswith('32 GB'):
-            title,spec='Spielen mit OBS',f'{ram.split(" DDR")[0]} RAM · {gpu}'
-        else:
-            continue
-        if title in used:
+                title=gpu.split(' · ')[1]+' Grafikspeicher'
+        elif sub=='1000-bis-1500-euro':
+            if gpu.endswith('· 16 GB'):
+                title='Hohe Grafikeinstellungen'
+            elif net.startswith('Wi-Fi '):
+                title='WLAN integriert'
+            elif ram.startswith('32 GB'):
+                title='Spielen mit OBS'
+        if not title or title in used:
             continue
         used.add(title)
+        name=p.get('linkname',p['kurz'])
         links.append(f'<a href="/gaming-pcs/angebote/{slug}/"><strong>{q(title)}</strong>'
-                     f'<span>{q(p["kurz"])} <b aria-hidden="true">→</b></span><small>{q(spec)}</small></a>')
+                     f'<span>{q(name)} <b aria-hidden="true">→</b></span></a>')
         if len(links)==3:
             break
     if len(links)<2:
@@ -211,6 +245,10 @@ def beratung(group,sub,cfg,data):
     else:
         parts.append('<section><h2>Was gehört zum Budget?</h2><p>Plane Geld für einen <a href="/vergleiche/monitore/">Monitor</a> und das '
                      '<a href="/vergleiche/">passende Zubehör</a> ein. Vergleiche anschließend Grafikkarte, Speicher und Anschlüsse der PCs.</p></section>')
+    if group == PCS and sub and current and cfg.get('faq'):
+        faqs = ''.join(f'<details class="budget-question"><summary><h3>{q(question)}</h3></summary><p>{answer}</p></details>'
+                       for question, answer in cfg['faq'])
+        parts.append('<section class="budget-faq"><h2>Häufige Fragen</h2>'+faqs+'</section>')
     guide,label=cfg['ratgeber']
     return ('<div class="prose budget-advice">'+''.join(parts)
             +'<p class="comparison-method">Wir vergleichen die angegebenen technischen Daten. Eigene Leistungsmessungen liegen uns für diese Auswahl nicht vor. '
@@ -273,16 +311,20 @@ def produktseiten(site,lesen,lokal,layout,origin):
             cfg=themes[sub or group]
             sort=('<label class="sort" hidden>Sortierung <select data-sort>'
                   '<option value="price-up">Preis aufsteigend</option><option value="price-down">Preis absteigend</option>'
-                  '</select></label>') if len(items)>1 else ''
+                  '</select></label>') if group!=PCS and len(items)>1 else ''
+            budgetseite=group==PCS and bool(sub)
             picks=wahlhilfe(sub,items) if group==PCS else ''
             style='<link rel="stylesheet" href="/assets/kaufhilfe.css">' if picks or sub=='grafikkarten' else ''
+            if budgetseite:
+                style+='<link rel="stylesheet" href="/assets/budget.css">'
             if sub=='grafikkarten':
                 style+='<script defer src="/assets/gehaeuse.js"></script>'
-            classes='wrap listing with-picks' if picks else 'wrap listing'
+            classes='wrap listing'+(' with-picks' if picks else '')+(' budget-page' if budgetseite else '')
             intro=f'<p>{q(cfg["einstieg"])}</p>' if cfg["einstieg"] else ''
             body=(f'<div class="{classes}"><div class="page-intro"><h1>{q(cfg["h1"])}</h1>{intro}</div>'
                   f'<div class="listing-controls">{filterleiste(group,sub)}{sort}</div>'
-                  +picks+karten(group,items,group==PCS and bool(sub))+beratung(group,sub,cfg,data))
+                  +picks+karten(group,items,budgetseite)+(budgetvergleich(items,cfg) if budgetseite else '')
+                  +beratung(group,sub,cfg,data))
             if group==PCS and not sub:
                 earlier=''.join(f'<li><a href="/{group}/angebote/{k}/">{q(p["name"])}</a></li>' for k,p in data.items() if not p['aktiv'])
                 if earlier:

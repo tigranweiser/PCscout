@@ -58,3 +58,11 @@ Die Zubehörübersicht zeigt alle veröffentlichten Zubehörvergleiche. Unter `z
 Auf der jeweiligen Kategorieseite führen die Themenlinks direkt zum passenden Artikel. Spiele kommen aus den Artikeldaten. Für ein Budget trägst du unter `budgetlinks` den Dateinamen des Vergleichs ohne `.json` und die Beschriftung ein. Bei Mäusen führt „Bis 50 €“ so zum Vergleich der drei kabellosen Modelle.
 
 Jeder öffentliche Vergleich erhält einen eigenen Titel, eine Beschreibung, eine Canonical-Adresse, strukturierte Daten und einen Sitemap-Eintrag. Dasselbe Modellpaar in umgekehrter Reihenfolge wird beim Bauen erkannt. Die vorhandenen Gaming-PC-Budgetseiten bleiben die Ziele für kaufnahe Suchanfragen dieser Preisklassen.
+
+## Die 14 Kaufhilfen pflegen
+
+Die Ratgeber haben je eine JSON-Datei unter `_pflege/ratgeber/` und einen gleichnamigen Text unter `_pflege/redaktion/`. Die Übersicht liest `thema` (pcs, hardware, zubehoer), `kartentitel`, `teaser` und `reihenfolge`. Der erste Eintrag wird groß angezeigt. Bei den älteren Geschenketexten bleibt die Kategorie Geschenkideen erhalten. Die Links in den Textvorlagen beginnen mit einem Schrägstrich. Der Aufbau macht daraus relative Links und aktualisiert die Einträge in der Übersicht.
+
+Die Platzhalter `@@mausformen@@`, `@@fps-check@@`, `@@platzcheck@@` und `@@webcam@@` verwenden dieselben Werkzeuge wie die Vergleiche. Die ersten beiden Einträge in `mausmodelle` sind beim Öffnen vorausgewählt. Weitere Modelle kommen aus dem Mauskatalog. Die Monitorgrößen und der SSD-Rechner verwenden `@@monitorformat@@` und `@@speicherbedarf@@`. Diese beiden Vorlagen stehen in `_pflege/vorlagen/`. Die Werkzeuge arbeiten lokal. Ein Zugangsschlüssel ist dafür nicht nötig.
+
+Wenn sich ein vorgestelltes Modell ändert, aktualisiere auch die Beispiele und Maßangaben in den Texten. Der interaktive Grafikkartencheck liest die Maße aus den aktiven Teileangeboten. Die Modellbeispiele im Fließtext sind redaktionell gepflegt.

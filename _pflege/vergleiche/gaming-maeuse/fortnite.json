@@ -5,7 +5,7 @@
   "kurztitel": "Fortnite-Mäuse im Pro-Vergleich",
   "beschreibung": "Welche Maus nutzen Peterbot und Malibuca? Vergleiche die fünf beliebtesten Mäuse aus 342 Fortnite-Profilen und lege ihre Formen direkt übereinander.",
   "teaser": "Fünf Pro-Modelle für Builds, Edits und schnelle Zielwechsel. Mit den Mäusen von Peterbot und Malibuca.",
-  "einleitung": "Eben ziehst du eine Wand hoch, im nächsten Moment bearbeitest du sie und zielst wieder auf deinen Gegner. Eine leichte Maus mit gut erreichbaren Seitentasten kann dir solche Wechsel in Fortnite erleichtern. Welche Form zu deinem Griff passt und womit die Fortnite-Pros spielen, siehst du im direkten Vergleich.",
+  "einleitung": "Du buildest eine Wall, machst einen Edit und musst sofort wieder auf deinen Gegner zielen. Eine leichte Maus mit gut erreichbaren Seitentasten kann dir solche Wechsel in Fortnite erleichtern. Welche Form zu deinem Griff passt und womit die Fortnite-Pros spielen, siehst du im direkten Vergleich.",
   "reihenfolge": 10,
   "groessenvergleich": true,
   "bild": {
@@ -87,7 +87,7 @@
           "url": "https://prosettings.net/players/queasy/"
         }
       ],
-      "kommentar": "Wenn beim Editieren viele Klicks aufeinanderfolgen, kannst du bei der Superstrike einstellen, wie früh die Haupttasten auslösen. Fang mit einer Einstellung an, die sich vertraut anfühlt, und taste dich von dort an einen früheren Auslösepunkt heran."
+      "kommentar": "Wenn du mehrere schnelle Edits hintereinander machst, kannst du bei der Superstrike einstellen, wie früh die Haupttasten auslösen. Fang mit einer Einstellung an, die sich vertraut anfühlt, und taste dich von dort an einen früheren Auslösepunkt heran."
     },
     {
       "produkt": "sl2",
@@ -145,7 +145,7 @@
     ],
     "budgettext": "Suchst du etwas Günstigeres für dein Fortnite-Setup? In unserem Budgetvergleich findest du drei",
     "rat_verweis": {"text": "Mauspad", "pfad": "/vergleiche/mauspads/mauspad-geheimtipps/"},
-    "rat": "Probier mit deinem gewohnten Griff aus, ob du beide Seitentasten bequem erreichst. Das hilft, wenn du sie fürs Bauen oder für einen Waffenplatz belegst. Lass auf dem Mauspad genug Platz für schnelle Drehungen. Falls du 8.000 Hz ausprobierst, behalte die Bildrate im Blick. Im Match kommt es vor allem darauf an, dass das Spiel flüssig läuft.",
+    "rat": "Probier mit deinem gewohnten Griff aus, ob du beide Seitentasten bequem erreichst. Das hilft, wenn auf den Seitentasten deine Build-Binds liegen oder du damit die Waffe wechselst. Lass auf dem Mauspad genug Platz für schnelle Drehungen. Falls du 8.000 Hz ausprobierst, behalte die Bildrate im Blick. Im Match kommt es vor allem darauf an, dass das Spiel flüssig läuft.",
     "fazit": "Für Fortnite würden wir zuerst zur Viper V3 Pro greifen. Wenn du Logitechs runderen Mausrücken magst, ist die Superlight 2 eine gute Alternative. Die X2 und X3 sind vor allem dann spannend, wenn du mit dem Auslösepunkt der Haupttasten experimentieren möchtest.",
     "fragen": [
       [

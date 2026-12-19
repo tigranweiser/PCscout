@@ -23,7 +23,7 @@
       "produkt": "g305",
       "urteil": "Für den günstigen Einstieg",
       "absaetze": [
-        "Wenn neben dem neuen PC noch Geld für eine Tastatur übrig bleiben soll, ist die G305 ein guter Anfang. Du steckst den kleinen Empfänger ein und kannst losspielen. Die beiden Tasten links reichen zum Beispiel für den Sprachchat und den Nahkampf. Eine AA-Batterie hält laut Logitech im Leistungsmodus bis zu 250 Stunden. Wer Ersatz in der Schublade hat, braucht beim Spielen keine Ladepause einzuplanen.",
+        "Wenn neben dem neuen PC noch Geld für eine Tastatur übrig bleiben soll, ist die G305 ein guter Anfang. Du steckst den kleinen Empfänger ein und kannst losspielen. Die beiden Seitentasten kannst du zum Beispiel mit Push-to-Talk oder einer Aktion im Spiel belegen. Eine AA-Batterie hält laut Logitech im Leistungsmodus bis zu 250 Stunden. Wer Ersatz in der Schublade hat, braucht beim Spielen keine Ladepause einzuplanen.",
         "Die G305 wiegt mit Batterie rund 99 Gramm. Das ist ein spürbarer Abstand zur gleich langen HyperX. Wenn du die Maus oft anhebst oder sie ohne Empfänger mit dem Notebook koppeln möchtest, lohnt ein Blick auf die Mini. Die G305 braucht ihren USB-Empfänger."
       ]
     },
@@ -87,7 +87,7 @@
         },
         {
           "typ": "p",
-          "text": "Daneben findest du oft zwei weitere Angaben. <strong>IPS</strong> beschreibt die maximale Bewegungsgeschwindigkeit, die ein Sensor erfassen kann. Die <strong>Abfragerate</strong> sagt, wie häufig die Maus Daten an den Rechner meldet. 1.000 Hz entsprechen einem möglichen Bericht pro Millisekunde. Wie schnell du eine Bewegung auf dem Monitor siehst, hängt außerdem vom Spiel und vom Bildschirm ab. Für die Wahl zwischen diesen drei Mäusen würde ich deshalb zuerst auf Form, Gewicht und Anschluss schauen."
+          "text": "Daneben findest du oft zwei weitere Angaben. <strong>IPS</strong> beschreibt die maximale Bewegungsgeschwindigkeit, die ein Sensor erfassen kann. Die <strong>Abfragerate</strong> sagt, wie häufig die Maus Daten an den Rechner meldet. Bei 1.000 Hz kann die Maus einmal pro Millisekunde Daten an den PC senden. Wie schnell du eine Bewegung auf dem Monitor siehst, hängt außerdem vom Spiel und vom Bildschirm ab. Für die Wahl zwischen diesen drei Mäusen würde ich deshalb zuerst auf Form, Gewicht und Anschluss schauen."
         },
         {
           "typ": "h3",
@@ -123,6 +123,10 @@
     {
       "pfad": "/vergleiche/gaming-maeuse/fortnite/",
       "titel": "Welche Mäuse spielen die Fortnite-Pros?"
+    },
+    {
+      "pfad": "/ratgeber/welche-gaming-maus-passt-zu-meiner-hand/",
+      "titel": "Welche Maus passt zu meiner Hand? Größen direkt vergleichen"
     }
   ],
   "groessenvergleich": true

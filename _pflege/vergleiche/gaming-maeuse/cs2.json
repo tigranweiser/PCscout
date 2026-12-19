@@ -5,7 +5,7 @@
   "kurztitel": "CS2-Mäuse im Pro-Vergleich",
   "beschreibung": "Welche Maus für Counter-Strike 2? Fünf Modelle aus 965 CS2-Setups mit Pro-Anteilen, Größenvergleich und den Mäusen von m0NESY, s1mple und device.",
   "teaser": "Von der Superlight 2 zur DeathAdder V4 Pro. Vergleiche die Formen und entdecke die Setups der CS2-Profis.",
-  "einleitung": "In Counter-Strike 2 musst du das Fadenkreuz schnell aufs Ziel ziehen und den Rückstoß beim Dauerfeuer kontrollieren. Wer mit niedriger Empfindlichkeit spielt, braucht für schnelle Drehungen entsprechend Platz auf dem Mauspad. Wie gut du die Maus dabei führst, hängt auch davon ab, wie sie in deiner Hand liegt. Wir haben die fünf beliebtesten Modelle aus den erfassten CS2-Setups für den Kauf eingeordnet.",
+  "einleitung": "In Counter-Strike 2 kommt es auf präzises Aim und gute Spray Control an. Wer mit niedriger Empfindlichkeit spielt, braucht für schnelle Drehungen entsprechend Platz auf dem Mauspad. Wie gut du die Maus dabei führst, hängt auch davon ab, wie sie in deiner Hand liegt. Wir vergleichen die fünf beliebtesten Mäuse aus den erfassten CS2-Setups und zeigen dir, welche zu dir passen könnte.",
   "reihenfolge": 11,
   "groessenvergleich": true,
   "bild": {
@@ -50,7 +50,7 @@
           "url": "https://prosettings.net/players/sh1ro/"
         }
       ],
-      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für Counter-Strike. Ihre neutrale Form ist ein guter Ausgangspunkt, wenn du noch herausfindest, wie viel Auflage du am Mausrücken brauchst."
+      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für Counter-Strike. Ihre neutrale Form ist ein guter Ausgangspunkt, wenn du noch nicht weißt, wie viel Halt deine Hand am hinteren Teil der Maus braucht."
     },
     {
       "produkt": "d4",
@@ -92,7 +92,7 @@
           "url": "https://prosettings.net/players/furiousss/"
         }
       ],
-      "kommentar": "Bei der X2 stellst du ein, wie weit du die Haupttaste drücken musst, bis sich ein Schuss löst. Wenn du häufig einen Winkel hältst, hilft ein etwas späterer Auslösepunkt gegen versehentliche Klicks."
+      "kommentar": "Bei der X2 stellst du ein, wie weit du die Haupttaste drücken musst, bis der Klick registriert wird. Wenn du häufig einen Winkel hältst, hilft ein etwas späterer Auslösepunkt gegen versehentliche Klicks."
     },
     {
       "produkt": "v4",
@@ -138,7 +138,7 @@
     ],
     "budgettext": "Wenn du für deine erste CS2-Maus weniger ausgeben möchtest, vergleichen wir hier drei",
     "rat_verweis": {"text": "kompakte Tastatur", "pfad": "/vergleiche/tastaturen/cs2/"},
-    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Ist die Tastatur im Weg, schieb sie etwas zur Seite. Auf einem schmalen Tisch kann auch eine kompakte Tastatur helfen. Für saubere Schüsse zählen ein gut platziertes Fadenkreuz und Übung mit dem Rückstoß mehr als eine hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
+    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Ist die Tastatur im Weg, schieb sie etwas zur Seite. Auf einem schmalen Tisch kann auch eine kompakte Tastatur helfen. Gutes Crosshair Placement und Übung beim Sprayen sind wichtiger als eine besonders hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
     "fazit": "Die Superlight 2 ist unter den erfassten CS2-Spielern am beliebtesten und unser Allround-Tipp. Für mehr Auflage an der rechten Hand bietet sich die DeathAdder V4 Pro an. Wenn dir eine flachere Form besser liegt, lohnt sich ein Blick auf die Viper V3 Pro.",
     "fragen": [
       [

@@ -24,107 +24,209 @@
     "titel": "Bester Gaming-PC bis 1.000 €? Unsere Empfehlungen",
     "beschreibung": "Welcher Gaming-PC bis 1.000 Euro passt zu dir? Vergleiche Grafikkarte, Prozessor, SSD und Windows für den Einstieg in Full HD.",
     "h1": "Gaming-PCs bis 1.000 € – unsere Empfehlungen",
-    "einstieg": "Du spielst in Full HD? Vergleiche die Grafikkarten und den Platz für deine Spiele.",
+    "einstieg": "Wir wählen die Gaming-PCs bis 1.000 Euro redaktionell aus und vergleichen Grafikkarte, Speicher und Ausstattung. So findest du einen Rechner für Full HD, der zu deinem Budget passt.",
     "ratgeber": [
       "gaming-pc-bis-1000-euro-vergleichen",
       "Gaming-PCs bis 1.000 Euro selbst vergleichen"
     ],
     "abschnitte": [
       [
-        "Welchen Gaming-PC würden wir bis 1.000 Euro wählen?",
-        "Wenn Monitor und Zubehör schon bei dir stehen, würden wir uns zuerst den <a href=\"/gaming-pcs/angebote/csl-a16002-rtx-5060/\">CSL A16002</a> ansehen. Er kombiniert die RTX 5060 mit einem Ryzen 7 5700 und einer 1-TB-SSD. Gegenüber dem A16001 bekommst du doppelt so viel Platz für deine Spiele. Windows 11 Pro ist bei beiden installiert."
+        "Welchen Gaming-PC würden wir bis 1.000 Euro kaufen?",
+        "<strong>Unsere Empfehlung für die meisten:</strong> Wenn Monitor und Zubehör schon bei dir stehen, würden wir uns zuerst den <a href=\"/gaming-pcs/angebote/csl-a16002-rtx-5060/\">CSL A16002</a> ansehen. Er kombiniert die RTX 5060 mit einem Ryzen 7 5700 und einer 1-TB-SSD. Gegenüber dem A16001 bekommst du doppelt so viel Platz für deine Spiele. Der Richtwert schöpft allerdings die 1.000 Euro bereits aus. Prüfe deshalb den tatsächlichen Gesamtpreis vor der Bestellung.",
+        "<strong>Günstiger Einstieg:</strong> Der <a href=\"/gaming-pcs/angebote/shinobee-8097-rtx-3050/\">shinobee 8097</a> ist der günstigste Rechner in unserer Auswahl. Für weniger anspruchsvolle Spiele kann seine RTX 3050 mit 6 GB ausreichen. Mit ihm bleibt mehr vom Budget für Zubehör übrig. Für neue, grafisch aufwendige Spiele solltest du die Einschränkungen dieser Grafikkarte und des älteren Prozessors beachten.",
+        "<strong>Alternative unterhalb der Obergrenze:</strong> Der <a href=\"/gaming-pcs/angebote/csl-a16001-rtx-5050/\">CSL A16001</a> bietet eine RTX 5050 mit 8 GB und einen Richtwert von rund 920 Euro. Bei einem geringen tatsächlichen Preisunterschied würden wir den A16002 wegen der größeren SSD und der höheren Grafikkartenklasse bevorzugen."
       ],
       [
-        "Wann reicht ein günstigerer Rechner?",
-        "Wenn du oft dieselben zwei Spiele startest und kaum Videos speicherst, reichen dir vielleicht die 500 GB des <a href=\"/gaming-pcs/angebote/csl-a16001-rtx-5050/\">CSL A16001</a>. Für weniger anspruchsvolle Spiele kommt auch der <a href=\"/gaming-pcs/angebote/shinobee-8097-rtx-3050/\">shinobee 8097</a> infrage. Seine RTX 3050 bringt 6 GB Grafikspeicher mit. Prüfe bei neueren Spielen, wie gut genau diese Variante abschneidet."
+        "Was sollte ein guter Gaming-PC bis 1.000 Euro haben?",
+        "Beim Spielen in Full HD (1.920 × 1.080 Pixel) ist die Grafikkarte besonders wichtig. Sie berechnet das Bild. Schau auf das genaue Modell und seine Leistung in deinen Spielen. Die Menge an Grafikspeicher allein verrät dir noch nicht, wie schnell die Karte ist. Für hohe Bildraten mit niedrigen Grafikeinstellungen spielt auch der Prozessor eine wichtige Rolle.",
+        "Alle drei PCs haben 16 GB Arbeitsspeicher. Für viele Spiele ist das ein brauchbarer Einstieg. Entscheidend für die tägliche Nutzung ist auch die SSD. Auf 500 oder 512 GB passen weniger große Spiele, weil Windows und Programme einen Teil davon belegen. Eine SSD mit 1 TB lässt mehr Platz für deine Spielebibliothek. In unserem Ratgeber <a href=\"/ratgeber/wie-viel-ssd-speicher-gaming-pc/\">Wie viel SSD-Speicher brauchst du?</a> erklären wir die Unterschiede.",
+        "Windows 11 Pro ist bei allen drei Konfigurationen angegeben. Wenn du kabellos ins Internet willst, prüfe die Netzwerkausstattung. Beim shinobee ist ein USB-WLAN-Adapter angegeben, bei den beiden CSL-Modellen nur LAN. Mehr dazu im Ratgeber über <a href=\"/ratgeber/hat-mein-gaming-pc-wlan/\">WLAN beim Gaming-PC</a>."
       ],
       [
         "Was, wenn 1.000 Euro für alles reichen müssen?",
-        "Zieh die Kosten für <a href=\"/vergleiche/monitore/\">Monitor</a>, <a href=\"/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/\">Maus bis 50 Euro</a> und <a href=\"/vergleiche/tastaturen/\">Tastatur</a> zuerst ab. Steht der PC weit vom Router entfernt, achte außerdem auf WLAN. Hast du noch Spielraum nach oben, findest du <a href=\"/gaming-pcs/1000-bis-1500-euro/\">hier die nächsthöhere Preisklasse</a>."
+        "Zieh die Kosten für <a href=\"/vergleiche/monitore/\">Gaming-Monitore</a>, eine Maus und eine Tastatur zuerst ab. Wenn du noch Zubehör benötigst, kann der preiswertere PC die bessere Gesamtlösung sein."
       ]
     ],
     "bezugsmodelle": [
       "shinobee-8097-rtx-3050",
       "csl-a16001-rtx-5050",
       "csl-a16002-rtx-5060"
+    ],
+    "empfehlung": "csl-a16002-rtx-5060",
+    "faq": [
+      [
+        "Reicht ein Gaming-PC für 1.000 € für Fortnite und CS2?",
+        "Ja, für diese Spiele kommt ein PC dieser Klasse grundsätzlich infrage. Wie flüssig er läuft, hängt von den Grafikeinstellungen, dem Prozessor und deinem Monitor ab. Für hohe Bildraten würden wir vor dem Kauf unabhängige Messungen zur jeweiligen CPU und Grafikkarte prüfen."
+      ],
+      [
+        "Ist Windows bei den PCs schon dabei?",
+        "Bei allen drei ausgewählten Konfigurationen ist Windows 11 Pro angegeben. Prüfe im Angebot, ob die ausgewählte Variante den gleichen Lieferumfang hat."
+      ],
+      [
+        "Kann ich den PC später aufrüsten?",
+        "Arbeitsspeicher und SSD lassen sich häufig erweitern. Ob ein späterer Grafikkarten- oder Prozessorwechsel möglich ist, hängt vom Mainboard, Netzteil, Gehäuse und der Kühlung ab. Schau vor dem Kauf auf freie Steckplätze und die genaue Anschlussausstattung."
+      ],
+      [
+        "Lohnt sich der Sprung auf 1.500 €?",
+        "Das kann sich lohnen, wenn du mehr Grafikleistung, mehr Arbeitsspeicher oder Reserven für anspruchsvollere Spiele brauchst. In unserem Ratgeber <a href=\"/ratgeber/gaming-pc-1000-oder-1500-euro/\">Gaming-PC für 1.000 oder 1.500 Euro</a> findest du konkrete Unterschiede zwischen den beiden Preisklassen."
+      ],
+      [
+        "Brauche ich zusätzlich Monitor, Maus und Tastatur?",
+        "Ja, sofern du diese Geräte noch nicht hast. Bei Fertig-PCs sind sie nicht automatisch enthalten. Für ein knappes Budget findest du bei uns <a href=\"/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/\">kabellose Mäuse bis 50 Euro</a> und passende <a href=\"/vergleiche/tastaturen/\">Tastaturen</a>."
+      ]
     ]
   },
   "1000-bis-1500-euro": {
     "titel": "Gaming-PC bis 1.500 € – unsere Empfehlungen im Vergleich",
     "beschreibung": "Gaming-PCs von 1.000 bis 1.500 Euro im Vergleich. Finde heraus, wann du von mehr Grafikspeicher, 32 GB RAM oder integriertem WLAN profitierst.",
     "h1": "Gaming-PCs von 1.000 bis 1.500 €",
-    "einstieg": "",
+    "einstieg": "Für unsere redaktionelle Auswahl bis 1.500 Euro schauen wir besonders auf Grafikleistung, Speicher und Alltagstauglichkeit. Vergleiche die PCs für Full HD und den Einstieg in WQHD.",
     "ratgeber": [
-      "gaming-pc-kosten-2026",
-      "Was kostet ein guter Gaming-PC mit allem, was du brauchst?"
+      "gaming-pc-1000-oder-1500-euro",
+      "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?"
     ],
     "abschnitte": [
       [
-        "Welcher Gaming-PC passt zu dir, wenn bei 1.500 Euro Schluss ist?",
-        "Wenn du viele Grafikmods oder große Texturpakete nutzt, schau dir den <a href=\"/gaming-pcs/angebote/shinobee-8690-rx-9060-xt/\">shinobee 8690</a> an. Die Radeon RX 9060 XT hat hier 16 GB Grafikspeicher. Bei Spielen wie Counter-Strike 2 mit niedrigen Grafikeinstellungen ist dagegen oft der Prozessor entscheidend. Schau dir für den älteren Ryzen 9 3900 deshalb Messungen zu deinem Spiel an."
+        "Welchen Gaming-PC würden wir bis 1.500 Euro wählen?",
+        "<strong>Für die meisten, die Wert auf hohe Grafikeinstellungen legen:</strong> Der <a href=\"/gaming-pcs/angebote/shinobee-8690-rx-9060-xt/\">shinobee 8690</a> ist unser erster Blick für dieses Budget. Er kombiniert eine RX 9060 XT mit 16 GB Grafikspeicher, 32 GB RAM und 1 TB SSD. Der Ryzen 9 3900 ist allerdings ein älterer Prozessor. Für niedrige Grafikeinstellungen und sehr hohe Bildraten würden wir deshalb auch die CPU-Leistung der Alternativen vergleichen.",
+        "<strong>Wenn du integriertes WLAN oder eine NVIDIA-Grafikkarte möchtest:</strong> Der <a href=\"/gaming-pcs/angebote/cyberpowerpc-wyvern-rtx-5060-ti/\">CyberPowerPC Wyvern</a> verbindet sich über Wi-Fi 5 mit dem Router. Die RTX 5060 Ti verfügt hier über 8 GB Grafikspeicher. 16 GB RAM sind verbaut.",
+        "<strong>Wenn du nebenbei streamst oder viele Apps nutzt:</strong> Der <a href=\"/gaming-pcs/angebote/csl-a16004-rtx-5060-ti/\">CSL A16004</a> hat ebenfalls eine RTX 5060 Ti mit 8 GB, aber doppelt so viel Arbeitsspeicher wie der Wyvern. Das schafft Spielraum für OBS, Browser und Discord. WLAN ist bei diesem Modell nicht angegeben."
       ],
       [
-        "Wyvern oder CSL mit RTX 5060 Ti?",
-        "Beide Grafikkarten haben 8 GB Speicher. Der <a href=\"/gaming-pcs/angebote/cyberpowerpc-wyvern-rtx-5060-ti/\">Wyvern</a> verbindet sich über Wi-Fi 5 mit dem Router. Beim <a href=\"/gaming-pcs/angebote/csl-a16004-rtx-5060-ti/\">CSL A16004</a> bekommst du mit 32 GB doppelt so viel Arbeitsspeicher. Das ist praktisch, wenn neben deinem Spiel noch OBS, ein Browser und Discord laufen. Wenn du dich im Stream zeigen möchtest, plane auch eine <a href=\"/vergleiche/webcams/beste-webcams-zum-streamen/\">Webcam für OBS</a> ein."
+        "Worauf solltest du zwischen 1.000 und 1.500 Euro achten?",
+        "Wer von Full HD auf WQHD (2.560 × 1.440 Pixel) wechselt, muss pro Bild mehr Pixel berechnen lassen. Deshalb lohnt es sich, vor allem die Grafikkarte mit Tests bei deiner Auflösung zu vergleichen. 16 GB Grafikspeicher können bei hohen Details helfen, sind aber kein Maß für die reine Bildrate. Unser Vergleich zur <a href=\"/ratgeber/rtx-5060-ti-8-oder-16-gb-fertig-pc/\">RTX 5060 Ti mit 8 oder 16 GB</a> erklärt, was der zusätzliche Speicher bringt.",
+        "Alle drei Modelle haben 1 TB SSD. Für eine große Sammlung installierter Spiele kann das dennoch knapp werden. Möchtest du parallel streamen oder mehrere Programme offen lassen, können 32 GB Arbeitsspeicher sinnvoll sein. Bei gleichem Grafikkartenmodell sind zusätzliche 16 GB RAM jedoch kein garantierter Anstieg der Bildrate. Was für dich passt, erklären wir in <a href=\"/ratgeber/16-oder-32-gb-ram-2026/\">16 oder 32 GB RAM</a>.",
+        "Wenn du über WLAN spielst, achte auf den Unterschied zwischen integriertem WLAN und einem USB-Adapter. Der Wyvern hat Wi-Fi 5, der shinobee einen USB-WLAN-Adapter. Ein kabelgebundener LAN-Anschluss kann für eine stabile Verbindung sinnvoll sein."
       ],
       [
         "Brauchst du noch einen Monitor oder eine Maus?",
-        "Sollen 1.500 Euro für dein ganzes Setup reichen, zieh das Zubehör zuerst ab. In unseren <a href=\"/vergleiche/\">Vergleichen für Gaming-Zubehör</a> findest du <a href=\"/vergleiche/monitore/\">Monitore nach Spiel</a>, <a href=\"/vergleiche/gaming-maeuse/\">Gaming-Mäuse</a> und <a href=\"/vergleiche/tastaturen/\">Tastaturen</a>. Wenn für den Rechner noch etwa 1.000 Euro bleiben, schau dir auch die <a href=\"/gaming-pcs/bis-1000-euro/\">günstigeren Fertig-PCs</a> an."
+        "Sollen 1.500 Euro für dein ganzes Setup reichen, zieh das Zubehör zuerst ab. In unseren Vergleichen findest du <a href=\"/vergleiche/monitore/\">Gaming-Monitore</a>, <a href=\"/vergleiche/gaming-maeuse/\">Gaming-Mäuse</a> und <a href=\"/vergleiche/tastaturen/\">Tastaturen</a>. Wenn für den Rechner noch etwa 1.000 Euro bleiben, schau dir auch die <a href=\"/gaming-pcs/bis-1000-euro/\">Fertig-PCs bis 1.000 Euro</a> an."
       ]
     ],
     "bezugsmodelle": [
       "shinobee-8690-rx-9060-xt",
       "cyberpowerpc-wyvern-rtx-5060-ti",
       "csl-a16004-rtx-5060-ti"
+    ],
+    "empfehlung": "shinobee-8690-rx-9060-xt",
+    "faq": [
+      [
+        "Ist ein Gaming-PC bis 1.500 € gut für WQHD?",
+        "Die ausgewählten Grafikkarten kommen für WQHD infrage. Bei anspruchsvollen Spielen musst du je nach Modell und gewünschter Bildrate möglicherweise Details reduzieren. Vergleiche die genaue Grafikkarte in Messungen zu deinen Spielen."
+      ],
+      [
+        "Sind 32 GB RAM in dieser Preisklasse nötig?",
+        "Für viele Spiele reichen 16 GB. Bei Streaming, großen Mods oder mehreren parallel laufenden Programmen bieten 32 GB mehr Reserve."
+      ],
+      [
+        "Sind Windows und WLAN bereits enthalten?",
+        "Bei allen drei PCs ist Windows 11 angegeben. Der shinobee und der CSL haben die Pro-Ausgabe, der Wyvern hat Home. Beim CSL ist nur LAN angegeben."
+      ],
+      [
+        "Wann lohnt sich ein Gaming-PC bis 2.000 €?",
+        "Wenn du bei WQHD mehr Grafikdetails und höhere Bildraten anstrebst, lohnt sich ein Blick auf die <a href=\"/gaming-pcs/1500-bis-2000-euro/\">Gaming-PCs von 1.500 bis 2.000 Euro</a>. Achte darauf, welche Verbesserungen du für den Aufpreis tatsächlich erhältst."
+      ]
     ]
   },
   "1500-bis-2000-euro": {
     "titel": "Gaming-PC bis 2.000 € – Ausstattung im Vergleich",
     "beschreibung": "Gaming-PCs von 1.500 bis 2.000 Euro für WQHD. Vergleiche die Leistungsklasse der Grafikkarten, den Grafikspeicher und die Ausstattung.",
     "h1": "Gaming-PCs von 1.500 bis 2.000 €",
-    "einstieg": "Für einen WQHD-Monitor lohnt es sich, die Grafikkarte genauer anzusehen. Die Größe des Grafikspeichers sagt dabei nur einen Teil über die Leistung in deinen Spielen aus.",
+    "einstieg": "Unsere redaktionelle Auswahl für 1.500 bis 2.000 Euro konzentriert sich auf die Grafikkarte und eine sinnvolle Ausstattung für WQHD. Vergleiche, wofür sich der Aufpreis lohnt.",
     "ratgeber": [
       "gaming-pc-kosten-2026",
       "Was kostet ein guter Gaming-PC mit allem, was du brauchst?"
     ],
     "abschnitte": [
       [
-        "Was bringt die RTX 5070 gegenüber der RTX 5060 Ti?",
-        "Der <a href=\"/gaming-pcs/angebote/memory-pc-de61238-rtx-5060-ti-16gb/\">Memory PC DE61238</a> und der <a href=\"/gaming-pcs/angebote/megaport-falcon-408-de-rtx-5070/\">Megaport Falcon</a> haben beide einen Ryzen 7 5700X, 32 GB DDR4 und 1 TB SSD. Für die Wahl zwischen beiden kannst du dich deshalb gut auf die Grafikkarte konzentrieren.",
-        "Die RTX 5070 im Falcon hat 12 GB Grafikspeicher. Die RTX 5060 Ti im Memory PC hat 16 GB, was bei umfangreichen Texturmods helfen kann. Für möglichst viele Bilder pro Sekunde in WQHD würden wir zuerst die RTX 5070 prüfen. Sieh dir dazu Benchmarks mit 2.560 × 1.440 Pixeln und deinen bevorzugten Grafikeinstellungen an."
+        "Welcher Gaming-PC passt zu dir, wenn bei 2.000 Euro Schluss ist?",
+        "<strong>Unsere Empfehlung für WQHD:</strong> Den <a href=\"/gaming-pcs/angebote/megaport-falcon-408-de-rtx-5070/\">Megaport Falcon</a> würden wir zuerst ansehen, wenn dir hohe Bildraten bei 2.560 × 1.440 Pixeln besonders wichtig sind. Seine RTX 5070 gehört zur höheren Grafikkartenklasse. WLAN und Bluetooth sind angegeben. Die kleinere Speichermenge der Grafikkarte solltest du bei besonders speicherintensiven Spielen und Mods berücksichtigen.",
+        "<strong>Günstigere Alternative:</strong> Der <a href=\"/gaming-pcs/angebote/memory-pc-de61238-rtx-5060-ti-16gb/\">Memory PC DE61238</a> enthält eine RTX 5060 Ti mit 16 GB Grafikspeicher. Die größere Speichermenge kann bei umfangreichen Mods hilfreich sein. Der Richtwert liegt rund 230 Euro unter dem des Falcon. Beide PCs haben den Ryzen 7 5700X, 32 GB DDR4 und 1 TB SSD."
       ],
       [
-        "Was passt zu deinem Bildschirm?",
-        "Vergleiche Auflösung und Bildwiederholrate in unseren <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a>. Wenn du in Full HD spielst und mit weniger Details zufrieden bist, kommt vielleicht schon ein <a href=\"/gaming-pcs/1000-bis-1500-euro/\">PC bis 1.500 Euro</a> infrage."
+        "Was macht in dieser Preisklasse den Unterschied?",
+        "Die RTX 5070 im Falcon hat 12 GB Grafikspeicher. Die RTX 5060 Ti im Memory PC hat 16 GB. Mehr Grafikspeicher ist nicht automatisch gleichbedeutend mit höherer Leistung. Er hilft, wenn ein Spiel mehr Daten im Speicher der Grafikkarte unterbringen muss. Für deine Kaufentscheidung würden wir unabhängige WQHD-Benchmarks des exakten Grafikkartenmodells heranziehen. Unser Ratgeber zur <a href=\"/ratgeber/rtx-5060-ti-8-oder-16-gb-fertig-pc/\">RTX 5060 Ti mit 8 oder 16 GB</a> hilft dir, den Speicherbedarf einzuordnen.",
+        "Beide Modelle setzen auf AM4 mit DDR4. Die 32 GB Arbeitsspeicher bieten Spielraum für Spiele und Programme nebenbei. Möchtest du später einen Prozessor für den neueren AM5-Sockel einbauen, müsstest du auch das Mainboard und den Arbeitsspeicher wechseln. Plane einen solchen Wechsel bei der Kaufentscheidung mit ein.",
+        "Eine SSD mit 1 TB ist bei beiden Konfigurationen angegeben. Beim Memory PC ist der einzige M.2-Steckplatz belegt. Für zusätzlichen Speicher kommt eine SSD am SATA-Anschluss infrage, sofern ein Anschluss frei ist. Weil der Grafikprozessor und die übrige Ausstattung nicht alles über die praktische Nutzung sagen, lohnt es sich auch, <a href=\"/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/\">weitere Preisunterschiede bei Fertig-PCs</a> zu verstehen."
+      ],
+      [
+        "Welcher Bildschirm passt zu einem PC bis 2.000 Euro?",
+        "Wenn du einen WQHD-Monitor mit hoher Bildwiederholrate verwendest, ist die Grafikkarte für viele Spiele eine gute Stelle, um das Budget einzusetzen. In unseren Vergleichen für <a href=\"/vergleiche/monitore/\">Gaming-Monitore</a> kannst du Bildrate und Hertz abgleichen. Für Full HD kann schon ein <a href=\"/gaming-pcs/1000-bis-1500-euro/\">Gaming-PC bis 1.500 Euro</a> ausreichen."
       ]
     ],
     "bezugsmodelle": [
       "memory-pc-de61238-rtx-5060-ti-16gb",
       "megaport-falcon-408-de-rtx-5070"
+    ],
+    "empfehlung": "megaport-falcon-408-de-rtx-5070",
+    "faq": [
+      [
+        "Lohnt sich ein Gaming-PC bis 2.000 € für 4K?",
+        "Du kannst mit passenden Grafikeinstellungen auch in 4K spielen. Bei anspruchsvollen Spielen steigen die Anforderungen gegenüber WQHD deutlich. Prüfe daher Messungen bei 4K zu deinen Spielen und deiner gewünschten Bildrate."
+      ],
+      [
+        "Ist WLAN bei beiden PCs dabei?",
+        "Beim Megaport ist Wi-Fi 5 angegeben. Beim Memory PC ist Gigabit-LAN vermerkt. Falls du dort WLAN benötigst, kläre die Ausstattung vor der Bestellung."
+      ],
+      [
+        "Reicht eine SSD mit 1 TB?",
+        "Für eine überschaubare Sammlung an Spielen häufig schon. Falls du viele große Titel gleichzeitig installiert lässt oder Videos aufnimmst, kann mehr Speicher sinnvoll sein. Weitere Hinweise findest du unter <a href=\"/ratgeber/wie-viel-ssd-speicher-gaming-pc/\">Wie viel SSD-Speicher brauchst du?</a>."
+      ],
+      [
+        "Wann lohnt sich der Sprung über 2.000 €?",
+        "Ein höheres Budget kann bei anspruchsvollen 4K-Spielen oder sehr hohen Bildraten helfen. Vergleiche dazu die <a href=\"/gaming-pcs/ab-2000-euro/\">Gaming-PCs über 2.000 Euro</a> und achte darauf, ob der Unterschied bei Grafikkarte oder Prozessor für deine Spiele relevant ist."
+      ]
     ]
   },
   "ab-2000-euro": {
     "titel": "Gaming-PC über 2.000 € – wann lohnt sich das Budget?",
     "beschreibung": "Gaming-PCs über 2.000 Euro im Vergleich. Welche Rolle Prozessor, Grafikkarte, RAM und Plattform für hohe Bildraten oder 4K spielen.",
     "h1": "Gaming-PCs über 2.000 €",
-    "einstieg": "Spielst du mit hohen Details in 4K oder willst du in schnellen Shootern möglichst viele Bilder pro Sekunde erreichen? Davon hängt ab, ob du vor allem in die Grafikkarte oder auch in den Prozessor investieren solltest.",
+    "einstieg": "Bei unserer redaktionellen Auswahl über 2.000 Euro achten wir auf die Grafikkarte, den Prozessor und die Plattform. Je nach Spiel und Bildschirm kann sich ein unterschiedlicher Schwerpunkt lohnen.",
     "ratgeber": [
-      "gaming-pc-kosten-2026",
-      "Was kostet ein guter Gaming-PC mit allem, was du brauchst?"
+      "gaming-pcs-gleiche-grafikkarte-preisunterschied",
+      "Warum kosten Fertig-PCs mit gleicher Grafikkarte unterschiedlich viel?"
     ],
     "abschnitte": [
       [
-        "Zwei Ark-Curve-PCs – was ist der Unterschied?",
-        "Beim <a href=\"/gaming-pcs/angebote/cyberpowerpc-ark-curve-rx-9070-xt/\">Ark Curve mit RX 9070 XT</a> stehen die Grafikkarte mit 16 GB und ein Ryzen 7 5700X im Mittelpunkt. Die <a href=\"/gaming-pcs/angebote/cyberpowerpc-ark-curve-rtx-5070-ti/\">Variante mit RTX 5070 Ti</a> kombiniert ebenfalls 16 GB Grafikspeicher mit einem Ryzen 7 9800X3D und DDR5. Das Gehäuse ist bei beiden schwarz. Achte deshalb im Shop besonders auf den Namen der Grafikkarte und die Modellnummer."
+        "Welchen Gaming-PC über 2.000 Euro würden wir wählen?",
+        "<strong>Unsere Empfehlung, wenn die Grafikkarte im Vordergrund steht:</strong> Beim <a href=\"/gaming-pcs/angebote/cyberpowerpc-ark-curve-rx-9070-xt/\">Ark Curve mit RX 9070 XT</a> bekommst du eine RX 9070 XT mit 16 GB Grafikspeicher, einen Ryzen 7 5700X und 32 GB DDR4. Mit einem Richtwert von rund 2.060 Euro liegt er deutlich näher an der unteren Budgetgrenze. Bevor du mehr ausgibst, prüfe, ob er die Bildrate erreicht, die du mit deinem Monitor nutzen möchtest.",
+        "<strong>Wenn auch der Prozessor besonders wichtig ist:</strong> Die teurere <a href=\"/gaming-pcs/angebote/cyberpowerpc-ark-curve-rtx-5070-ti/\">Ark Curve mit RTX 5070 Ti</a> kombiniert eine RTX 5070 Ti mit 16 GB Grafikspeicher, einen Ryzen 7 9800X3D und DDR5. Der neuere Prozessor ist besonders interessant, wenn in deinen Spielen die CPU die Bildrate begrenzt. Die AM5-Plattform bietet außerdem eine andere Ausgangslage für spätere CPU-Upgrades."
       ],
       [
-        "Wann lohnt sich der stärkere Prozessor?",
-        "Für sehr hohe Bildraten in Wettkampfspielen mit reduzierten Details ist der Ryzen 7 9800X3D interessant. Wenn du dagegen in 4K spielst, schau dir zuerst die Grafikkarten in unabhängigen Tests an. Überprüfe auch, ob ein <a href=\"/gaming-pcs/1500-bis-2000-euro/\">Rechner unter 2.000 Euro</a> dein Ziel schon erreicht. In unseren <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du deine Bildrate mit der Hertz-Zahl des Bildschirms abgleichen."
+        "Wann lohnt sich der Aufpreis für einen teuren Gaming-PC?",
+        "Der Unterschied zwischen WQHD und 4K ist groß: Ein 4K-Bild enthält mehr als doppelt so viele Pixel wie WQHD. Bei anspruchsvollen Spielen und hohen Details entscheidet häufig die Grafikkarte darüber, welche Bildrate möglich ist. In schnellen Shootern mit reduzierten Grafikeinstellungen kann dagegen der Prozessor zum begrenzenden Faktor werden.",
+        "Beide Ark-Curve-Modelle haben 16 GB Grafikspeicher. Die Karten verwenden aber unterschiedliche Grafikprozessoren. Prüfe unabhängige Messungen deiner Spiele bei der Auflösung und den Details, die du tatsächlich verwendest. Auch Funktionen wie Raytracing können die Wahl der Grafikkarte beeinflussen. Überprüfe, ob ein <a href=\"/gaming-pcs/1500-bis-2000-euro/\">Gaming-PC unter 2.000 Euro</a> dein Ziel schon erreicht.",
+        "Bei beiden Konfigurationen sind 32 GB Arbeitsspeicher, 1 TB NVMe-SSD, ein 750-W-Netzteil und eine 240-mm-Wasserkühlung angegeben. Der günstigere Rechner nutzt DDR4, der teurere DDR5. Wenn du viele Spiele gleichzeitig installierst, kann bei beiden eine zusätzliche SSD sinnvoller sein als ein weiteres Upgrade des Arbeitsspeichers.",
+        "In dieser Preisklasse lohnt außerdem ein Blick auf die Kühlung, die genaue Netzteilbezeichnung, Anschlussmöglichkeiten und den Lieferumfang. Eine hohe Wattzahl oder eine Wasserkühlung allein sagt noch nicht aus, wie leise oder effizient der PC im Alltag ist."
+      ],
+      [
+        "Was sollte dein Monitor leisten?",
+        "Wenn du einen Bildschirm mit 60 Hz besitzt, kann ein sehr schneller Gaming-PC seine zusätzlichen Bildraten nur begrenzt sichtbar machen. Prüfe deshalb die Auflösung und Bildwiederholrate. Mit unseren <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du deine Bildrate mit der Hertz-Zahl abgleichen."
       ]
     ],
     "bezugsmodelle": [
       "cyberpowerpc-ark-curve-rx-9070-xt",
       "cyberpowerpc-ark-curve-rtx-5070-ti"
+    ],
+    "empfehlung": "cyberpowerpc-ark-curve-rx-9070-xt",
+    "faq": [
+      [
+        "Ist ein Gaming-PC über 2.000 € für 4K geeignet?",
+        "Die beiden Grafikmodelle kommen für anspruchsvolles Spielen in 4K infrage. Je nach Titel, Raytracing und Detailstufe können angepasste Einstellungen oder Upscaling nötig sein. Eine feste Bildrate lässt sich aus den technischen Daten allein nicht versprechen."
+      ],
+      [
+        "Brauche ich unbedingt einen X3D-Prozessor?",
+        "Das hängt davon ab, wo der Engpass in deinen Spielen liegt. Bei sehr hohen Bildraten und niedrigen Details kann er besonders interessant sein. Wenn hauptsächlich die Grafikkarte die Leistung begrenzt, lohnt sich der Aufpreis womöglich weniger."
+      ],
+      [
+        "Kann ich später den Prozessor austauschen?",
+        "Der Ark Curve mit RX 9070 XT nutzt AM4, die RTX-5070-Ti-Variante AM5. Ein Austausch setzt einen kompatiblen Prozessor, Mainboard und BIOS voraus. Bei einem Wechsel von AM4 auf AM5 müssen auch Mainboard und RAM ausgetauscht werden."
+      ],
+      [
+        "Wie viel SSD-Speicher und RAM brauche ich?",
+        "Beide Modelle haben 32 GB RAM und 1 TB SSD. Für viele Spiele und parallele Programme sind 32 GB ein guter Ausgangspunkt. Plane bei einer großen Spielebibliothek mehr SSD-Speicher ein. Unter <a href=\"/ratgeber/wie-viel-ssd-speicher-gaming-pc/\">Wie viel SSD-Speicher brauchst du?</a> erfährst du, wie du den Bedarf abschätzt."
+      ]
     ]
   },
   "pc-teile": {

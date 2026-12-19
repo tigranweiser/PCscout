@@ -5,7 +5,7 @@
   "h1": "RTX 5060 oder RTX 5070 im Fertig-PC?",
   "kurztitel": "RTX 5060 oder RTX 5070 im Fertig-PC?",
   "teaser": "CSL A16002 oder Megaport Falcon? Was sich für Full HD und WQHD lohnt und wann dir mehr Arbeitsspeicher hilft.",
-  "einleitung": "Du hast einen Monitor und möchtest wissen, welcher PC dazu passt? Für Full HD würden wir zuerst den CSL A16002 mit RTX 5060 prüfen. Wenn du auf einem WQHD-Bildschirm mit hohen Details spielst, ist der Megaport Falcon mit RTX 5070 besonders interessant. Die beiden Rechner unterscheiden sich auch beim Arbeitsspeicher und beim WLAN.",
+  "einleitung": "Du hast einen Monitor und möchtest wissen, welcher PC dazu passt? Für Full HD würden wir zuerst den CSL A16002 mit RTX 5060 prüfen. Wenn du auf einem WQHD-Bildschirm (2.560 × 1.440 Pixel) mit hohen Details spielst, ist der Megaport Falcon mit RTX 5070 besonders interessant. Die beiden Rechner unterscheiden sich auch beim Arbeitsspeicher und beim WLAN.",
   "lesezeit": 3,
   "bild": {
     "src": "/assets/img/guide-pc.webp",
@@ -45,7 +45,7 @@
         },
         {
           "typ": "p",
-          "text": "Such dir einen Benchmark für dein Lieblingsspiel und deine Auflösung. Vergleiche zuerst dieselben Grafikdetails ohne zusätzlich generierte Bilder. Erreicht die RTX 5060 schon dein Ziel, bringt dir ein schnellerer PC unter Umständen weniger als ein besserer Bildschirm. In den <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du deine Bildrate mit der Bildwiederholrate abgleichen."
+          "text": "Such nach einem Leistungstest für dein Lieblingsspiel und deine Auflösung. Vergleiche die FPS zunächst bei gleichen Grafikeinstellungen und ohne künstlich erzeugte Zwischenbilder. Erreicht die RTX 5060 schon dein Ziel, bringt dir ein schnellerer PC unter Umständen weniger als ein besserer Bildschirm. In den <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du sehen, wie gut deine FPS zu den Hertz des Monitors passen."
         }
       ]
     },
@@ -84,6 +84,10 @@
     {
       "titel": "Nvidia oder AMD für deine Spiele?",
       "pfad": "/ratgeber/nvidia-oder-amd-2026/"
+    },
+    {
+      "pfad": "/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/",
+      "titel": "Warum kosten zwei PCs mit RTX 5060 unterschiedlich viel?"
     }
   ]
 }

@@ -395,8 +395,9 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
             'articleSection':info['rubrik'],
             'author':{'@type':'Organization','name':'PCScout','url':ORIGIN+'/'},
             'mainEntityOfPage':{'@id':page['@id']},
-            'citation':info['quellen'],
         }
+        if info.get('quellen'):
+            story['citation'] = info['quellen']
         if liste:
             story['mainEntity'] = {'@id':absolute+'#auswahl'}
         graph.append(story)
@@ -404,6 +405,13 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
         seitenstil += '<link rel="stylesheet" href="/assets/redaktion.css">'
     schema = json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
     script = '<script src="/assets/mauswahl.js" defer></script>' if item and item.get('finder')=='mauswahl' else ''
+    if item and item.get('thema'):
+        seitenstil += '<link rel="stylesheet" href="/assets/ratgeber.css">'
+        if item['redaktion'].get('platzcheck'):
+            seitenstil += '<link rel="stylesheet" href="/assets/kaufhilfe.css">'
+            script += '<script src="/assets/gehaeuse.js" defer></script>'
+        if item['redaktion'].get('speicherbedarf'):
+            script += '<script src="/assets/ssd-rechner.js" defer></script>'
     if item and item.get('groessenvergleich'):
         script += '<script src="/assets/mausgroesse.js" defer></script>'
         seitenstil += '<link rel="stylesheet" href="/assets/mausgroesse.css">'
@@ -559,6 +567,10 @@ def bauen():
     if ratgeber:
         katalog = lesen('produkte/zubehoer.json')
         for item in ratgeber:
+            if item.get('mausmodelle'):
+                item['maeuse'] = [products['gaming-maeuse'][key] for key in item['mausmodelle']]
+            if item['redaktion'].get('platzcheck'):
+                item['komponenten'] = lesen('angebote/pc-teile.json')
             route = item['route']
             crumbs = [('Startseite','/'), ('Ratgeber',redaktion.RATGEBER), (item['kurztitel'],route)]
             contents = artikel_inhalt(item, {}, katalog)
