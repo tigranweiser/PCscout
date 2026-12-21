@@ -47,7 +47,7 @@
     "passt": "Windows und ein WLAN-Adapter sind dabei. Das spart Zubehör beim ersten PC.",
     "abwägen": "Mit 512 GB wird es bei mehreren großen Spielen schnell eng.",
     "einordnung": [
-      "Wenn du vor allem League of Legends oder ältere Spiele auf einem Full-HD-Monitor spielst, kannst du mit dem 8097 einsteigen. Die sechs Kerne des Ryzen 5 3500 und 16 GB Arbeitsspeicher reichen auch für Hausaufgaben und Streaming im Browser. Fürs WLAN liegt ein USB-Adapter bei.",
+      "Wenn du vor allem League of Legends oder ältere Spiele auf einem Full-HD-Monitor spielst, kannst du mit dem 8097 einsteigen. Der Ryzen 5 3500 und 16 GB RAM reichen auch für den Alltag, etwa für Videostreams und Büroarbeit. Fürs WLAN liegt ein USB-Adapter bei.",
       "Die RTX 3050 hat hier 6 GB Grafikspeicher. Bei aufwendigen Spielen musst du unter Umständen die Texturqualität reduzieren. Schau vor dem Kauf auch nach, wie viel Platz deine Spiele zusammen brauchen. Von den 512 GB der SSD geht ein Teil für Windows ab."
     ],
     "alternative": "csl-a16001-rtx-5050"
@@ -156,10 +156,14 @@
     "passt": "Die RTX 5060 und 1 TB Speicher machen den CSL zur ersten Wahl, wenn du mehrere Spiele installiert lässt.",
     "abwägen": "Für die Internetverbindung ist LAN angegeben. Kläre vor dem Kauf, ob du einen WLAN-Adapter brauchst.",
     "einordnung": [
-      "Wenn du nach der Schule zwischen Fortnite, einem Rennspiel und einer großen Story-Kampagne wechselst, ist die SSD ein guter Grund für den A16002. Sie bietet mit 1 TB doppelt so viel Platz wie ein Laufwerk mit 500 GB. Dazu kommen ein Ryzen 7 5700 mit acht Kernen und die RTX 5060.",
-      "Für Full HD ist das eine ausgewogene Kombination. Spielst du in WQHD mit sehr hohen Texturdetails, schau dir Messwerte zur 8-GB-Version an. Die 16 GB Arbeitsspeicher im PC und die 8 GB Grafikspeicher der Karte erfüllen unterschiedliche Aufgaben."
+      "Wenn du oft zwischen mehreren großen Spielen wechselst, ist die SSD ein guter Grund für den A16002. Mit 1 TB bietet sie doppelt so viel Platz wie die 500-GB-SSD im A16001. So musst du seltener ein Spiel löschen, um ein anderes zu installieren.",
+      "Der Ryzen 7 5700 und die RTX 5060 passen gut zusammen, wenn du in Full HD spielst. Für WQHD mit hohen Details lohnt sich ein Blick auf Tests der RTX 5060 mit 8 GB in deinen Lieblingsspielen. Beim A16002 ist ein LAN-Anschluss angegeben. Wenn du kein Netzwerkkabel legen möchtest, prüfe vor dem Kauf, ob der PC WLAN hat."
     ],
-    "alternative": "csl-a16001-rtx-5050"
+    "alternative": "csl-a16001-rtx-5050",
+    "ratgeber_link": {
+      "text": "ob der PC WLAN hat",
+      "pfad": "/ratgeber/hat-mein-gaming-pc-wlan/"
+    }
   },
   "shinobee-8690-rx-9060-xt": {
     "name": "shinobee 8690 mit Radeon RX 9060 XT",
@@ -207,7 +211,7 @@
     ],
     "details": "Ryzen 9 3900 · RX 9060 XT · 16 GB",
     "einsatz": "Spiele mit großen Texturen",
-    "passt": "16 GB Grafikspeicher und 32 GB RAM geben dir Spielraum für große Texturpakete und Mods.",
+    "passt": "Die 16 GB Grafikspeicher der RX 9060 XT sind besonders praktisch, wenn du mit hochauflösenden Texturen spielst.",
     "abwägen": "Der Ryzen 9 3900 ist ein älterer Prozessor. Für sehr hohe Bildraten lohnt ein Blick auf CPU-Tests.",
     "einordnung": [
       "Wenn du gerne umfangreiche Mods installierst oder in Rollenspielen hochauflösende Texturen nutzt, schau dir den 8690 an. Seine RX 9060 XT ist die Variante mit 16 GB Grafikspeicher. Dazu kommen 32 GB Arbeitsspeicher und eine SSD mit 1 TB.",

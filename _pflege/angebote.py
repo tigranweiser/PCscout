@@ -178,11 +178,16 @@ def alternativlink(group,p,data):
     replacement=p.get('alternative')
     if not replacement or not data.get(replacement,{}).get('aktiv'):
         return f'<a class="text-link" href="/{group}/">Aktuelle {GRUPPEN[group]} ansehen</a>'
-    lead='Auch interessant' if p['aktiv'] else 'Aktuelle Alternative'
-    text=p.get('vergleich',{}).get(replacement) if not p['aktiv'] else None
+    ziel=f'/{group}/angebote/{replacement}/'
+    name=q(data[replacement]["name"])
+    if p['aktiv']:
+        return ('<div class="method-line"><span class="store">Auch interessant</span>'
+                f'<a href="{ziel}" class="text-link">{name} <span aria-hidden="true">→</span></a></div>')
+    text=p.get('vergleich',{}).get(replacement)
     diff=f'<p class="pc-diff">{q(text)}</p>' if text else ''
-    return (diff+f'<div class="method-line"><span class="store">{lead}</span>'
-            f'<a href="/{group}/angebote/{replacement}/" class="text-link">{q(data[replacement]["name"])} <span aria-hidden="true">→</span></a></div>')
+    return (diff+f'<div class="method-line"><span class="store">{q(data[replacement]["kurz"])}</span>'
+            f'<a href="{ziel}" class="btn btn-dark" aria-label="Alternative ansehen – {name}">'
+            'Alternative ansehen <span aria-hidden="true">→</span></a></div>')
 
 
 def detail(group,p,data):
@@ -201,13 +206,26 @@ def detail(group,p,data):
         nextlink=alternativlink(group,p,data)
     else:
         head='Archiv'
-        akc=('<p class="availability-note">Dieses Modell gehört zu einer früheren Auswahl. Hier findest du die damalige Ausstattung.</p>'
+        akc=('<p class="availability-note">Dieses Modell gehört zu einer früheren Auswahl von PCScout.</p>'
              +alternativlink(group,p,data))
         captions='Symbolbild der früheren Konfiguration'
-        heading='Die frühere Konfiguration'
+        heading=p.get('einordnung_titel','Die frühere Konfiguration')
         paras=p['einordnung']
         nextlink=''
     intro=''.join(f'<p>{q(t)}</p>' for t in paras)
+    if p.get('ratgeber_link'):
+        link=p['ratgeber_link']
+        wort=q(link['text'])
+        if intro.count(wort)!=1 or not re.fullmatch(r'/ratgeber/[a-z0-9-]+/',link['pfad']):
+            raise ValueError('Ratgeberlink prüfen: '+p['anker'])
+        intro=intro.replace(wort,f'<a class="text-link" href="{link["pfad"]}">{wort}</a>')
+    details=p['details']
+    if group==PCS:
+        # Die beiden Speicherangaben bleiben aus dem jeweiligen Modell abgeleitet.
+        ram=re.match(r'(\d+ GB)\b',p['stichworte'][0])
+        if ram and re.search(r' · \d+ GB$',details):
+            details+=f' Grafikspeicher · {ram[1]} RAM'
+            details=details.replace(' GB','\u00a0GB').replace('GB RAM','GB\u00a0RAM')
     facts=''.join(f'<div><dt>{q(k)}</dt><dd>{q(v)}</dd></div>' for k,v in p['merkmale'].items())
     if group==PCS and p['aktiv']:
         intro+=('<p>Fehlt noch etwas für deinen Schreibtisch? Vergleiche '
@@ -219,8 +237,8 @@ def detail(group,p,data):
     return (f'<div class="wrap detail"><div class="detail-top"><figure class="product-figure">{foto(p)}'
             f'<figcaption>{captions}</figcaption></figure><div class="buy-side">'
             f'<div class="kicker"><span class="ticks" aria-hidden="true"></span>{GRUPPEN[group]} / {q(head)}</div>'
-            f'<h1>{model_title}</h1><p class="detail-sub">{q(p["details"])}</p>{akc}</div></div>'
-            f'<div class="detail-bottom"><section><h2>{heading}</h2>{intro}{nextlink}</section>'
+            f'<h1>{model_title}</h1><p class="detail-sub">{q(details)}</p>{akc}</div></div>'
+            f'<div class="detail-bottom"><section><h2>{q(heading)}</h2>{intro}{nextlink}</section>'
             f'<section><h2>Ausstattung im Überblick</h2><dl class="fact-list">{facts}</dl>'
             f'<a class="text-link" href="/{group}/{p["kategorie"]}/">{back} ansehen</a></section></div></div>')
 

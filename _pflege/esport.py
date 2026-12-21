@@ -16,7 +16,7 @@ def textblock(kennung, titel, text, verweis=None):
     inhalt = q(text)
     if verweis:
         wort, ziel = q(verweis['text']), q(verweis['pfad'])
-        if inhalt.count(wort) != 1 or not ziel.startswith('/vergleiche/'):
+        if inhalt.count(wort) != 1 or not ziel.startswith(('/vergleiche/', '/ratgeber/')):
             raise ValueError('Ungültiger Querverweis in der Kaufberatung')
         inhalt = inhalt.replace(wort, f'<a href="{ziel}">{wort}</a>')
     return f'<section class="mouse-section mouse-content" id="{kennung}"><h2>{q(titel)}</h2><p>{inhalt}</p></section>'

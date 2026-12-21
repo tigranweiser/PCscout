@@ -346,7 +346,8 @@
       "Prozessor": "AMD Ryzen 7 5700X",
       "Arbeitsspeicher": "16 GB DDR4, Dual Channel",
       "SSD": "500 GB SSD, NVMe",
-      "Betriebssystem": "Windows 11 Home"
+      "Betriebssystem": "Windows 11 Home",
+      "WLAN": "Wi-Fi 6 (802.11ax)"
     },
     "geprueft": "2026-12-10",
     "aktiv": false,
@@ -360,14 +361,20 @@
       "GPU": "GeForce RTX 5060 · 8 GB"
     },
     "seo_titel": "CAPTIVA Entry Gaming R10-3113 – Ausstattung und Alternative",
-    "seo_beschreibung": "CAPTIVA Entry Gaming R10-3113 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700X · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "seo_beschreibung": "Lohnt sich der Captiva R10-3113 mit RTX 5060 und Ryzen 7 5700X? Wir zeigen, wann die 500-GB-SSD knapp wird und was der CSL A16002 anders macht.",
     "einordnung": [
-      "Zum Ryzen 7 5700X kam eine RTX 5060 mit 8 GB. Die 500-GB-SSD war der wichtigste Unterschied zu vielen Konfigurationen mit derselben Grafikkarte und 1 TB Speicher."
+      "Wenn du in Full HD spielst und meist bei ein oder zwei Lieblingsspielen bleibst, kann der Captiva gut zu dir passen. WLAN ist laut Hersteller schon dabei. Wenn du dagegen regelmäßig zwischen mehreren großen Spielen wechselst, wird der Speicher schnell knapp. Bei ähnlichen Preisen würden wir dann den CSL mit 1 TB wählen. Im Vergleich zwischen Captiva und CSL siehst du, was die beiden PCs außer der SSD unterscheidet."
     ],
     "alternative": "csl-a16002-rtx-5060",
     "kategorie": "bis-1000-euro",
     "vergleich": {
-      "csl-a16002-rtx-5060": "Der CSL A16002 hat ebenfalls eine RTX 5060 und 16 GB RAM. Seine SSD fasst 1 TB statt 500 GB. Im CSL steckt ein Ryzen 7 5700 statt des Ryzen 7 5700X."
+      "csl-a16002-rtx-5060": "Der CSL A16002 hat dieselbe RTX 5060 und ebenfalls 16 GB RAM. Auf seine 1-TB-SSD passt doppelt so viel wie auf die 500-GB-SSD des Captiva. Beim Prozessor setzt CSL auf den Ryzen 7 5700, Captiva auf den 5700X."
+    },
+    "quelle_wlan": "https://www.captiva-power.de/produkte/gaming-pc/entry-gaming-r10-3113",
+    "einordnung_titel": "Für wen lohnt sich der Captiva R10-3113?",
+    "ratgeber_link": {
+      "text": "Vergleich zwischen Captiva und CSL",
+      "pfad": "/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/"
     }
   },
   "csl-sprint-5549-rx-9060-xt": {

@@ -1,9 +1,9 @@
 {
   "gaming-pcs": {
-    "titel": "Günstige Fertig-PCs – Gaming-PCs nach Budget",
-    "beschreibung": "Finde einen Gaming-PC für dein Budget. Vergleiche Fertig-PCs nach Grafikkarte, Prozessor, Speicher und Ausstattung für deine Spiele.",
-    "h1": "Fertig-PCs der Woche",
-    "einstieg": "Wähle dein Budget und vergleiche die Ausstattung. Zu jedem Gaming-PC zeigen wir dir, wofür er sich eignet und welche Kompromisse du beim Kauf eingehst.",
+    "titel": "Gaming-PCs nach Budget – Fertig-PCs im Vergleich",
+    "beschreibung": "Vergleiche Fertig-Gaming-PCs in vier Preisklassen und sieh, wann sich der Aufpreis für eine bessere Grafikkarte lohnt.",
+    "h1": "Gaming-PCs nach Budget im Vergleich",
+    "einstieg": "Wähle dein Budget. Wir zeigen dir, welcher PC zu deinen Spielen passt und wo du bei der Ausstattung sparen kannst.",
     "ratgeber": [
       "gaming-pc-kosten-2026",
       "Was kostet ein guter Gaming-PC mit allem, was du brauchst?"
@@ -22,7 +22,7 @@
   },
   "bis-1000-euro": {
     "titel": "Bester Gaming-PC bis 1.000 €? Unsere Empfehlungen",
-    "beschreibung": "Welcher Gaming-PC bis 1.000 Euro passt zu dir? Vergleiche Grafikkarte, Prozessor, SSD und Windows für den Einstieg in Full HD.",
+    "beschreibung": "Welcher Gaming-PC bis 1.000 Euro lohnt sich für Full HD? Vergleiche Grafikkarten und SSDs und sieh, bei welchen PCs Windows und WLAN dabei sind.",
     "h1": "Gaming-PCs bis 1.000 € – unsere Empfehlungen",
     "einstieg": "Wir wählen die Gaming-PCs bis 1.000 Euro redaktionell aus und vergleichen Grafikkarte, Speicher und Ausstattung. So findest du einen Rechner für Full HD, der zu deinem Budget passt.",
     "ratgeber": [
@@ -78,9 +78,9 @@
   },
   "1000-bis-1500-euro": {
     "titel": "Gaming-PC bis 1.500 € – unsere Empfehlungen im Vergleich",
-    "beschreibung": "Gaming-PCs von 1.000 bis 1.500 Euro im Vergleich. Finde heraus, wann du von mehr Grafikspeicher, 32 GB RAM oder integriertem WLAN profitierst.",
+    "beschreibung": "Gaming-PCs von 1.000 bis 1.500 Euro im Vergleich. Was bringen dir 16 GB Grafikspeicher beim Spielen und wann lohnen sich 32 GB RAM fürs Streaming?",
     "h1": "Gaming-PCs von 1.000 bis 1.500 €",
-    "einstieg": "Für unsere redaktionelle Auswahl bis 1.500 Euro schauen wir besonders auf Grafikleistung, Speicher und Alltagstauglichkeit. Vergleiche die PCs für Full HD und den Einstieg in WQHD.",
+    "einstieg": "Für diese Preisklasse haben wir drei Gaming-PCs ausgewählt. Wir zeigen dir, wann sich mehr Grafikspeicher lohnt und welcher PC zu dir passt, wenn du nebenbei streamst.",
     "ratgeber": [
       "gaming-pc-1000-oder-1500-euro",
       "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?"
@@ -88,7 +88,7 @@
     "abschnitte": [
       [
         "Welchen Gaming-PC würden wir bis 1.500 Euro wählen?",
-        "<strong>Für die meisten, die Wert auf hohe Grafikeinstellungen legen:</strong> Der <a href=\"/gaming-pcs/angebote/shinobee-8690-rx-9060-xt/\">shinobee 8690</a> ist unser erster Blick für dieses Budget. Er kombiniert eine RX 9060 XT mit 16 GB Grafikspeicher, 32 GB RAM und 1 TB SSD. Der Ryzen 9 3900 ist allerdings ein älterer Prozessor. Für niedrige Grafikeinstellungen und sehr hohe Bildraten würden wir deshalb auch die CPU-Leistung der Alternativen vergleichen.",
+        "<strong>Für hohe Grafikeinstellungen</strong> würden wir uns zuerst den <a href=\"/gaming-pcs/angebote/shinobee-8690-rx-9060-xt/\">shinobee 8690</a> ansehen. Er kombiniert eine RX 9060 XT mit 16 GB Grafikspeicher, 32 GB RAM und einer 1-TB-SSD. Der Ryzen 9 3900 ist allerdings ein älterer Prozessor. Wenn du in Shootern die Grafik für möglichst hohe Bildraten herunterstellst, lohnt sich deshalb auch ein Blick auf die Prozessoren der anderen beiden PCs.",
         "<strong>Wenn du integriertes WLAN oder eine NVIDIA-Grafikkarte möchtest:</strong> Der <a href=\"/gaming-pcs/angebote/cyberpowerpc-wyvern-rtx-5060-ti/\">CyberPowerPC Wyvern</a> verbindet sich über Wi-Fi 5 mit dem Router. Die RTX 5060 Ti verfügt hier über 8 GB Grafikspeicher. 16 GB RAM sind verbaut.",
         "<strong>Wenn du nebenbei streamst oder viele Apps nutzt:</strong> Der <a href=\"/gaming-pcs/angebote/csl-a16004-rtx-5060-ti/\">CSL A16004</a> hat ebenfalls eine RTX 5060 Ti mit 8 GB, aber doppelt so viel Arbeitsspeicher wie der Wyvern. Das schafft Spielraum für OBS, Browser und Discord. WLAN ist bei diesem Modell nicht angegeben."
       ],
@@ -180,7 +180,7 @@
   },
   "ab-2000-euro": {
     "titel": "Gaming-PC über 2.000 € – wann lohnt sich das Budget?",
-    "beschreibung": "Gaming-PCs über 2.000 Euro im Vergleich. Welche Rolle Prozessor, Grafikkarte, RAM und Plattform für hohe Bildraten oder 4K spielen.",
+    "beschreibung": "Gaming-PCs über 2.000 Euro für 4K und schnelle Shooter. Vergleiche die Grafikkarten und finde heraus, wann ein stärkerer Prozessor den Aufpreis wert ist.",
     "h1": "Gaming-PCs über 2.000 €",
     "einstieg": "Bei unserer redaktionellen Auswahl über 2.000 Euro achten wir auf die Grafikkarte, den Prozessor und die Plattform. Je nach Spiel und Bildschirm kann sich ein unterschiedlicher Schwerpunkt lohnen.",
     "ratgeber": [
@@ -202,7 +202,7 @@
       ],
       [
         "Was sollte dein Monitor leisten?",
-        "Wenn du einen Bildschirm mit 60 Hz besitzt, kann ein sehr schneller Gaming-PC seine zusätzlichen Bildraten nur begrenzt sichtbar machen. Prüfe deshalb die Auflösung und Bildwiederholrate. Mit unseren <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du deine Bildrate mit der Hertz-Zahl abgleichen."
+        "Ein 60-Hz-Monitor aktualisiert das Bild 60-mal pro Sekunde. Mit unseren <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> kannst du deine FPS mit der Bildwiederholrate abgleichen. Du spielst lieber auf dem Sofa? Dann schau dir an, <a href=\"/ratgeber/gaming-pc-am-4k-fernseher/\">was ein Gaming-PC am 4K-Fernseher leisten muss</a>."
       ]
     ],
     "bezugsmodelle": [
@@ -231,7 +231,7 @@
   },
   "pc-teile": {
     "titel": "PC-Teile im Vergleich – SSDs, RAM und Grafikkarten",
-    "beschreibung": "PC-Teile zum Aufrüsten. Vergleiche SSDs, RAM-Kits und Grafikkarten und prüfe vor dem Kauf die Modellnummer, Bauform und Anschlüsse.",
+    "beschreibung": "Mehr Platz für Spiele oder mehr FPS? Vergleiche SSDs, RAM und Grafikkarten und prüfe, ob deine neue Grafikkarte ins Gehäuse passt.",
     "h1": "Günstige PC-Teile im Vergleich",
     "einstieg": "Deine SSD ist voll, deine Spiele ruckeln oder dein PC wird langsam, sobald mehrere Programme laufen? Hier findest du passende Upgrades und die wichtigsten Hinweise zum Einbau.",
     "ratgeber": [
