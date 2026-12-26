@@ -1,5 +1,5 @@
 /* Kaufvergleiche im bestehenden PCScout-Layout */
-.cmp-home { border-block: 1px solid var(--rule); }
+.cmp-home { background: var(--band); border-block: 1px solid var(--rule); }
 .cmp-home .block { padding-block: clamp(38px, 4vw, 64px); }
 .cmp-feature {
   display: grid;
@@ -7,14 +7,14 @@
   align-items: stretch;
   overflow: hidden;
   background: white;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--panel-line);
   border-radius: 12px;
   color: var(--ink);
   text-decoration: none;
 }
 .cmp-feature:hover { border-color: #84996d; }
 .cmp-feature:hover h3, .cmp-feature:hover h2 { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .14em; }
-.cmp-feature-art { display: grid; align-items: center; overflow: hidden; background: #e9ede3; }
+.cmp-feature-art { display: grid; align-items: center; overflow: hidden; background: var(--photo); }
 .cmp-feature-art img { display: block; width: 100%; height: auto; }
 .cmp-feature-copy { align-self: center; padding: clamp(23px, 3.5vw, 54px); }
 .cmp-label { display: inline-block; margin: 0 0 .7rem; color: var(--green); font: 650 .78rem/1.35 var(--mono); letter-spacing: .035em; }
@@ -33,7 +33,7 @@
 .mouse-heading p { max-width: 55ch; color: #414b43; font-size: 1.06rem; line-height: 1.65; margin: 1rem 0 0; }
 .mouse-reading { display: block; margin-top: .85rem; color: var(--muted); font-size: .85rem; }
 .mouse-hero figure { margin: 0; }
-.mouse-hero figure img { display: block; width: 100%; height: auto; border-radius: 10px; background: #e9ede3; }
+.mouse-hero figure img { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--photo); }
 .mouse-hero figcaption { margin-top: .35rem; color: var(--muted); font-size: .82rem; }
 .mouse-jumps { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; align-items: center; padding: .8rem 0; border-block: 1px solid var(--rule); }
 .mouse-jumps a { display: inline-flex; align-items: center; min-height: 32px; color: var(--green); font-size: .94rem; font-weight: 650; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
@@ -51,16 +51,67 @@
 .mouse-section { margin-top: clamp(38px, 5vw, 72px); }
 .mouse-section > p { max-width: 72ch; color: #3f4840; line-height: 1.65; margin: 0 0 .8rem; }
 .mouse-disclosure { font-size: .9rem; }
-.mouse-models { display: grid; gap: 15px; margin-top: 19px; }
-.mouse-model { display: grid; grid-template-columns: minmax(170px, .46fr) minmax(0, 1.54fr); overflow: hidden; background: white; border: 1px solid var(--rule); border-radius: 10px; }
-.mouse-model-art { display: grid; align-items: center; justify-items: center; padding: clamp(10px, 2vw, 26px); background: #eef1ea; }
-.mouse-model:nth-child(2) .mouse-model-art { background: #e8ece6; }
-.mouse-model:nth-child(3) .mouse-model-art { background: #e5e9e4; }
-.mouse-model-art img { display: block; width: 100%; height: clamp(150px, 16vw, 220px); object-fit: contain; }
-.mouse-model-copy { padding: clamp(18px, 2.7vw, 35px); }
-.mouse-model-copy .cmp-label { margin-bottom: .35rem; }
-.mouse-model-copy h3 { margin: 0; font-size: clamp(1.45rem, 2.2vw, 2.12rem); letter-spacing: -.05em; line-height: 1.15; }
-.mouse-model-copy p { margin: .7rem 0; max-width: 78ch; color: #3f4841; line-height: 1.65; }
+.mouse-models { display: grid; gap: 18px; margin-top: 19px; }
+.mouse-model {
+  display: grid;
+  grid-template-columns: minmax(0, .74fr) minmax(0, 1.26fr);
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+}
+.mouse-models .mouse-model .mouse-model-art {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  isolation: isolate;
+  padding: clamp(18px, 2.4vw, 36px);
+  background: var(--photo);
+}
+.mouse-models .mouse-model .mouse-model-art > img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 23vw, 318px);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.mouse-model .mouse-model-art > img[src$="/tower-7.webp"] {
+  filter: brightness(1.06);
+  height: clamp(264px, 26vw, 356px);
+}
+.mouse-model-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(19px, 2.4vw, 38px);
+}
+.mouse-model-copy .cmp-label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+  font: 690 13px/1.5 Inter, system-ui, sans-serif;
+  letter-spacing: 0;
+  color: var(--green);
+}
+.mouse-model-copy .cmp-label::before {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 2px;
+  background: #7d9d4e;
+}
+.mouse-model-copy h3 {
+  margin: 8px 0;
+  font-size: clamp(1.18rem, 2.4vw, 1.62rem);
+  font-weight: 715;
+  letter-spacing: -.045em;
+  line-height: 1.17;
+  text-wrap: balance;
+}
+.mouse-model-copy p { margin: .3rem 0 .55rem; max-width: 78ch; color: var(--ink); line-height: 1.64; }
+.mouse-model-copy > .mouse-buy { margin-top: 19px; }
 .mouse-buy { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-top: 1rem; }
 .mouse-buy .btn-shop {
   display: inline-flex; justify-content: space-between; align-items: center; gap: 1.05rem;
@@ -73,9 +124,10 @@
 .mouse-buy .btn-shop:active { background: #0c1812; }
 .mouse-buy .btn-shop:focus-visible { outline: 3px solid #316648; outline-offset: 3px; }
 .mouse-buy small { color: var(--muted); font-size: .82rem; }
-.mouse-model-copy > .amount { font-size: 1.375rem; font-weight: 680; letter-spacing: -.04em; }
+.mouse-model-copy > :is(.cmp-label, h3, .amount) { order: -1; }
+.mouse-model-copy > .amount { margin: 0 0 .65rem; font-size: 1.3125rem; font-weight: 700; letter-spacing: -.045em; }
 .mouse-model-copy > .amount + .mouse-buy .btn-shop {
-  width: min(16rem, 100%); min-height: 3.625rem; font-size: 1.125rem;
+  width: clamp(12.5rem, 100% - 5rem, 16rem); min-height: 3.625rem; font-size: clamp(1rem, 4.5vw, 1.125rem);
 }
 .cmp-specs { margin-top: .8rem; border-top: 1px solid var(--rule); }
 .cmp-specs .fact-list { margin: 0 0 .6rem; overflow-wrap: anywhere; }
@@ -100,12 +152,16 @@
   .cmp-feature-copy { padding: 22px; }
   .mouse-hero { margin-top: 22px; gap: 16px; }
   .mouse-hero figure { max-width: 630px; }
-  .mouse-model { grid-template-columns: minmax(120px, .38fr) minmax(0, 1fr); }
+  .mouse-model { grid-template-columns: minmax(0, 1fr); }
+  .mouse-models .mouse-model .mouse-model-art > img { height: clamp(165px, 48vw, 230px); }
+  .mouse-model .mouse-model-art > img[src$="/tower-7.webp"] { height: clamp(180px, 54vw, 252px); }
+  .mouse-model:is([data-mouse-model="basilisk"], [data-mouse-model="haste"]) .mouse-model-art > img {
+    width: min(91%, 480px);
+    height: clamp(120px, 34vw, 185px);
+  }
 }
 @media (max-width: 520px) {
-  .mouse-finder form, .mouse-model { grid-template-columns: 1fr; }
-  .mouse-model-art { padding: 8px; }
-  .mouse-model-art img { height: 148px; }
+  .mouse-finder form { grid-template-columns: 1fr; }
   .mouse-jumps { column-gap: .95rem; }
   .mouse-jumps a { font-size: .87rem; }
   .cmp-home .sect-head { align-items: baseline; }
@@ -117,7 +173,7 @@
 .cmp-collection .cmp-feature-art { aspect-ratio: 16 / 9; min-width: 0; }
 .cmp-collection .cmp-feature-copy { align-self: start; padding: clamp(18px,2.5vw,30px); }
 .cmp-collection .cmp-feature-copy h3 { font-size: clamp(1.4rem,2.4vw,2.15rem); }
-.cmp-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2%; padding: 5%; width: 100%; aspect-ratio: 1440 / 760; border-radius: 9px; overflow: hidden; background: #e9ede3; }
+.cmp-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2%; padding: 5%; width: 100%; aspect-ratio: 1440 / 760; border-radius: 9px; overflow: hidden; background: var(--photo); }
 .cmp-pair img, .mouse-hero .cmp-pair img { width: 100%; height: 100%; min-height: 0; object-fit: contain; background: transparent; }
 .cmp-pages { justify-content: flex-start; margin: 1.5rem 0 0; }
 .cmp-index .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -126,7 +182,7 @@
 
 .bread .cmp-crumbs, .cmp-crumbs li { column-gap: 0; }
 .cmp-crumbs li + li::before { content: "›"; margin: 0 .5em; color: var(--muted); }
-.cmp-model-group { display: grid; grid-auto-flow: column; gap: 1%; align-items: center; padding: 4%; aspect-ratio: 1440 / 760; background: #e9ede3; }
+.cmp-model-group { display: grid; grid-auto-flow: column; gap: 1%; align-items: center; padding: 4%; aspect-ratio: 1440 / 760; background: var(--photo); }
 .cmp-model-group img { display: block; min-width: 0; width: 100%; height: auto; }
 .cmp-legacy { margin-block: 2.6rem 4rem; }
 .cmp-legacy h2 { font-size: clamp(1.7rem,2.75vw,2.7rem); line-height: 1.12; letter-spacing: -.04em; }
@@ -256,12 +312,6 @@
   .cmp-rubrics a[aria-current] span { text-decoration: underline; }
 }
 
-/* Die gelieferten Produktfotos behalten ihre individuelle Perspektive. */
-.mouse-model[data-mouse-model="g305"] .mouse-model-art { background: linear-gradient(145deg,#f5f1fa,#e4ddee); }
-.mouse-model[data-mouse-model="basilisk"] .mouse-model-art { background: linear-gradient(145deg,#edf3ec,#dbe5d9); }
-.mouse-model[data-mouse-model="haste"] .mouse-model-art { background: linear-gradient(145deg,#faf8f3,#ede8df); }
-.mouse-model:is([data-mouse-model="g305"],[data-mouse-model="basilisk"],[data-mouse-model="haste"]) .mouse-model-art img { mix-blend-mode: multiply; }
-
 .cmp-feature {
   border-radius: var(--panel-radius);
   box-shadow: var(--panel-shadow);
@@ -275,3 +325,21 @@
 .cmp-collection .gear-feature .cmp-feature-art > img { object-fit: cover; }
 .gear-feature .cmp-feature-art { background: #e8edef; }
 .mouse-hero figure > picture > img, .mouse-hero figure > img { border-radius: var(--panel-radius); }
+
+/* Hochformatige Produktfotos in den vorhandenen Bildflächen vollständig zeigen. */
+:is(.gear-hero figure, .cmp-collection .gear-feature .cmp-feature-art,
+    .cmp-story-photo, .cmp-list-link) > img:is([src$="/aw2524hf.jpg"], [src$="/cyberpowerpc-wyvern-rtx-5060.jpg"]) {
+  object-fit: contain;
+  padding: 3%;
+  background: #fff;
+  mix-blend-mode: multiply;
+}
+.gear-hero figure:has(> img[src$="/aw2524hf.jpg"]) { background: #e8edf0; border-radius: var(--panel-radius); }
+
+/* Die ganze Vergleichskarte bildet eine gemeinsame Klickfläche. */
+.cmp-home .cmp-feature-art { aspect-ratio:2/1; }
+.cmp-home .cmp-feature-art > img { object-fit: cover; }
+.cmp-home .cmp-feature-copy { padding:clamp(17px,1.9vw,26px); }
+.cmp-home .cmp-feature-copy p { max-width: 56ch; }
+.cmp-home .cmp-feature-copy .cmp-action { color: var(--green); }
+.cmp-home .cmp-feature-copy .cmp-label { font: 660 .88rem/1.35 Inter,system-ui,sans-serif; letter-spacing: -.01em; }

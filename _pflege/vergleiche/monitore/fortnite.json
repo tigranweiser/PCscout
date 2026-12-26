@@ -1,22 +1,21 @@
 {
   "typ": "redaktion",
-  "titel": "Monitore für Fortnite – 240 oder 360 Hz fürs Endgame?",
+  "titel": "Monitore für Fortnite – 240 bis 500 Hz im FPS-Vergleich",
   "h1": "Reichen 240 Hz fürs Endgame? Fünf Gaming-Monitore für Fortnite",
-  "beschreibung": "240 oder 360 Hz für Fortnite? Gib deine FPS aus dem Endgame ein und prüfe, wie viele neue Bilder die fünf Monitore pro Sekunde anzeigen können.",
-  "einleitung": "In Creative schafft dein PC vielleicht mühelos 360 FPS. Wenn im Endgame viele Teams gleichzeitig in die nächste Zone rotieren, können deine FPS deutlich niedriger sein. Für die Wahl deines Monitors sind gerade solche Runden interessant. Wir vergleichen fünf Full-HD-Modelle und erklären, wann 240 Hz ausreichen und wer von 360 Hz profitieren kann.",
+  "beschreibung": "Reichen 240 Hz für Fortnite? Gib deine FPS aus dem Endgame ein und vergleiche fünf Full-HD-Monitore mit 240 bis 500 Hz. So siehst du, wann sich mehr Hertz lohnen.",
+  "einleitung": "Vergleiche fünf Fortnite-Monitore mit 240 bis 500 Hz. Entscheidend für die Wahl sind deine FPS im Endgame und in Build-Fights.",
   "kurztitel": "Monitore für Fortnite",
-  "teaser": "Fünf Fortnite-Monitore mit 240 oder 360 Hz im Vergleich. So findest du anhand deiner FPS im Battle Royale heraus, welcher Bildschirm zu deinem PC passt.",
+  "teaser": "Fünf Fortnite-Monitore mit 240 bis 500 Hz im Vergleich. Finde mit deinen FPS aus dem Endgame heraus, welcher Bildschirm zu deinem PC passt.",
   "reihenfolge": 4,
   "bild": {
-    "src": "/assets/img/beitrag/gaming-monitore-fortnite.webp",
-    "klein": "/assets/img/beitrag/gaming-monitore-fortnite-karte.webp",
-    "breite": 1200,
-    "hoehe": 675,
-    "alt": "Alienware AW2523HF"
+    "src": "/assets/img/hardware/aw2524hf.jpg",
+    "breite": 1059,
+    "hoehe": 830,
+    "alt": "Alienware AW2524HF mit Full-HD-Display"
   },
   "auswahl": [
     {
-      "produkt": "aw2518"
+      "produkt": "alienware-aw2525hm"
     },
     {
       "produkt": "z2566k"
@@ -25,7 +24,7 @@
       "produkt": "z2546k"
     },
     {
-      "produkt": "aw2523"
+      "produkt": "alienware-aw2524hf"
     },
     {
       "produkt": "gs25"
@@ -36,7 +35,9 @@
     "rubrik": "Gaming-Monitore",
     "spiel": "Fortnite",
     "quellen": [
-      "https://prosettings.net/guides/fortnite-monitor/"
+      "https://prosettings.net/guides/fortnite-monitor/",
+      "https://www.dell.com/de-de/shop/monitors/apd/alienware-25-320hz-gaming-monitor-aw2525hm/aw2525hm_monitor/-",
+      "https://www.dell.com/de-de/shop/monitors/apd/alienware-500hz-gaming-monitor-aw2524hf/aw2524hf/-"
     ],
     "werkzeug": true
   }

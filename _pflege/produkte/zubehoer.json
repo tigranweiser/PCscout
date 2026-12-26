@@ -230,29 +230,6 @@
       "datei": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE-plus/prebuilt-images/hero/80heplus-hero.webp"
     }
   },
-  "w60": {
-    "name": "Wooting 60HE+",
-    "kurz": "Wooting 60HE+",
-    "anker": "p-w60",
-    "bild": "/assets/img/hardware/w60.webp",
-    "alt": "Wooting 60HE+",
-    "breite": 900,
-    "hoehe": 375,
-    "specs": [
-      "60 %",
-      "Magnetische Schalter",
-      "Rapid Trigger"
-    ],
-    "angebot": {
-      "url": "https://link.amazon/B03GYagoM",
-      "shop": "Amazon",
-      "affiliate": true
-    },
-    "bildquelle": {
-      "seite": "https://wooting.io/wooting-60he",
-      "datei": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HE/60HE_Prebuilt_Angle_View.webp"
-    }
-  },
   "w60v2": {
     "name": "Wooting 60HE v2",
     "kurz": "Wooting 60HE v2",
@@ -308,12 +285,12 @@
     "breite": 500,
     "hoehe": 500,
     "specs": [
-      "60 %",
+      "60 % · QWERTZ (DE)",
       "Analoge optische Schalter",
       "Rapid Trigger"
     ],
     "angebot": {
-      "url": "https://link.amazon/B07P4tq1o",
+      "url": "https://link.amazon/B02LBCC48",
       "shop": "Amazon",
       "affiliate": true
     },
@@ -444,56 +421,6 @@
       "datei": "https://www.pbtech.co.nz/imgprod/M/O/MONBEQ32586.jpg?h=2159865987"
     },
     "bildwiederholrate": 600
-  },
-  "aw2518": {
-    "name": "Alienware AW2518H",
-    "kurz": "Alienware AW2518H",
-    "anker": "p-aw2518",
-    "bild": "/assets/img/hardware/aw2518.webp",
-    "alt": "Alienware AW2518H",
-    "breite": 755,
-    "hoehe": 630,
-    "specs": [
-      "24,5 Zoll",
-      "Full HD",
-      "240 Hz",
-      "TN"
-    ],
-    "angebot": {
-      "url": "https://link.amazon/B0eMlTOXn",
-      "shop": "Amazon",
-      "affiliate": true
-    },
-    "bildquelle": {
-      "seite": "https://www.refurbed.de/p/dell-alienware-aw2518h-24-5/",
-      "datei": "https://files.refurbed.com/pi/dell-alienware-aw2518h-24-5-1683269790.jpg?t=resize&h=630&w=1200"
-    },
-    "bildwiederholrate": 240
-  },
-  "aw2523": {
-    "name": "Alienware AW2523HF",
-    "kurz": "Alienware AW2523HF",
-    "anker": "p-aw2523",
-    "bild": "/assets/img/hardware/aw2523.webp",
-    "alt": "Alienware AW2523HF",
-    "breite": 720,
-    "hoehe": 720,
-    "specs": [
-      "24,5 Zoll",
-      "Full HD",
-      "360 Hz",
-      "IPS"
-    ],
-    "angebot": {
-      "url": "https://link.amazon/B0b2ChS6n",
-      "shop": "Amazon",
-      "affiliate": true
-    },
-    "bildquelle": {
-      "seite": "https://www.dell.com/support/home/de-de/product-support/product/aw2523hf-monitor/docs",
-      "datei": "https://s13emagst.akamaized.net/products/48824/48823424/images/res_e58cd56c21ae210cf21b1586e65b1948.jpg"
-    },
-    "bildwiederholrate": 360
   },
   "bs2pro": {
     "name": "Razer BlackShark V2 Pro",
@@ -681,26 +608,26 @@
     }
   },
   "saturn": {
-    "name": "Lethal Gaming Gear Saturn Pro",
-    "kurz": "Lethal Gaming Gear Saturn Pro",
+    "name": "Pulsar Saturn Pro Soft XL",
+    "kurz": "Pulsar Saturn Pro Soft XL",
     "anker": "p-saturn",
-    "bild": "/assets/img/hardware/saturn.webp",
-    "alt": "Lethal Gaming Gear Saturn Pro",
-    "breite": 544,
-    "hoehe": 544,
+    "bild": "/assets/img/hardware/pulsar-saturn-pro-soft-xl.jpg",
+    "alt": "Pulsar Saturn Pro Soft XL in Jet Black",
+    "breite": 1000,
+    "hoehe": 860,
     "specs": [
       "Stoff",
-      "Control-orientiert",
-      "Schaumunterlage"
+      "Soft",
+      "490 × 420 × 4 mm"
     ],
     "angebot": {
-      "url": "https://link.amazon/B0hDJVQeN",
+      "url": "https://link.amazon/B0fj33USv",
       "shop": "Amazon",
       "affiliate": true
     },
     "bildquelle": {
-      "seite": "https://www.lethal.gg/products/saturn-pro",
-      "datei": "http://lethal.gg/cdn/shop/files/lgg-saturn-pro.jpg?v=1762820927"
+      "seite": "https://www.amazon.de/dp/B0G1B1XDDX",
+      "datei": "https://m.media-amazon.com/images/I/51KpH3aBJdL._AC_SL1000_.jpg"
     }
   },
   "emc": {
@@ -855,9 +782,9 @@
       "180 Hz"
     ],
     "angebot": {
-      "url": "https://www.amazon.de/dp/B0DCZF5X4P",
+      "url": "https://link.amazon/B0h8KoXmY",
       "shop": "Amazon",
-      "affiliate": false
+      "affiliate": true
     },
     "bildquelle": {
       "seite": "https://www.aoc.com/de/gaming/monitors/q27g4xf",
@@ -868,23 +795,23 @@
     "name": "FIFINE AM8",
     "kurz": "FIFINE AM8",
     "anker": "p-am8",
-    "bild": "/assets/img/hardware/am8.webp",
-    "alt": "FIFINE AM8",
-    "breite": 720,
-    "hoehe": 720,
+    "bild": "/assets/img/hardware/fifine-am8-schwarz.jpg",
+    "alt": "Schwarzes FIFINE AM8 mit Tischständer und RGB-Beleuchtung",
+    "breite": 641,
+    "hoehe": 1000,
     "specs": [
       "Dynamisch, Niere",
       "USB / XLR",
       "Kopfhöreranschluss"
     ],
     "angebot": {
-      "url": "https://link.amazon/B01RuVhvd",
+      "url": "https://link.amazon/B0aA9hqK1",
       "shop": "Amazon",
       "affiliate": true
     },
     "bildquelle": {
-      "seite": "https://fifinemicrophone.com/collections/microphones-for-gaming/products/fifine-ampligame-am8-microphone",
-      "datei": "https://fifinemicrophone.com/cdn/shop/files/FIFINE-ampligame-AM8-dynamic-microphone-white-front.png?v=1765333828"
+      "seite": "https://www.amazon.de/dp/B0C4KVBBZM",
+      "datei": "https://m.media-amazon.com/images/I/61b8-3KARZL._AC_SL1000_.jpg"
     }
   },
   "wave3mk2": {
@@ -1019,5 +946,55 @@
       "seite": "https://www.elgato.com/de/de/p/game-capture-neo",
       "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1770648440/2026/DS%20Photo%20Background%20Updates/GC_Neo_Desk.png"
     }
+  },
+  "alienware-aw2525hm": {
+    "name": "Alienware AW2525HM",
+    "kurz": "Alienware AW2525HM",
+    "anker": "p-alienware-aw2525hm",
+    "bild": "/assets/img/hardware/aw2525hm.jpg",
+    "alt": "Alienware AW2525HM mit höhenverstellbarem Standfuß",
+    "breite": 1263,
+    "hoehe": 1500,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "320 Hz",
+      "Fast IPS"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0eeitarD",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.amazon.de/dp/B0FH5NMXHK",
+      "datei": "https://m.media-amazon.com/images/I/61qQXGCUz0L._AC_SL1500_.jpg"
+    },
+    "bildwiederholrate": 320
+  },
+  "alienware-aw2524hf": {
+    "name": "Alienware AW2524HF",
+    "kurz": "Alienware AW2524HF",
+    "anker": "p-alienware-aw2524hf",
+    "bild": "/assets/img/hardware/aw2524hf.jpg",
+    "alt": "Alienware AW2524HF mit höhenverstellbarem Standfuß",
+    "breite": 1059,
+    "hoehe": 830,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "500 Hz (OC)",
+      "Fast IPS"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0cdl7pD4",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.amazon.de/dp/B0CJVHZLPD",
+      "datei": "https://m.media-amazon.com/images/I/41GMqk7UziL._AC_SL1280_.jpg"
+    },
+    "bildwiederholrate": 500
   }
 }

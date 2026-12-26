@@ -6,7 +6,7 @@
   "kurztitel": "Kabellose Gaming-Mäuse bis 50 Euro",
   "aufmachertitel": "Drei kabellose Mäuse bis 50 Euro",
   "teaser": "Logitech, Razer oder HyperX? Vergleiche Form, Gewicht und Akkulaufzeit und finde die Maus, die zu deiner Hand passt.",
-  "einleitung": "Die Logitech G305 und die HyperX Mini sind fast gleich groß, doch beim schnellen Umsetzen machen sich 40 Gramm Unterschied bemerkbar. Die Razer Basilisk ist breiter und gibt deinem Daumen eine eigene Ablage. Welche davon zu dir passt, hängt vor allem davon ab, wie du die Maus hältst und was du damit spielst.",
+  "einleitung": "G305, Basilisk oder HyperX Haste 2 Mini? Vergleiche die drei kabellosen Gaming-Mäuse bis 50 Euro nach Form, Gewicht und Verbindung.",
   "lesezeit": 6,
   "bild": {
     "src": "/assets/img/gaming-maeuse-vergleich.webp",
@@ -16,6 +16,7 @@
     "alt": "Die lilafarbene Logitech G305, die schwarze Razer Basilisk und die weiße HyperX Haste 2 Mini"
   },
   "finder": "mauswahl",
+  "auswahl_anker": "kapitel-3",
   "auswahl_titel": "Die drei Mäuse im Vergleich",
   "preishinweis": "Alle drei Mäuse haben wir für unter 50 Euro gefunden. Je nach Angebot und Farbe können sie auch mehr kosten. Den aktuellen Preis siehst du bei Amazon.",
   "auswahl": [
@@ -23,24 +24,25 @@
       "produkt": "g305",
       "urteil": "Für den günstigen Einstieg",
       "absaetze": [
-        "Wenn neben dem neuen PC noch Geld für eine Tastatur übrig bleiben soll, ist die G305 ein guter Anfang. Du steckst den kleinen Empfänger ein und kannst losspielen. Die beiden Seitentasten kannst du zum Beispiel mit Push-to-Talk oder einer Aktion im Spiel belegen. Eine AA-Batterie hält laut Logitech im Leistungsmodus bis zu 250 Stunden. Wer Ersatz in der Schublade hat, braucht beim Spielen keine Ladepause einzuplanen.",
-        "Die G305 wiegt mit Batterie rund 99 Gramm. Das ist ein spürbarer Abstand zur gleich langen HyperX. Wenn du die Maus oft anhebst oder sie ohne Empfänger mit dem Notebook koppeln möchtest, lohnt ein Blick auf die Mini. Die G305 braucht ihren USB-Empfänger."
+        "Die G305 ist eine unkomplizierte Einsteigermaus. Du schließt sie mit dem USB-Empfänger an und belegst die beiden Seitentasten bei Bedarf für zwei Aktionen im Spiel, etwa Push-to-Talk. Eine AA-Batterie hält laut Logitech im Leistungsmodus bis zu 250 Stunden.",
+        "Mit Batterie wiegt die G305 rund 99 Gramm. Die etwa gleich große HyperX Mini ist rund 40 Gramm leichter. Außerdem hat die G305 kein Bluetooth: Sie benötigt ihren USB-Empfänger."
       ]
     },
     {
       "produkt": "basilisk",
       "urteil": "Für die rechte Hand und mehr Daumentasten",
       "absaetze": [
-        "Bei der Basilisk bekommt der rechte Daumen eine Auflage und davor einen zusätzlichen Auslöser. Das ist praktisch, wenn du beim Laufen in einem Spiel eine Fähigkeit auslösen willst, ohne die Finger von WASD zu nehmen. Razer zählt sieben programmierbare Tasten und insgesamt neun belegbare Bedienelemente. Damit sind also keine neun separaten Tasten unter deinem Daumen gemeint.",
-        "Mit gut 13 Zentimetern Länge und rund 110 Gramm ist sie die größte und schwerste der drei. Wer gern die ganze Hand auflegt, dürfte ihre Form eher mögen als jemand, der die Maus nur mit den Fingerspitzen führt. Ein Vorteil am Schreibtisch mit zwei Rechnern ist der Wechsel zwischen USB-Funk am Gaming-PC und Bluetooth am Notebook. Für Strom sorgt eine AA-Batterie."
+        "Die Basilisk hat eine Auflage für den rechten Daumen, davor sitzt ein zusätzlicher Auslöser. Damit kannst du eine Fähigkeit im Spiel aktivieren, ohne die Finger von WASD zu nehmen. Razer nennt sieben programmierbare Tasten und insgesamt neun belegbare Bedienelemente, die über die Maus verteilt sind.",
+        "Mit gut 13 Zentimetern Länge und rund 110 Gramm ist sie die größte und schwerste Maus im Vergleich. Die Form bietet viel Auflagefläche für den Palm Grip.",
+        "Praktisch bei der Nutzung mehrerer Geräte: Die Basilisk unterstützt USB-Funk und Bluetooth. Sie benötigt eine AA-Batterie."
       ]
     },
     {
       "produkt": "haste",
       "urteil": "Für wenig Gewicht und einen Akku zum Aufladen",
       "absaetze": [
-        "Spielst du CS2 oder Valorant mit niedriger Empfindlichkeit, wandert deine Maus bei einer schnellen Drehung weit übers Pad. Am Rand hebst du sie kurz an und setzt neu an. Genau bei dieser Bewegung können sich die 59 Gramm der HyperX lohnen. Ihr Rücken ist etwas flacher als bei der G305, die Grundfläche der beiden Mäuse ist beinahe gleich.",
-        "Die Mini verbindet sich per USB-Empfänger oder Bluetooth. Ist der Akku leer, kannst du das mitgelieferte USB-C-Kabel einstecken und direkt weiterspielen. Wer eine breite Ablage für die rechte Hand sucht, bekommt die bei der Basilisk. Achte beim Händler auf den Zusatz <strong>Mini Wireless</strong>, denn unter dem Namen Haste 2 gibt es auch größere und kabelgebundene Varianten."
+        "Bei niedriger Sensitivität in CS2 oder Valorant hebst du deine Maus häufig an, um sie am Rand des Pads neu anzusetzen. Hier können die 59 Gramm der HyperX Mini von Vorteil sein. Sie ist ähnlich groß wie die G305 und hat einen etwas flacheren Rücken.",
+        "Die Mini unterstützt USB-Funk und Bluetooth. Ist der Akku leer, kannst du sie mit dem mitgelieferten USB-C-Kabel weiterverwenden. Achte beim Kauf auf den Zusatz <strong>Mini Wireless</strong>, denn unter dem Namen Haste 2 gibt es auch größere und kabelgebundene Varianten."
       ]
     }
   ],
@@ -52,7 +54,7 @@
       "inhalt": [
         {
           "typ": "p",
-          "text": "Die beste Vergleichsgröße liegt wahrscheinlich schon auf deinem Schreibtisch. Miss deine bisherige Maus von der Vorderkante bis zum hinteren Ende und an der breitesten Stelle. Überleg dann, was du ändern willst. Wenn dir die Länge gefällt, die Maus aber zu schwer ist, ist das ein anderes Kaufargument als ein Gehäuse, an dem dein kleiner Finger keinen Platz findet."
+          "text": "Miss die Länge und die größte Breite deiner aktuellen Maus. Überlege, was du verbessern willst: Soll die Maus leichter werden, oder brauchst du mehr Platz für die Hand? Eine neue Maus muss nicht unbedingt größer oder kleiner sein als deine bisherige."
         },
         {
           "typ": "h3",
@@ -60,11 +62,19 @@
         },
         {
           "typ": "p",
-          "text": "Liegt die Handfläche beim Spielen fast ganz auf der Maus, nennt man das <strong>Palm Grip</strong>. Dann ist genügend Platz auf dem Rücken angenehm. Von diesen drei bietet die Basilisk am meisten davon. Stellst du die Finger stärker auf und berührst das Gehäuse nur mit einem Teil der Handfläche, spricht man von <strong>Claw Grip</strong>. Hier ist die kurze G305 einen Blick wert. Beim <strong>Fingertip Grip</strong> berühren hauptsächlich die Fingerspitzen die Maus. Wer so spielt und häufig umsetzt, dürfte besonders vom niedrigen Gewicht der HyperX profitieren."
+          "text": "Beim <strong>Palm Grip</strong> liegt die Handfläche fast vollständig auf der Maus. Die Basilisk bietet von den drei Modellen dafür am meisten Auflagefläche."
         },
         {
           "typ": "p",
-          "text": "Wenn du eine Maus im Laden in die Hand nehmen kannst, greif sie so, wie du zu Hause spielst, und drücke die vordere Seitentaste. Musst du dafür die ganze Hand nach vorn schieben? Dann hilft dir eine zusätzliche Taste auf dem Datenblatt wenig. Dieser kleine Versuch verrät dir mehr über die passende Länge als eine pauschale Grenze für kleine oder große Hände."
+          "text": "Beim <strong>Claw Grip</strong> sind die Finger stärker angewinkelt, und nur ein Teil der Handfläche berührt die Maus. Dafür kann die kompakte G305 gut passen."
+        },
+        {
+          "typ": "p",
+          "text": "Beim <strong>Fingertip Grip</strong> führst du die Maus hauptsächlich mit den Fingerspitzen. Das niedrige Gewicht der HyperX ist hier besonders interessant."
+        },
+        {
+          "typ": "p",
+          "text": "Probiere die gewünschte Maus im Laden mit deinem gewohnten Griff aus. Prüfe, ob du beide Seitentasten ohne Umgreifen erreichst. So merkst du, ob ihre Länge zu deiner Hand passt."
         }
       ],
       "kurz": "Handgröße und Griff"
@@ -75,7 +85,7 @@
       "inhalt": [
         {
           "typ": "p",
-          "text": "Fürs Spielen am PC würde ich zuerst den beiliegenden USB-Empfänger verwenden. Alle drei Mäuse können darüber funken. Bluetooth ist besonders am Notebook praktisch, weil kein Empfänger eingesteckt bleiben muss. Das können die Razer und die HyperX. Bei der G305 lohnt vor dem Kauf ein Blick auf die Anschlüsse, besonders wenn dein Notebook ausschließlich USB-C hat und du keinen Adapter verwenden möchtest."
+          "text": "Beim Gaming empfehlen wir den mitgelieferten USB-Empfänger. Basilisk und HyperX unterstützen auch Bluetooth, was am Notebook ohne freien USB-Anschluss praktisch ist. Prüfe bei der G305, ob dein Notebook einen passenden USB-Anschluss hat oder du einen Adapter benötigst."
         },
         {
           "typ": "h3",
@@ -83,11 +93,15 @@
         },
         {
           "typ": "p",
-          "text": "DPI beschreibt, wie viele Bewegungsschritte der Sensor auf einer bestimmten Strecke erfasst. Für den Einstieg lassen sich 800 oder 1.600 DPI gut ausprobieren. Stell im Trainingsmodus anschließend die Empfindlichkeit im Spiel so ein, dass du eine Drehung bequem schaffst und bei kleinen Korrekturen am Ziel bleibst. Alle drei Modelle decken diese Stufen ab."
+          "text": "DPI gibt an, wie viele Bewegungsschritte der Sensor pro Zoll erfasst. Alle drei Modelle unterstützen 800 oder 1.600 DPI als mögliche Startwerte. Stell die Sensitivität im Spiel anschließend so ein, dass schnelle Drehungen und kleine Zielkorrekturen gleichermaßen klappen."
         },
         {
           "typ": "p",
-          "text": "Daneben findest du oft zwei weitere Angaben. <strong>IPS</strong> beschreibt die maximale Bewegungsgeschwindigkeit, die ein Sensor erfassen kann. Die <strong>Abfragerate</strong> sagt, wie häufig die Maus Daten an den Rechner meldet. Bei 1.000 Hz kann die Maus einmal pro Millisekunde Daten an den PC senden. Wie schnell du eine Bewegung auf dem Monitor siehst, hängt außerdem vom Spiel und vom Bildschirm ab. Für die Wahl zwischen diesen drei Mäusen würde ich deshalb zuerst auf Form, Gewicht und Anschluss schauen."
+          "text": "<strong>IPS</strong> beschreibt die maximale Bewegungsgeschwindigkeit, die ein Sensor erfassen kann. Die <strong>Abfragerate</strong> gibt an, wie häufig die Maus Daten an den PC sendet: bei 1.000 Hz bis zu einmal pro Millisekunde."
+        },
+        {
+          "typ": "p",
+          "text": "Wie schnell du eine Bewegung am Monitor siehst, hängt auch vom Spiel und Bildschirm ab. Zwischen diesen drei Mäusen empfehlen wir deshalb, zuerst auf Form, Gewicht und Anschluss zu achten."
         },
         {
           "typ": "h3",
@@ -95,7 +109,7 @@
         },
         {
           "typ": "p",
-          "text": "Ein Aufpreis kann sinnvoll sein, wenn du genau sagen kannst, was dir fehlt. Wer in einem MMO eine ganze Reihe Fähigkeiten mit dem Daumen auslösen möchte, kann gezielt nach einer Maus mit seitlichem Tastenfeld suchen. Für Linkshänder können gut erreichbare Seitentasten auf der rechten Gehäuseseite wichtiger sein. Und falls dir nur wichtig ist, dass die Maus jederzeit bereitliegt, kann schon ein günstiges kabelgebundenes Modell das Richtige sein. Es braucht weder Batterie noch Ladepause."
+          "text": "Mehr als 50 Euro können sich lohnen, wenn du eine bestimmte Funktion brauchst. Für MMOs kann etwa ein seitliches Tastenfeld interessant sein; für Linkshänder können Tasten auf beiden Seiten sinnvoll sein. Möchtest du nur ohne Ladepausen spielen, reicht dafür bereits eine günstige kabelgebundene Maus."
         }
       ]
     }
@@ -107,11 +121,11 @@
     },
     {
       "frage": "Was passiert, wenn die Batterie mitten im Spiel leer ist?",
-      "antwort": "Bei Logitech und Razer öffnest du die Abdeckung und wechselst die AA-Batterie. Ein extern geladenes, passendes AA-Akkupaar zum Wechseln kann Einwegbatterien sparen. Die HyperX lässt sich direkt am PC aufladen und dabei als kabelgebundene Maus verwenden."
+      "antwort": "Bei Logitech und Razer wechselst du die AA-Batterie. Ein passender AA-Ersatzakku, den du extern auflädst, kann Einwegbatterien sparen. Die HyperX kannst du direkt am PC aufladen und dabei am Kabel weiterspielen."
     },
     {
       "frage": "Welche Maus eignet sich als Geschenk zum ersten Gaming-PC?",
-      "antwort": "Wenn du seine oder ihre Lieblingsmaus kennst, ist deren Form ein guter Ausgangspunkt. Für einen unkomplizierten Start am Desktop spricht die G305. Schwärmt die Person von einer leichten Shooter-Maus oder nutzt sie auch ein Notebook per Bluetooth, lohnt der Blick auf die HyperX. Was beim ersten PC sonst dazugehören kann, steht im <a href=\"/ratgeber/gaming-pc-weihnachten-2026/\">Ratgeber zum Gaming-PC als Geschenk</a>."
+      "antwort": "Kennst du die Form der bisherigen Lieblingsmaus, ist sie ein guter Ausgangspunkt. Für den günstigen Desktop-Einstieg eignet sich die G305. Wenn geringes Gewicht oder Bluetooth besonders wichtig sind, passt eher die HyperX. Was sonst noch zum ersten Gaming-PC gehört, findest du im <a href=\"/ratgeber/gaming-pc-weihnachten-2026/\">Ratgeber zum Gaming-PC als Geschenk</a>."
     }
   ],
   "methode": "Wir vergleichen die veröffentlichten Maße, Tasten und Anschlüsse der drei Modelle. Die Laufzeiten stammen von den Herstellern. Die Draufsichten im Größenvergleich sind an deren Längen- und Breitenangaben ausgerichtet.",

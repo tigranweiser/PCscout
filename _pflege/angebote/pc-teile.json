@@ -7,7 +7,7 @@
     "kategorie": "ssds",
     "asin": "B0DBR3DZWG",
     "budget_ab_euro": 160,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0gQlyRkY",
@@ -47,7 +47,8 @@
       "Wenn du vor jedem größeren Update ein anderes Spiel löschen musst, schafft die NV3 zusätzlichen Platz. Sie ist 80 mm lang und benötigt einen M.2-Steckplatz, der NVMe unterstützt. Im Handbuch des Mainboards findest du diese Kombination meist unter „M.2 2280 PCIe“.",
       "Schau zuerst nach, ob noch ein Steckplatz frei ist. Willst du eine vorhandene 500-GB-SSD ersetzen, gewinnst du mit dieser Variante nur rund 500 GB dazu. Bei einem zweiten freien Steckplatz kannst du beide Laufwerke gleichzeitig nutzen."
     ],
-    "alternative": "kioxia-exceria-basic-2tb"
+    "alternative": "kioxia-exceria-basic-2tb",
+    "passt": "Die SSD braucht einen freien M.2-Steckplatz für 80 mm lange NVMe-Laufwerke."
   },
   "kioxia-exceria-basic-2tb": {
     "name": "KIOXIA EXCERIA BASIC 2 TB",
@@ -56,8 +57,8 @@
     "aktiv": true,
     "kategorie": "ssds",
     "asin": "B0FXG7G7RH",
-    "budget_ab_euro": 270,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 310,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B04WsJ0gq",
@@ -97,7 +98,8 @@
       "Wenn mehrere große Spiele, Videos und Aufnahmen auf einem Laufwerk liegen sollen, sind 2 TB praktisch. Vor allem bei einem Mainboard mit nur einem M.2-Steckplatz sparst du dir mit der größeren Variante womöglich den nächsten Laufwerkstausch.",
       "Die angegebenen Lese- und Schreibraten sind Spitzenwerte für zusammenhängende Daten. Wie schnell ein Spiel startet, hängt auch vom Prozessor und vom Spiel selbst ab. Bei einem älteren Mainboard prüfst du am besten, welche PCIe-Version und welche Länge der Steckplatz unterstützt."
     ],
-    "alternative": "kingston-nv3-1tb"
+    "alternative": "kingston-nv3-1tb",
+    "passt": "Wenn du nur einen M.2-Steckplatz hast, kann dir die größere SSD einen späteren Austausch ersparen."
   },
   "corsair-vengeance-lpx-ddr4-32gb": {
     "name": "Corsair Vengeance LPX 32 GB DDR4-3200",
@@ -107,7 +109,7 @@
     "kategorie": "arbeitsspeicher",
     "asin": "B07RW6Z692",
     "budget_ab_euro": 260,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0iD8qNQi",
@@ -146,7 +148,8 @@
       "Du möchtest deinen DDR4-Rechner von 16 auf 32 GB erweitern? Das LPX-Kit enthält zwei flache Speicherriegel. Das ist besonders hilfreich, wenn der CPU-Kühler über die Speicherplätze ragt. Miss den verfügbaren Platz trotzdem vor dem Kauf nach.",
       "Sind beide Plätze deines Mainboards mit je 8 GB belegt, tauschst du das vorhandene Paar komplett aus. Bei vier Steckplätzen zeigt dir das Handbuch, welche zwei du zuerst bestücken solltest. Für die volle Datenrate kann es nötig sein, das passende Speicherprofil im BIOS auszuwählen."
     ],
-    "alternative": "patriot-viper-venom-ddr5-32gb"
+    "alternative": "patriot-viper-venom-ddr5-32gb",
+    "passt": "Die beiden flachen Riegel sind praktisch, wenn der CPU-Kühler über die Speicherplätze ragt."
   },
   "patriot-viper-venom-ddr5-32gb": {
     "name": "Patriot Viper Venom 32 GB DDR5-6000",
@@ -155,8 +158,8 @@
     "aktiv": true,
     "kategorie": "arbeitsspeicher",
     "asin": "B0D4NLSP87",
-    "budget_ab_euro": 530,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 560,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0akKOcso",
@@ -194,7 +197,8 @@
       "Wenn du ein System mit DDR5 aufbaust und neben dem Spiel noch Browser und Aufnahmeprogramm verwendest, sind zwei 16-GB-Module eine sinnvolle Ausgangsbasis. In einen DDR4-Steckplatz passen sie mechanisch und elektrisch nicht.",
       "Suche in der Speicherliste deines Mainboards nach PVV532G600C30K. So kannst du prüfen, ob der Hersteller genau dieses Kit getestet hat. Ob 6.000 MT/s stabil laufen, hängt unter anderem von Prozessor, Mainboard, BIOS und der Anzahl der eingesetzten Module ab."
     ],
-    "alternative": "corsair-vengeance-lpx-ddr4-32gb"
+    "alternative": "corsair-vengeance-lpx-ddr4-32gb",
+    "passt": "Zwei Riegel mit je 16 GB bieten Platz für Spiel und Aufnahmeprogramm. Dein Mainboard muss DDR5 unterstützen."
   },
   "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus": {
     "name": "MSI GeForce RTX 5060 Ti 8G Ventus 2X OC Plus",
@@ -203,8 +207,8 @@
     "aktiv": true,
     "kategorie": "grafikkarten",
     "asin": "B0F32ND24S",
-    "budget_ab_euro": 570,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 580,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0hL05Ra8",
@@ -239,12 +243,13 @@
       "2 Lüfter"
     ],
     "details": "8 GB GDDR7 · 227 mm · 2 Lüfter",
-    "einsatz": "Für kürzere Gehäuse",
+    "einsatz": "Kompakte Gehäuse",
     "einordnung": [
       "Mit 227 mm Länge lässt die Ventus in einem kompakten Tower etwas mehr Platz vor den Gehäuselüftern. Miss den Abstand vom hinteren Slotblech bis zum nächsten Hindernis. Lass dabei auch Platz für das Stromkabel und prüfe, ob dein Netzteil den passenden 8-Pin-Anschluss hat.",
       "Das „8G“ im Namen steht für 8 GB Grafikspeicher. Wenn du in Full HD spielst, schau dir zunächst Tests zu dieser Variante an. Wer viele Texturmods oder sehr hohe Texturdetails nutzt, sollte die Speicherbelegung in seinen Lieblingsspielen mit einer 16-GB-Karte vergleichen."
     ],
-    "alternative": "sapphire-pulse-rx-9060-xt-16gb"
+    "alternative": "sapphire-pulse-rx-9060-xt-16gb",
+    "passt": "Plane neben der Karte auch Platz für das Stromkabel ein. Am Netzteil brauchst du einen 8-Pin-Anschluss."
   },
   "sapphire-pulse-rx-9060-xt-16gb": {
     "name": "Sapphire Pulse Radeon RX 9060 XT Gaming OC 16 GB",
@@ -253,8 +258,8 @@
     "aktiv": true,
     "kategorie": "grafikkarten",
     "asin": "B0F8C6MWSY",
-    "budget_ab_euro": 770,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 850,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B06OtE977",
@@ -288,11 +293,12 @@
       "2 Lüfter"
     ],
     "details": "16 GB GDDR6 · 240 mm · 2 Lüfter",
-    "einsatz": "Für große Texturpakete",
+    "einsatz": "Hohe Grafikeinstellungen",
     "einordnung": [
       "Die 16-GB-Version ist vor allem dann interessant, wenn du in Spielen hochauflösende Texturen oder umfangreiche Mods nutzt. Prüfe beim Bestellen die Modellnummer 11350-03-20G. Die ähnlich benannte 8-GB-Variante bietet nur halb so viel Grafikspeicher.",
       "Mit 240 mm Länge braucht die Pulse Platz vor den Frontlüftern. Wenn du zwei Bildschirme per HDMI anschließen willst, sind die zwei HDMI-Ausgänge praktisch. Für zwei reine DisplayPort-Monitore solltest du die Anschlussmöglichkeiten vor dem Kauf klären."
     ],
-    "alternative": "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus"
+    "alternative": "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus",
+    "passt": "Für aufwendige Mods sind die 16 GB Grafikspeicher interessant. Achte beim Kauf auf die Variante mit 16 GB."
   }
 }

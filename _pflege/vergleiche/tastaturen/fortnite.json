@@ -3,7 +3,7 @@
   "titel": "Tastaturen für Fortnite – 60 % oder TKL für Builds?",
   "h1": "Tastaturen für Fortnite im Vergleich – 60 % oder TKL?",
   "beschreibung": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
-  "einleitung": "Überleg kurz, welche Binds du für Wall, Ramp und Edit nutzt. Liegt alles rund um WASD, kann eine kleine 60-Prozent-Tastatur Platz für weite Mausbewegungen schaffen. Nutzt du beim Bauen die F-Tasten, ist ein größeres Layout bequemer. Wir vergleichen fünf Gaming-Tastaturen für Fortnite und zeigen, was die Modelle aus den Pro-Setups für deine eigenen Binds bringen.",
+  "einleitung": "Fünf Tastaturen für Fortnite im Vergleich. Finde das passende Layout für deine Build-Binds, schnelle Edits und ausreichend Mausplatz.",
   "kurztitel": "Tastaturen für Fortnite",
   "teaser": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
   "reihenfolge": 1,
@@ -19,7 +19,7 @@
       "produkt": "w80"
     },
     {
-      "produkt": "w60"
+      "produkt": "huntmini"
     },
     {
       "produkt": "hunt"
@@ -37,7 +37,8 @@
     "spiel": "Fortnite",
     "quellen": [
       "https://prosettings.net/guides/fortnite-keyboard/",
-      "https://wooting.io/wooting-80he-plus"
+      "https://wooting.io/wooting-80he-plus",
+      "https://www.razer.com/de-de/gaming-keyboards/Razer-Huntsman-V3-Pro-Mini/RZ03-04990400-R3G1"
     ],
     "werkzeug": false
   }

@@ -5,7 +5,7 @@
   "kurztitel": "CS2-Mäuse im Pro-Vergleich",
   "beschreibung": "Welche Maus für Counter-Strike 2? Fünf Modelle aus 965 CS2-Setups mit Pro-Anteilen, Größenvergleich und den Mäusen von m0NESY, s1mple und device.",
   "teaser": "Von der Superlight 2 zur DeathAdder V4 Pro. Vergleiche die Formen und entdecke die Setups der CS2-Profis.",
-  "einleitung": "In Counter-Strike 2 kommt es auf präzises Aim und gute Spray Control an. Wer mit niedriger Empfindlichkeit spielt, braucht für schnelle Drehungen entsprechend Platz auf dem Mauspad. Wie gut du die Maus dabei führst, hängt auch davon ab, wie sie in deiner Hand liegt. Wir vergleichen die fünf beliebtesten Mäuse aus den erfassten CS2-Setups und zeigen dir, welche zu dir passen könnte.",
+  "einleitung": "Die Superlight 2 führt in der Auswertung von 965 CS2-Setups. Vergleiche fünf beliebte Pro-Mäuse nach Form, Gewicht und Griff.",
   "reihenfolge": 11,
   "groessenvergleich": true,
   "bild": {
@@ -50,7 +50,7 @@
           "url": "https://prosettings.net/players/sh1ro/"
         }
       ],
-      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für Counter-Strike. Ihre neutrale Form ist ein guter Ausgangspunkt, wenn du noch nicht weißt, wie viel Halt deine Hand am hinteren Teil der Maus braucht."
+      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für Counter-Strike. Ihre symmetrische Form eignet sich besonders, wenn du noch nicht weißt, wie stark du den Handballen auf der Maus abstützen möchtest."
     },
     {
       "produkt": "d4",
@@ -73,7 +73,7 @@
           "url": "https://prosettings.net/players/rigon/"
         }
       ],
-      "kommentar": "Mit ihrem breiteren Gehäuse bietet die DeathAdder V4 Pro mehr Platz für die rechte Hand. Wenn du beim Zielen viel von der Hand auflegst, kann das gerade in längeren Sessions angenehm sein."
+      "kommentar": "Die DeathAdder V4 Pro bietet mit ihrem breiteren Gehäuse mehr Auflagefläche für die rechte Hand. Das kann besonders bei langen Sessions angenehm sein."
     },
     {
       "produkt": "x2",
@@ -92,7 +92,7 @@
           "url": "https://prosettings.net/players/furiousss/"
         }
       ],
-      "kommentar": "Bei der X2 stellst du ein, wie weit du die Haupttaste drücken musst, bis der Klick registriert wird. Wenn du häufig einen Winkel hältst, hilft ein etwas späterer Auslösepunkt gegen versehentliche Klicks."
+      "kommentar": "Bei der X2 kannst du einstellen, ab welchem Druckweg die Haupttasten einen Klick registrieren. Löst du beim Zielen versehentlich Klicks aus, kann ein späterer Auslösepunkt helfen."
     },
     {
       "produkt": "v4",
@@ -122,7 +122,7 @@
           "url": "https://prosettings.net/players/adamb/"
         }
       ],
-      "kommentar": "Liegt dir die symmetrische Form der Viper V3 Pro, lohnt sie sich besonders, wenn du sie günstiger als die V4 findest. Die wenigen Gramm Unterschied sind dann oft zweitrangig."
+      "kommentar": "Liegt dir die symmetrische Form, ist die Viper V3 Pro eine gute Alternative zur V4. Bei einem deutlichen Preisunterschied sind die wenigen Gramm Mehrgewicht oft zweitrangig."
     }
   ],
   "esport": {
@@ -137,8 +137,11 @@
       "g305"
     ],
     "budgettext": "Wenn du für deine erste CS2-Maus weniger ausgeben möchtest, vergleichen wir hier drei",
-    "rat_verweis": {"text": "kompakte Tastatur", "pfad": "/vergleiche/tastaturen/cs2/"},
-    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Ist die Tastatur im Weg, schieb sie etwas zur Seite. Auf einem schmalen Tisch kann auch eine kompakte Tastatur helfen. Gutes Crosshair Placement und Übung beim Sprayen sind wichtiger als eine besonders hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
+    "rat_verweis": {
+      "text": "kompakte Tastatur",
+      "pfad": "/vergleiche/tastaturen/cs2/"
+    },
+    "rat": "Spielst du mit niedriger Sensitivität, brauchst du Platz für schnelle Drehungen. Steht die Tastatur dabei im Weg, kann eine kompakte Tastatur helfen. Gutes Crosshair Placement und Spray Control sind wichtiger als eine besonders hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die neue Form zu beurteilen.",
     "fazit": "Die Superlight 2 ist unter den erfassten CS2-Spielern am beliebtesten und unser Allround-Tipp. Für mehr Auflage an der rechten Hand bietet sich die DeathAdder V4 Pro an. Wenn dir eine flachere Form besser liegt, lohnt sich ein Blick auf die Viper V3 Pro.",
     "fragen": [
       [

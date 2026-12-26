@@ -17,6 +17,7 @@ from angebote import BUDGETS, produktseiten, geld
 from mausgroesse import groessenvergleich, masswert
 import esport
 import redaktion
+import leseansicht
 
 PFLEGE = Path(__file__).resolve().parent
 SITE = PFLEGE.parent
@@ -94,6 +95,11 @@ def daten():
         if cat not in produkte:
             produkte[cat] = lesen(kategorien[cat].get('katalog', 'produkte/' + cat + '.json'))
         cfg = lesen(f)
+        for key, model in cfg.get('vergleichsmodelle', {}).items():
+            check_slug(key)
+            if key in produkte[cat] or key != model['anker']:
+                raise ValueError(f'Vergleichsmodell prüfen: {key}')
+            produkte[cat][key] = dict(model, nur_vergleich=True)
         typ = cfg['typ']
         ids = [x['produkt'] for x in cfg['auswahl']]
         if typ not in TYPEN or len(set(ids)) != len(ids) or len(ids) < 2:
@@ -252,7 +258,10 @@ def button(product, linktext=None):
     sponsored = a.get('affiliate', False)
     rel = ' rel="sponsored nofollow noopener"' if sponsored else ''
     marker = '<small>Werbelink</small>' if sponsored else ''
-    if a.get('suche'):
+    if a.get('alternative'):
+        text = f'{a["alternative"]} als Alternative'
+        aria = f'{text} zur {product["kurz"]} bei {a["shop"]} ansehen'
+    elif a.get('suche'):
         aria = f'{product["name"]} bei Amazon suchen'
         text = 'Modell bei Amazon suchen'
     elif a["shop"] == "Amazon" and not linktext:
@@ -301,29 +310,10 @@ def artikel_inhalt(item, cat, katalog):
     if item.get("esport"):
         return esport.inhalt(item, katalog, photo, bild, button)
     caption = item.get('bild', {}).get('legende', '' if item.get('bild') else 'Illustrationen der verglichenen Modelle.')
-    legende = f'<figcaption>{Q(caption)}</figcaption>' if caption else ''
-    rubrik = ' · '.join(filter(None, (cat['name'], TYPEN[item['typ']])))
-    out = [f'<article class="wrap mouse-page"><header class="mouse-hero"><div class="mouse-heading">'
-           f'<span class="cmp-label">{Q(rubrik)}</span><h1>{Q(item["h1"])}</h1>'
-           f'<p>{Q(item["einleitung"])}</p><span class="mouse-reading">{int(item["lesezeit"])} Minuten Lesezeit</span>'
-           f'</div><figure>{photo}{legende}</figure></header>']
-    jumps = [('empfehlungen','Empfehlungen')]
-    if item.get('finder') == 'mauswahl':
-        jumps.insert(0, ('mauswahl','Maus auswählen'))
-    if item.get('groessenvergleich'):
-        jumps.insert(0, ('groessenvergleich','Größenvergleich'))
-    if item['abschnitte']:
-        first = item['abschnitte'][0]
-        jumps.append((first['id'], first.get('kurz', first['titel'])))
-    if item['fragen']:
-        jumps.append(('fragen','Häufige Fragen'))
-    out.append('<nav class="mouse-jumps" aria-label="In diesem Vergleich">'+''.join(
-        f'<a href="#{Q(i)}">{Q(t)}</a>' for i,t in jumps)+'</nav>')
-    if item.get('groessenvergleich'):
-        out.append(groessenvergleich(modelle))
-    if item.get('finder') == 'mauswahl':
-        out.append(vorlage('mauswahl'))
-    out += [f'<section class="mouse-section" id="empfehlungen"><h2>{Q(item["auswahl_titel"])}</h2>']
+    out = []
+    # Bereits geteilte Kapitel-Links bleiben auch nach dem Umstellen gültig.
+    anker = f' id="{Q(item["auswahl_anker"])}"' if item.get("auswahl_anker") else ""
+    out.append(f'<section class="mouse-section" id="empfehlungen"><h2{anker}>{Q(item["auswahl_titel"])}</h2>')
     if item.get('preishinweis'):
         out.append(f'<p>{Q(item["preishinweis"])}</p>')
     if any(p['angebot'].get('affiliate') for p in modelle):
@@ -333,12 +323,17 @@ def artikel_inhalt(item, cat, katalog):
         out.append(f'<p class="mouse-disclosure">{note}</p>')
     out.append('<div class="mouse-models" id="ausstattung">')
     for pick, produkt in zip(item['auswahl'], modelle):
-        detail = cat['detailbasis'] + pick['produkt'] + '/' if cat.get('detailbasis') else None
+        detail = cat['detailbasis'] + pick['produkt'] + '/' if cat.get('detailbasis') and not produkt.get('nur_vergleich') else None
         out.append(modellkarte(pick, produkt, ausstattungsdaten(cat, item, produkt), detail))
     out.append('</div>')
     if item.get('tabellenhinweis'):
         out.append(f'<p class="mouse-disclosure">{Q(item["tabellenhinweis"])}</p>')
     out.append('</section>')
+    # Erst alle Modelle vorstellen, dann Größe und Spielweise vergleichen.
+    if item.get('groessenvergleich'):
+        out.append(groessenvergleich(modelle))
+    if item.get('finder') == 'mauswahl':
+        out.append(vorlage('mauswahl'))
     for section in item['abschnitte']:
         out.append(f'<section class="mouse-section mouse-content" id="{Q(section["id"])}"><h2>{Q(section["titel"])}</h2>')
         for block in section['inhalt']:
@@ -355,7 +350,7 @@ def artikel_inhalt(item, cat, katalog):
     sources = []
     for p in modelle:
         source = dict(p['quelle'], url=p['quelle'].get('url', p['angebot']['url']))
-        if cat.get('detailbasis'):
+        if cat.get('detailbasis') and not p.get('nur_vergleich'):
             source['titel'] = p['kurz'] + ' – technische Daten'
             source['url'] = cat['detailbasis'] + p['anker'] + '/' 
         sources.append(source)
@@ -364,10 +359,10 @@ def artikel_inhalt(item, cat, katalog):
     if item.get('weiter'):
         suggestions = ''.join(f'<li><a href="{Q(s["pfad"])}">{Q(s["titel"])}</a></li>' for s in item['weiter'])
         out.append(f'<nav class="mouse-sources" aria-label="Weitere Vergleiche"><h2>Weiter vergleichen</h2><ul>{suggestions}</ul></nav>')
-    return ''.join(out) + '</article>'
+    return leseansicht.beitrag(item, ''.join(out), photo, 'pc-vergleich', Q(caption))
 
 
-def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=None, seitenstil=''):
+def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=None, seitenstil='', html_titel=None):
     absolute = ORIGIN+route
     bread = ''.join(f'<li><a href="{Q(u)}">{Q(t)}</a></li>' for t,u in crumbs[:-1])
     bread += f'<li aria-current="page">{Q(crumbs[-1][0])}</li>'
@@ -396,6 +391,9 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
             'author':{'@type':'Organization','name':'PCScout','url':ORIGIN+'/'},
             'mainEntityOfPage':{'@id':page['@id']},
         }
+        if info.get('datum'):
+            story.update(datePublished=info['datum'], dateModified=info.get('aktualisiert',info['datum']),
+                         publisher=story['author'], url=absolute)
         if info.get('quellen'):
             story['citation'] = info['quellen']
         if liste:
@@ -407,6 +405,9 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
     script = '<script src="/assets/mauswahl.js" defer></script>' if item and item.get('finder')=='mauswahl' else ''
     if item and item.get('thema'):
         seitenstil += '<link rel="stylesheet" href="/assets/ratgeber.css">'
+        if item['redaktion'].get('rechner'):
+            seitenstil += '<link rel="stylesheet" href="/assets/pc-planer.css">'
+            script += '<script src="/assets/pc-planer.js" defer></script>'
         if item['redaktion'].get('platzcheck'):
             seitenstil += '<link rel="stylesheet" href="/assets/kaufhilfe.css">'
             script += '<script src="/assets/gehaeuse.js" defer></script>'
@@ -418,7 +419,11 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
     if item and item.get('redaktion', {}).get('werkzeug'):
         script += '<script src="/assets/vergleichswerkzeuge.js" defer></script>'
         seitenstil += '<link rel="stylesheet" href="/assets/vergleichswerkzeuge.css">'
+    if 'pc-pilot' in inhalt or 'pc-reading' in inhalt:
+        seitenstil += '<link rel="stylesheet" href="/assets/einstieg.css">'
+        script += '<script src="/assets/einstieg.js" defer></script>'
     text = Template(vorlage('seite')).substitute(titel=Q(titel+' | PCScout'),beschreibung=Q(beschreibung),canonical=absolute,
+        html_titel=Q((html_titel or titel)+' | PCScout'),
         ogtyp='article' if item else 'website',ogbild=ORIGIN+ogbild,schema=schema,route=route,
         navstate='page' if route==HUB else 'location',brot='<div class="wrap"><nav class="bread" aria-label="Brotkrumennavigation"><ol class="cmp-crumbs">'+bread+'</ol></nav></div>',
         inhalt=inhalt,skript=script,seitenstil=seitenstil)
@@ -569,6 +574,8 @@ def bauen():
         for item in ratgeber:
             if item.get('mausmodelle'):
                 item['maeuse'] = [products['gaming-maeuse'][key] for key in item['mausmodelle']]
+            if item['redaktion'].get('budgetmodell'):
+                item['budgetmodell'] = lesen('angebote/gaming-pcs.json')[item['redaktion']['budgetmodell']]
             if item['redaktion'].get('platzcheck'):
                 item['komponenten'] = lesen('angebote/pc-teile.json')
             route = item['route']
@@ -587,12 +594,43 @@ def bauen():
     if home.count(begin)!=1 or home.count(end)!=1:
         raise ValueError('Vergleichsbereich in index.html fehlt.')
     home = home.split(begin)[0] + begin + '\n' + lokal(home_section,'/') + '\n' + end + home.split(end)[1]
+    if start.get('ratgeber'):
+        nach_slug = {item['route'].strip('/').split('/')[-1]:item for item in ratgeber}
+        karten = []
+        for slug in start['ratgeber']:
+            item = nach_slug[slug]
+            foto = hero_bild(item, {}, '/', card=True)
+            karten.append(
+                f'<article class="guide-card" data-topic="{Q(item["thema"])}"><a href="{Q(item["route"])}">'
+                f'<div class="guide-pic">{foto}</div><div class="guide-text">'
+                f'<span class="store">{Q(item["redaktion"].get("kategorie","Ratgeber"))}</span>'
+                f'<h3>{Q(item["kartentitel"])}</h3><p>{Q(item["teaser"])}</p>'
+                '<span class="guide-more">Artikel lesen <span aria-hidden="true">→</span></span></div></a></article>'
+            )
+        startmark = '<!-- pcscout:ratgeber-start -->'
+        endmark = '<!-- /pcscout:ratgeber-start -->'
+        if home.count(startmark)!=1 or home.count(endmark)!=1:
+            raise ValueError('Ratgeber-Bereich in index.html fehlt.')
+        home = home.split(startmark)[0]+startmark+lokal(''.join(karten),'/')+endmark+home.split(endmark)[1]
     xml = sitemap(set(pages) | set(legacy))
+    for eintrag in ratgeber:
+        artikeldaten = eintrag['redaktion']
+        datum = artikeldaten.get('aktualisiert',artikeldaten.get('datum'))
+        if datum:
+            loc = f'<loc>{ORIGIN+eintrag["route"]}</loc>'
+            xml = re.sub(re.escape(loc) + r'(?:\s*<lastmod>[^<]+</lastmod>)?',
+                         loc + f'<lastmod>{datum}</lastmod>',xml)
     dateien = {pfad(route): output for route, output in {**legacy, **pages, '/': home}.items()}
     versionen = {datei.name: sha256(datei.read_bytes()).hexdigest()[:12]
                  for datei in (SITE/'assets').iterdir() if datei.suffix in ('.css', '.js')}
     for datei in set(dateien).union(SITE.rglob('index.html'), [SITE/'404.html']):
         output = dateien[datei] if datei in dateien else datei.read_text(encoding='utf-8')
+        if 'pc-pilot' in output:
+            route = '/'+datei.relative_to(SITE).as_posix().removesuffix('index.html')
+            output = leseansicht.navigation(output, route)
+        elif 'class="wrap basic pc-reading"' in output:
+            route = '/'+datei.relative_to(SITE).as_posix().removesuffix('index.html')
+            output = leseansicht.infoseite(output,route)
         atomic_write(datei, mit_assetversion(output, versionen))
     atomic_write(SITE/'sitemap.xml',xml)
     print(f'{len(articles)} redaktionelle Vergleiche und {len(ratgeber)} neue Ratgeber.')

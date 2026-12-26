@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-12",
+  "datum": "2026-12-26",
   "urls": {
     "gaming-pcs": [
       "systemtreff-ryzen-5-4500-rtx-3050",
@@ -22,7 +22,9 @@
       "memory-pc-de61238-rtx-5060-ti-16gb",
       "megaport-falcon-408-de-rtx-5070",
       "cyberpowerpc-ark-curve-rx-9070-xt",
-      "cyberpowerpc-ark-curve-rtx-5070-ti"
+      "cyberpowerpc-ark-curve-rtx-5070-ti",
+      "cybertitan-turbo-rx-7600",
+      "systemtreff-ryzen-5-5600x-rx-7600"
     ],
     "pc-teile": [
       "kingston-nv3-1tb",

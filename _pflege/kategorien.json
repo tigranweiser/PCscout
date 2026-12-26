@@ -128,7 +128,7 @@
     "filtername": "Headsets",
     "titel": "Gaming-Headsets im Vergleich",
     "h1": "Gaming-Headsets im Vergleich",
-    "einleitung": "Finde ein Gaming-Headset für Schritte, Sprachchat und lange Spielrunden.",
+    "einleitung": "Vergleiche Gaming-Headsets für klare Spielgeräusche, verständlichen Sprachchat und guten Tragekomfort.",
     "katalog": "produkte/zubehoer.json",
     "filterbild": "/assets/img/kategorien/headsets.webp"
   },
@@ -137,7 +137,7 @@
     "filtername": "Webcams",
     "titel": "Streaming-Webcams im Vergleich",
     "h1": "Streaming-Webcams im Vergleich",
-    "einleitung": "Vergleiche Webcams für kleine Facecams und große Kameraszenen.",
+    "einleitung": "Vergleiche Streaming-Webcams für Gameplay mit Facecam und Szenen, in denen die Kamera den ganzen Bildschirm ausfüllt.",
     "katalog": "produkte/zubehoer.json",
     "filterbild": "/assets/img/kategorien/webcams.webp"
   },

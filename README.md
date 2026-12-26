@@ -8,11 +8,13 @@ Entpacke das GitHub-Paket. Öffne dein Repository in GitHub Desktop auf dem Bran
 
 Für den Upload im Browser kannst du **Add file → Upload files** nutzen und die Dateien in mehreren Durchgängen in ihre jeweiligen Ordner hochladen. GitHub erlaubt im Browser höchstens 100 Dateien pro Upload. [GitHub-Dokumentation](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 
-Die einzelne HTML-Vorschau ist zum Öffnen auf deinem Rechner gedacht. Das ZIP enthält die aufrufbaren Seiten für Google und die lokalen Bilder, Schriften und Skripte.
+Das ZIP enthält die aufrufbaren Seiten für Google und die lokalen Bilder, Schriften und Skripte.
 
 ## Einen Partnerlink oder ein Produktmerkmal ändern
 
 Die zehn aktiven Fertig-PCs stehen in `_pflege/angebote/gaming-pcs.json` und die sechs Komponenten in `_pflege/angebote/pc-teile.json`. Suche das gewünschte Modell. `angebot.url` enthält den Partnerlink, `angebot.affiliate` bleibt auf `true`. Die ASIN identifiziert die genaue Variante. In `quelle.url` bleibt die Produktseite ohne Partnerkennung hinterlegt. Prüfe bei jedem Linkwechsel, ob genau die gewählte Variante geöffnet wird. Der Aufbau prüft die Eingaben lokal und ruft Amazon selbst nicht auf.
+
+Das Modell CyberPowerPC Wyvern mit RTX 5060 ohne Ti steht ausschließlich im Direktvergleich unter `_pflege/vergleiche/gaming-pcs/rtx-5060-oder-rtx-5070-fertig-pcs.json`. Im Abschnitt `vergleichsmodelle` ist für die ASIN `B0FD9Y2H5G` unter `angebot` der Partnerlink für den Kaufbutton hinterlegt. Unter `quelle` steht der direkte Link zu den technischen Daten. Die Variante mit 5060 Ti in der Budgetliste hat eine eigene ASIN.
 
 Die Gaming-Mäuse stehen in `_pflege/produkte/gaming-maeuse.json`. Suche den Modellnamen und ändere zum Beispiel den Eintrag `angebot.url`. Derselbe Datensatz speist Budgetvergleiche, Direktvergleiche und E-Sport-Artikel. `affiliate: true` kennzeichnet den Button für Leser und Suchmaschinen. Die Mäuse haben bewusst keinen laufend zu pflegenden Amazon-Preis.
 
@@ -59,10 +61,32 @@ Auf der jeweiligen Kategorieseite führen die Themenlinks direkt zum passenden A
 
 Jeder öffentliche Vergleich erhält einen eigenen Titel, eine Beschreibung, eine Canonical-Adresse, strukturierte Daten und einen Sitemap-Eintrag. Dasselbe Modellpaar in umgekehrter Reihenfolge wird beim Bauen erkannt. Die vorhandenen Gaming-PC-Budgetseiten bleiben die Ziele für kaufnahe Suchanfragen dieser Preisklassen.
 
-## Die 14 Kaufhilfen pflegen
+## Die Kaufhilfen pflegen
 
 Die Ratgeber haben je eine JSON-Datei unter `_pflege/ratgeber/` und einen gleichnamigen Text unter `_pflege/redaktion/`. Die Übersicht liest `thema` (pcs, hardware, zubehoer), `kartentitel`, `teaser` und `reihenfolge`. Der erste Eintrag wird groß angezeigt. Bei den älteren Geschenketexten bleibt die Kategorie Geschenkideen erhalten. Die Links in den Textvorlagen beginnen mit einem Schrägstrich. Der Aufbau macht daraus relative Links und aktualisiert die Einträge in der Übersicht.
 
 Die Platzhalter `@@mausformen@@`, `@@fps-check@@`, `@@platzcheck@@` und `@@webcam@@` verwenden dieselben Werkzeuge wie die Vergleiche. Die ersten beiden Einträge in `mausmodelle` sind beim Öffnen vorausgewählt. Weitere Modelle kommen aus dem Mauskatalog. Die Monitorgrößen und der SSD-Rechner verwenden `@@monitorformat@@` und `@@speicherbedarf@@`. Diese beiden Vorlagen stehen in `_pflege/vorlagen/`. Die Werkzeuge arbeiten lokal. Ein Zugangsschlüssel ist dafür nicht nötig.
 
 Wenn sich ein vorgestelltes Modell ändert, aktualisiere auch die Beispiele und Maßangaben in den Texten. Der interaktive Grafikkartencheck liest die Maße aus den aktiven Teileangeboten. Die Modellbeispiele im Fließtext sind redaktionell gepflegt.
+
+## Vier Ratgeber vom 26. Dezember 2026
+
+Die Reihenfolge der vier Karten auf der Startseite kommt aus dem Feld `ratgeber` in `_pflege/start.json`. In der Ratgeberübersicht steuert `reihenfolge` die Sortierung. Alle vier Seiten haben ein eigenes Titelbild und eine kleinere WebP-Variante unter `assets/img/beitrag/`. Die KI-generierten Motive veranschaulichen die Themen. Die technischen Daten und die Messwerte sind separat im Text belegt.
+
+Die Eingaben und voreingestellten Beispielwerte der drei Rechner stehen in den jeweiligen Vorlagen unter `_pflege/redaktion/`. Die Logik steckt in `assets/pc-planer.js`, die Gestaltung in `assets/pc-planer.css`. Alle Berechnungen laufen lokal. Der Rechner zur RTX 5060 liest die FPS aus der Tabelle im Artikel. Bei einer Änderung der Spiele bitte die Auswahl im Rechner in der gleichen Reihenfolge anpassen.
+
+Für den 800-€-Ratgeber sind die Messwerte und Quellen in `_pflege/redaktion/gaming-pc-unter-800-euro.tpl` als HTML-Tabelle gepflegt. Bei einem Komponentenwechsel die Werte, die dazugehörige Erklärung und die Quelle neu prüfen.
+
+## Gestaltung und Kapitelnavigation
+
+Die gemeinsamen Farben stehen in `assets/site.css`. Die Seiten sind weiß, die Startseite setzt den Vergleichsbereich mit der hellen Fläche `--band` ab. Verwende für PCs die neutralen Bildflächen `--photo` und `--photo-light`. Für Komponenten gibt es `--photo-parts`.
+
+Alle 35 Ratgeber und 18 Einzelvergleiche verwenden den dunklen Artikelkopf. Auf den vier Budgetseiten stehen Produkte und Datenvergleich in voller Breite. Die Kapitelspalte beginnt dort neben der ausführlichen Beratung. Die Methodik und die Datenschutzhinweise verwenden ebenfalls die Lesespalte mit Kapitelmenü. Die Produktseiten, kurzen Listen und Übersichten behalten ihre Seitennavigation.
+
+Ab 1.000 CSS-Pixeln sitzt die Übersicht rechts. Bis einschließlich 999 Pixeln öffnet „Kapitel“ in der vorhandenen Kopfzeile die Liste. Der grüne Punkt und die gefüllte Linie folgen der Leseposition zwischen den Kapiteln. Die hervorgehobene Zeile zeigt das aktive Kapitel an. Als Bezugspunkte dienen die tatsächlichen Überschriftenpositionen und die Mitte der zugehörigen Einträge. Bei geöffnetem Handy-Menü zeigt der Punkt dieselbe Position. Während des Lesens bleibt in der Kopfzeile nur die schmale Fortschrittslinie sichtbar. Die Sprungziele sind mit echten Links auch ohne JavaScript erreichbar. Bei deaktiviertem JavaScript steht die Liste auf kleinen Bildschirmen vor dem Lesetext.
+
+Die Vorlage liegt in `_pflege/leseansicht.py`, das Markup der Navigation in `_pflege/vorlagen/artikel-navigation.tpl`. Die Darstellung und die Sprungnavigation liegen in `assets/einstieg.css` und `assets/einstieg.js`. Die vier Budgetseiten erhalten ihre Kapitel über `kaufberatung`, die beiden Infoseiten über `INFO` und `infoseite`. Den Kurztitel für eine budgetbezogene Empfehlung nach einem Modellwechsel inhaltlich prüfen.
+
+Die Kurztitel in `_pflege/kapitel.json` stehen in der Reihenfolge der H2-Überschriften pro URL. Beim Hinzufügen, Umsortieren oder Löschen von Abschnitten die Liste anpassen. Setze bei neuen Abschnitten nach Möglichkeit eine feste, eindeutige ID direkt am H2-Element. Ohne Eintrag in der JSON nutzt die Navigation die vollständigen Überschriften. Der Build meldet fehlende oder doppelte Sprungziele und abweichende Kapitelzahlen. Die 14 ursprünglich direkt als HTML gepflegten Ratgeber behalten ihren Inhalt in der jeweiligen index.html. Auch hier baut der gleiche Befehl die Navigation neu.
+
+Zum Veröffentlichen nur den Inhalt des entpackten GitHub-Pakets verwenden. Die separat gelieferte Einzeldatei zur Vorschau enthält alle Seiten in komprimierter Form und gehört nicht ins Repository. Zum Prüfen des Pakets vor dem Hochladen kann im entpackten Ordner ein lokaler Server mit `python3 -m http.server 8000` gestartet werden, unter Windows auch mit `py -m http.server 8000`. Die Website öffnet dann unter `http://localhost:8000/`.

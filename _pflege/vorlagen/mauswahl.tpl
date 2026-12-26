@@ -1,5 +1,5 @@
 <section class="mouse-finder" id="mauswahl" data-mouse-finder>
-    <h2>Welche Maus passt zu deiner Spielweise?</h2>
+    <h2 id="kapitel-2">Welche Maus passt zu deiner Spielweise?</h2>
     <form hidden>
       <label>Was ist dir am wichtigsten?
         <select name="priority">

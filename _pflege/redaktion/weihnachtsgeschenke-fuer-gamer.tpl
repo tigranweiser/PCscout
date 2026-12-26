@@ -2,9 +2,9 @@
 <nav class="quick" aria-label="Wo lohnt sich der erste Blick?">
   <h2>Wo lohnt sich der erste Blick?</h2>
   <ul>
-    <li><a href="#p-gigantus">Für weite Mausbewegungen</a><p>Ein größeres Mauspad, wenn neben der Tastatur noch Platz ist.</p></li>
-    <li><a href="#p-xbox">Für Sport- und Rennspiele</a><p>Ein Controller, wenn die Person am PC lieber mit einem Gamepad spielt.</p></li>
-    <li><a href="#p-lego72046">Für jemanden mit fertigem Setup</a><p>Ein Retro-Bauset, wenn Maus, Tastatur und Headset längst ausgesucht sind.</p></li>
+    <li><a href="#p-gigantus">Für weite Mausbewegungen</a><p>– Ein größeres Mauspad, wenn neben der Tastatur noch Platz ist.</p></li>
+    <li><a href="#p-xbox">Für Sport- und Rennspiele</a><p>– Ein Controller für jemanden, der Renn- oder Sportspiele gern mit Gamepad spielt und noch kein passendes hat.</p></li>
+    <li><a href="#p-lego72046">Für jemanden mit fertigem Setup</a><p>– Ein Retro-Bauset, wenn Maus, Tastatur und Headset längst ausgesucht sind.</p></li>
   </ul>
 </nav>
 <section id="bis-50-euro">
@@ -14,7 +14,7 @@
 <section class="gear-product" id="p-gigantus" data-product-id="gigantus">
   <figure class="gear-product-image">@@bild:gigantus@@</figure><div class="gear-product-copy"><h3>1. Ein größeres Mauspad für Fortnite und andere Shooter</h3>
   <p class="model">Razer Gigantus V2 Large <span>· 15–30 € einplanen</span></p>
-  <p>Spielt dein Kind mit großen Mausbewegungen, kann ein breiteres Stoffpad am Ende einer schnellen Drehung ein paar Zentimeter mehr Platz bieten. Das Razer Gigantus V2 in Large ist 45 Zentimeter breit und 40 Zentimeter tief.</p>
+  <p>Spielt die Person mit großen Mausbewegungen, kann ein breiteres Stoffpad am Ende einer schnellen Drehung ein paar Zentimeter mehr Platz bieten. Das Razer Gigantus V2 in Large ist 45 Zentimeter breit und 40 Zentimeter tief.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Miss neben der Tastatur nach. Bei einem kleinen Schreibtisch passt womöglich die nächstkleinere Größe besser auf die Tischplatte.</p>
   <div>@@angebot:gigantus@@</div></div></section>
 <section class="gear-product" id="p-pebble" data-product-id="pebble">
@@ -26,14 +26,14 @@
 <section class="gear-product" id="p-callaz" data-product-id="callaz">
   <figure class="gear-product-image">@@bild:callaz@@</figure><div class="gear-product-copy"><h3>3. Die erste mechanische Tastatur</h3>
   <p class="model">Trust GXT 834 Callaz TKL (DE) <span>· 25–50 € einplanen</span></p>
-  <p>Die Trust GXT 834 Callaz ist ein Geschenk für jemanden, der bisher auf einer einfachen Bürotastatur spielt. Ihre Tasten lassen sich gleichmäßig drücken und der fehlende Nummernblock schafft ein wenig mehr Platz für die Maus.</p>
+  <p>Die Trust GXT 834 Callaz ist ein Geschenk für jemanden, der bisher auf einer einfachen Bürotastatur spielt. Ihre mechanischen Tasten unterscheiden sich von denen einer einfachen Bürotastatur. Ohne Nummernblock bleibt außerdem mehr Platz für die Maus.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Wähle das deutsche QWERTZ-Layout, falls die Person mit Umlauten und deutschem Tastenaufdruck tippt. Wenn der Rechner im gemeinsamen Zimmer steht, frag nach der gewünschten Lautstärke beim Tippen.</p>
   <div>@@angebot:callaz@@</div></div></section>
 <section class="gear-product" id="p-g305" data-product-id="g305">
   <figure class="gear-product-image">@@bild:g305@@</figure><div class="gear-product-copy"><h3>4. Eine kabellose Maus für den Schreibtisch</h3>
   <p class="model">Logitech G305 LIGHTSPEED <span>· 30–50 € einplanen</span></p>
   <p>Wenn die Maus beim Spielen immer wieder am Kabel hängen bleibt, ist die Logitech G305 eine einfache Funklösung. Ihr kleiner Empfänger kommt in einen USB-Anschluss. In die Maus gehört eine AA-Batterie.</p>
-  <p class="check"><strong>Vor dem Kauf</strong> Wenn die Person mit ihrer jetzigen Maus zufrieden ist, lass sie im Zweifel selbst die Form aussuchen. Gerade der Griff ist bei Mäusen sehr persönlich.</p>
+  <p class="check"><strong>Vor dem Kauf</strong> Frag nach der bevorzugten Mausform, denn der Griff ist sehr persönlich. Wenn die aktuelle Maus gut sitzt, lohnt sich ein Wechsel nur bei einem konkreten Wunsch.</p>
   <div>@@angebot:g305@@</div></div></section>
 <section class="gear-product" id="p-blackshark" data-product-id="blackshark">
   <figure class="gear-product-image">@@bild:blackshark@@</figure><div class="gear-product-copy"><h3>5. Ein Headset für den Spieleabend mit Freunden</h3>
@@ -48,14 +48,14 @@
 <section class="gear-product" id="p-xbox" data-product-id="xbox">
   <figure class="gear-product-image">@@bild:xbox@@</figure><div class="gear-product-copy"><h3>6. Ein Xbox-Controller für PC-Spiele</h3>
   <p class="model">Xbox Wireless Controller (Carbon Black) <span>· 40–70 € einplanen</span></p>
-  <p>Der Xbox Wireless Controller liegt bei Rennspielen, Fußball und vielen Abenteuern gut in der Hand. Er lässt sich auch mit einem Windows-PC koppeln und eignet sich dadurch für jemanden, der am Schreibtisch zwischen Tastatur und Controller wechseln möchte.</p>
+  <p>Der Xbox Wireless Controller ist für Spiele interessant, die sich angenehm mit einem Gamepad steuern lassen, etwa Renn- oder Fußballspiele. Er lässt sich auch mit einem Windows-PC koppeln und eignet sich dadurch für jemanden, der am Schreibtisch zwischen Tastatur und Controller wechseln möchte.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Schau, ob das Lieblingsspiel Controller unterstützt. Für die Verbindung brauchst du Bluetooth, ein geeignetes USB-Datenkabel oder einen passenden Funkadapter. Für den kabellosen Betrieb kommen AA-Batterien oder ein kompatibler Akku infrage.</p>
   <div>@@angebot:xbox@@</div></div></section>
 <section class="gear-product" id="p-lego72046" data-product-id="lego72046">
   <figure class="gear-product-image">@@bild:lego72046@@</figure><div class="gear-product-copy"><h3>7. Ein LEGO Game Boy für Retro-Fans</h3>
   <p class="model">LEGO Game Boy (72046) <span>· 50–80 € einplanen</span></p>
   <p>Vielleicht hat die Person früher stundenlang an einem Game Boy gespielt. Mit dem Set 72046 kann sie sich den Handheld aus 421 LEGO-Teilen fürs Regal bauen. Das Modell richtet sich an Erwachsene und bleibt nach dem Zusammenbauen ein Ausstellungsstück.</p>
-  <p class="check"><strong>Vor dem Kauf</strong> Wenn auf der Wunschliste ein Game Boy zum Spielen steht, ist ein Bauset etwas anderes. Achte auf die Setnummer 72046, damit du das richtige Modell findest.</p>
+  <p class="check"><strong>Vor dem Kauf</strong> Beachte, dass es sich um ein Bauset ohne Spielfunktion handelt. Achte auf die Setnummer 72046, damit du das richtige Modell findest.</p>
   <div>@@angebot:lego72046@@</div></div></section>
 <section class="gear-product" id="p-alloy" data-product-id="alloy">
   <figure class="gear-product-image">@@bild:alloy@@</figure><div class="gear-product-copy"><h3>8. Eine kompakte Tastatur fürs tägliche Spielen</h3>
@@ -87,11 +87,12 @@
   <div>@@angebot:aocxf@@</div></div></section>
 <section id="zubehoer-gutschein">
   <h2>12. Ein Gutschein fürs gemeinsam ausgesuchte Zubehör</h2>
-  <p>Wenn die Person seit Wochen von einer anderen Tastatur spricht, du aber keine Ahnung hast, welche sie möchte, schreib ihr genau das auf die Karte. Zum Beispiel »Wir suchen dir eine neue Tastatur aus. Ich lege 80 € dazu.« So schenkst du etwas, das sie ohnehin gern hätte. Farbe, Größe und Tastengefühl sucht ihr zusammen aus.</p>
+  <p>Kennst du die gewünschte Tastatur nicht genau? Verschenke einen selbst geschriebenen Gutschein mit einem festen Zuschuss, zum Beispiel 80 € für eine neue Tastatur. Das passende Modell, Layout und die Schalter könnt ihr später zusammen aussuchen.</p>
 </section>
 <section id="vor-der-bestellung">
   <h2>Vor dem Bestellen helfen drei kurze Fragen</h2>
-  <p>Spielt die Person am PC oder an einer Konsole? Besitzt sie das Zubehör schon? Und sind Modell und Anschluss richtig? Bei einer <a href="/vergleiche/tastaturen/">Tastatur</a> kommt noch das Tastenlayout dazu. Wenn das Geschenk unter den Baum soll, schau dir außerdem die Lieferprognose für deine Postleitzahl an. Plant ihr einen ganzen Rechner, findest du im verlinkten PC-Ratgeber eine eigene Checkliste fürs erste Einschalten.</p>
+  <p>Spielt die Person am PC oder an einer Konsole? Besitzt sie das Zubehör schon? Und sind Modell und Anschluss richtig? Bei einer <a href="/vergleiche/tastaturen/">Tastatur</a> kommt noch das Tastenlayout dazu.</p>
+<p>Wenn das Geschenk unter den Baum soll, schau dir außerdem die Lieferprognose für deine Postleitzahl an. Plant ihr einen ganzen Rechner, findest du im verlinkten PC-Ratgeber eine eigene Checkliste fürs erste Einschalten.</p>
   <ul class="text-links">
     <li><a href="/ratgeber/gaming-pc-weihnachten-2026/" data-related-slug="gaming-pc-weihnachten-2026">Ratgeber zum Gaming-PC als Weihnachtsgeschenk</a></li>
   </ul>
@@ -108,7 +109,7 @@
 </section>
 <section>
   <h3>Was kann ich schenken, wenn das Paket zu spät kommt?</h3>
-  <p>Für Heiligabend bleiben ein passender digitaler Gutschein oder eine persönliche Einladung zum gemeinsamen Spieleabend.</p>
+  <p>Ein passender digitaler Gutschein oder ein selbst geschriebener Gutschein für das nächste Wunschspiel kann ohne Versand verschenkt werden.</p>
   <ul class="text-links">
     <li><a href="/ratgeber/last-minute-geschenke-fuer-gamer/" data-related-slug="last-minute-geschenke-fuer-gamer">Last-Minute-Geschenke für Gamer ohne Paketversand</a></li>
   </ul>
@@ -132,3 +133,4 @@
     <li><a href="https://www.aoc.com/de/gaming/monitors/q27g4xf">AOC · Auflösung und Bildwiederholrate des Q27G4XF</a></li>
   </ul>
 </section>
+<a class="ep-next" href="/ratgeber/welche-gaming-maus-passt-zu-meiner-hand/"><img width="1440" height="720" src="/assets/img/g305-basilisk-direktvergleich.webp" alt="" loading="lazy" decoding="async"><span><span class="ep-next-hint">Weiterlesen</span><strong>Welche Gaming-Maus passt zur Handgröße?</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>

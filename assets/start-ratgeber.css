@@ -1,0 +1,30 @@
+.home-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-stories .guide-card a {display:grid; grid-template-columns: 35% minmax(0,1fr);}
+.home-stories .guide-pic {height:100%; position:relative;}
+.home-stories .guide-pic img {position:absolute; inset:0;}
+.home-stories .guide-text {padding:clamp(16px,1.9vw,25px);}
+.home-stories .guide-card h3 {font-size:clamp(21px,1.75vw,26px); line-height:1.13;}
+.home-stories .guide-text p {margin-bottom:14px;}
+@media (min-width:701px) and (max-width:980px) {
+  .home-stories .guide-card a {display:flex;}
+  .home-stories .guide-pic {height:auto; aspect-ratio:16/9;}
+}
+@media (max-width:700px) {
+  .home-stories {grid-template-columns:1fr;}
+  .home-stories .guide-card a {grid-template-columns: 30% minmax(0,1fr);}
+  .home-stories .guide-card h3 {font-size:19px;}
+  .home-stories .guide-text p {font-size:13px;}
+  .home-stories .guide-text {padding:15px;}
+}
+@media (max-width:480px) {
+  .home-stories .guide-card a {display:flex;}
+  .home-stories .guide-pic {height:auto; aspect-ratio:16/8;}
+  .home-stories .guide-card h3 {font-size:21px;}
+}
+
+.home-stories .guide-pic { overflow:hidden; }
+.home-stories .guide-text { min-width:0; overflow-wrap:anywhere; }
+.home-stories .store { color:var(--green); font:660 .88rem/1.35 Inter,system-ui,sans-serif; letter-spacing:-.01em; text-transform:none; }
+@media (min-width:701px) and (max-width:980px), (max-width:480px) {
+  .home-stories .guide-text { padding:17px; }
+}

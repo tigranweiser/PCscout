@@ -1,3 +1,4 @@
+import leseansicht
 """Darstellung der Spielvergleiche aus dem gemeinsamen Mauskatalog."""
 from html import escape as q
 from mausgroesse import groessenvergleich
@@ -64,14 +65,10 @@ def inhalt(item, katalog, hero, bild, button):
     e=item['esport']; spiel=e['spiel']; models=[katalog[p['produkt']] for p in item['auswahl']]
     zusatz=[katalog[k] for k in e['zusaetzlich']]
     motiv = item['bild'].get('artikel')
-    titelbild = f'<figure>{hero}</figure>'
+    legende=''
     if motiv:
-        titelbild = (f'<figure class="es-cover" style="--spielakzent:{q(motiv["akzent"])}">{hero}'
-                     f'<figcaption><span>{q(motiv.get("spiel", spiel))}</span>'
-                     f'<strong>{q(katalog[motiv["produkt"]]["name"])}</strong></figcaption></figure>')
-    out=[f'<article class="wrap mouse-page es-page"><header class="mouse-hero"><div class="mouse-heading">'
-         f'<span class="cmp-label">Gaming-Mäuse · E-Sport</span><h1>{q(item["h1"])}</h1><p>{q(item["einleitung"])}</p>'
-         f'</div>{titelbild}</header>']
+        legende=q(motiv.get("spiel", spiel))+' · '+q(katalog[motiv["produkt"]]["name"])
+    out=[]
     out.append(diagramm(item,katalog))
     out.append(f'<section class="mouse-section" id="modelle"><h2 id="ausstattung">Die fünf beliebtesten Mäuse für {q(spiel)} im Vergleich</h2>')
     if any(p['angebot'].get('affiliate') for p in models+zusatz):
@@ -113,4 +110,4 @@ def inhalt(item, katalog, hero, bild, button):
                    +(f' · <a href="{q(ansicht)}">Draufsicht</a>' if ansicht else '')+'</li>')
     out.append('</ul></details></section><nav class="mouse-sources" aria-label="Weitere Gaming-Maus-Vergleiche"><h2>Weitere Gaming-Maus-Vergleiche</h2><ul>')
     out.extend(f'<li><a href="{q(s["pfad"])}">{q(s["titel"])}</a></li>' for s in item['weiter'])
-    return ''.join(out)+'</ul></nav></article>'
+    return leseansicht.beitrag(item, ''.join(out)+'</ul></nav>', hero, 'es-page',legende)

@@ -1,0 +1,35 @@
+{
+  "titel": "RTX 5060 oder RX 7600? Fertig-PCs im Vergleich",
+  "h1": "RTX 5060 oder RX 7600 – welcher Fertig-PC lohnt sich?",
+  "kurztitel": "RTX 5060 oder RX 7600?",
+  "kartentitel": "RTX 5060 oder RX 7600 im Fertig-PC?",
+  "beschreibung": "Wie viel schneller ist die RTX 5060 als die RX 7600? Vergleiche Full-HD-Benchmarks in drei Spielen und berechne den Aufpreis samt SSD und WLAN.",
+  "einleitung": "Bei ähnlichem PC-Preis würden wir zur RTX 5060 greifen. Vergleiche die FPS beider Karten und rechne aus, ob sich der Aufpreis lohnt.",
+  "teaser": "Wie groß ist der FPS-Unterschied in Full HD? Drei Spiele im Benchmark und ein Rechner zeigen, ob sich der Aufpreis zur RTX 5060 lohnt.",
+  "typ": "redaktion",
+  "thema": "hardware",
+  "auswahl": [],
+  "reihenfolge": 0,
+  "bild": {
+    "src": "/assets/img/beitrag/rtx-5060-oder-rx-7600-fertig-pc.webp",
+    "klein": "/assets/img/beitrag/rtx-5060-oder-rx-7600-fertig-pc-karte.webp",
+    "breite": 1280,
+    "hoehe": 720,
+    "alt": "Symbolbild – Zwei Grafikkarten mit jeweils zwei Lüftern im Größenvergleich"
+  },
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "rtx-5060-oder-rx-7600-fertig-pc.tpl",
+    "quellen": [
+      "https://www.computerbase.de/artikel/grafikkarten/rtx-5060-rtx-4060-rtx-3060-rx-7600-b580-rx-9060-xt-test.97078/seite-2",
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-5060-test.92811/",
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-5060-test.92811/seite-3",
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-rtx-5060-test.92811/seite-4",
+      "https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5060-family/",
+      "https://www.amd.com/de/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html"
+    ],
+    "datum": "2026-12-26",
+    "rechner": "Aufpreis berechnen",
+    "kategorie": "Grafikkarten"
+  }
+}

@@ -5,7 +5,7 @@
   "kurztitel": "Fortnite-Mäuse im Pro-Vergleich",
   "beschreibung": "Welche Maus nutzen Peterbot und Malibuca? Vergleiche die fünf beliebtesten Mäuse aus 342 Fortnite-Profilen und lege ihre Formen direkt übereinander.",
   "teaser": "Fünf Pro-Modelle für Builds, Edits und schnelle Zielwechsel. Mit den Mäusen von Peterbot und Malibuca.",
-  "einleitung": "Du buildest eine Wall, machst einen Edit und musst sofort wieder auf deinen Gegner zielen. Eine leichte Maus mit gut erreichbaren Seitentasten kann dir solche Wechsel in Fortnite erleichtern. Welche Form zu deinem Griff passt und womit die Fortnite-Pros spielen, siehst du im direkten Vergleich.",
+  "einleitung": "Die Viper V3 Pro führt in der Auswertung von 342 Fortnite-Setups. Welche Maus passt zu deinen Build-Binds, deinem Aim und deinem Griff?",
   "reihenfolge": 10,
   "groessenvergleich": true,
   "bild": {
@@ -45,7 +45,7 @@
           "url": "https://prosettings.net/players/deyy/"
         }
       ],
-      "kommentar": "Die Viper V3 Pro passt zum Aim-Training genauso wie zu schnellen Build-Fights. Sie ist leicht genug für weite Bewegungen, und ihre zwei Daumentasten kannst du zum Bauen belegen."
+      "kommentar": "Die leichte Viper V3 Pro lässt sich bei weiten Mausbewegungen gut umsetzen. Ihre zwei Daumentasten kannst du für Build-Binds nutzen."
     },
     {
       "produkt": "sl1",
@@ -87,7 +87,7 @@
           "url": "https://prosettings.net/players/queasy/"
         }
       ],
-      "kommentar": "Wenn du mehrere schnelle Edits hintereinander machst, kannst du bei der Superstrike einstellen, wie früh die Haupttasten auslösen. Fang mit einer Einstellung an, die sich vertraut anfühlt, und taste dich von dort an einen früheren Auslösepunkt heran."
+      "kommentar": "Bei der Superstrike lässt sich einstellen, wie früh die Haupttasten auslösen. Wenn du Builds oder Edits per Maustaste ausführst, kannst du einen früheren Auslösepunkt ausprobieren. Achte darauf, keine Klicks versehentlich auszulösen."
     },
     {
       "produkt": "sl2",
@@ -106,7 +106,7 @@
           "url": "https://prosettings.net/players/pxlarized/"
         }
       ],
-      "kommentar": "Der etwas rundere Rücken der Superlight 2 kann dir entgegenkommen, wenn du den Handballen beim Zielen gern abstützt. Sie bietet sich auch an, wenn du neben Fortnite andere Shooter spielst."
+      "kommentar": "Der rundere Rücken der Superlight 2 kann zu deinem Griff passen, wenn du beim Zielen den Handballen gern abstützt. Durch die geringe Masse eignet sie sich auch für andere Shooter."
     },
     {
       "produkt": "v4",
@@ -144,13 +144,16 @@
       "g305"
     ],
     "budgettext": "Suchst du etwas Günstigeres für dein Fortnite-Setup? In unserem Budgetvergleich findest du drei",
-    "rat_verweis": {"text": "Mauspad", "pfad": "/vergleiche/mauspads/mauspad-geheimtipps/"},
-    "rat": "Probier mit deinem gewohnten Griff aus, ob du beide Seitentasten bequem erreichst. Das hilft, wenn auf den Seitentasten deine Build-Binds liegen oder du damit die Waffe wechselst. Lass auf dem Mauspad genug Platz für schnelle Drehungen. Falls du 8.000 Hz ausprobierst, behalte die Bildrate im Blick. Im Match kommt es vor allem darauf an, dass das Spiel flüssig läuft.",
-    "fazit": "Für Fortnite würden wir zuerst zur Viper V3 Pro greifen. Wenn du Logitechs runderen Mausrücken magst, ist die Superlight 2 eine gute Alternative. Die X2 und X3 sind vor allem dann spannend, wenn du mit dem Auslösepunkt der Haupttasten experimentieren möchtest.",
+    "rat_verweis": {
+      "text": "Mauspad",
+      "pfad": "/vergleiche/mauspads/mauspad-geheimtipps/"
+    },
+    "rat": "Prüfe mit deinem gewohnten Griff, ob du beide Seitentasten bequem erreichst. Das ist besonders wichtig, wenn du damit baust oder die Waffe wechselst. Lass auf dem Mauspad Platz für schnelle Drehungen. Falls du 8.000 Hz ausprobierst, behalte die FPS im Match im Blick: Eine höhere Abfragerate kann den PC zusätzlich belasten.",
+    "fazit": "Für Fortnite würden wir zuerst zur Viper V3 Pro greifen. Wenn dir ein runderer Mausrücken besser liegt, ist die Superlight 2 eine Alternative. Die X2 und X3 bieten sich vor allem an, wenn du den Auslösepunkt der Haupttasten individuell einstellen möchtest.",
     "fragen": [
       [
         "Welche Maus benutzt Peterbot?",
-        "Peterbot spielt laut ProSettings mit der Logitech G Pro X2 SUPERSTRIKE. Bei Malibuca ist die ähnlich benannte X3 SUPERSTRIKE in Midnight Black eingetragen. Beide findest du oben im Größenvergleich."
+        "Peterbot spielt laut ProSettings mit der Logitech G Pro X2 SUPERSTRIKE. Malibuca nutzt laut seinem Profil die X3 SUPERSTRIKE in Midnight Black. Beide kannst du oben im Größenvergleich gegenüberstellen."
       ],
       [
         "Brauche ich 8.000 Hz für Fortnite?",

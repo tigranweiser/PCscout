@@ -7,7 +7,7 @@
     "kategorie": "bis-1000-euro",
     "asin": "B0F9FWBCS7",
     "budget_ab_euro": 700,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0gfYnwQo",
@@ -44,125 +44,135 @@
     ],
     "details": "Ryzen 5 3500 · RTX 3050 · 6 GB",
     "einsatz": "Einstieg in Full HD",
-    "passt": "Windows und ein WLAN-Adapter sind dabei. Das spart Zubehör beim ersten PC.",
-    "abwägen": "Mit 512 GB wird es bei mehreren großen Spielen schnell eng.",
+    "passt": "Windows und ein WLAN-Adapter sind dabei.",
+    "abwägen": "Bei mehreren großen Spielen wird die SSD schnell knapp.",
     "einordnung": [
       "Wenn du vor allem League of Legends oder ältere Spiele auf einem Full-HD-Monitor spielst, kannst du mit dem 8097 einsteigen. Der Ryzen 5 3500 und 16 GB RAM reichen auch für den Alltag, etwa für Videostreams und Büroarbeit. Fürs WLAN liegt ein USB-Adapter bei.",
       "Die RTX 3050 hat hier 6 GB Grafikspeicher. Bei aufwendigen Spielen musst du unter Umständen die Texturqualität reduzieren. Schau vor dem Kauf auch nach, wie viel Platz deine Spiele zusammen brauchen. Von den 512 GB der SSD geht ein Teil für Windows ab."
     ],
-    "alternative": "csl-a16001-rtx-5050"
+    "alternative": "cybertitan-turbo-rx-7600",
+    "auswahlgrund": "Günstig einsteigen"
   },
-  "csl-a16001-rtx-5050": {
-    "name": "CSL A16001 mit RTX 5050",
-    "kurz": "CSL A16001",
-    "anker": "csl-a16001-rtx-5050",
+  "cybertitan-turbo-rx-7600": {
+    "name": "CyberTitan Turbo mit Radeon RX 7600",
+    "kurz": "CyberTitan Turbo",
+    "anker": "cybertitan-turbo-rx-7600",
     "aktiv": true,
     "kategorie": "bis-1000-euro",
-    "asin": "B0GYPB2TVJ",
-    "budget_ab_euro": 920,
-    "geprueft": "2026-12-12",
+    "asin": "B0HS1LSX2Z",
+    "budget_ab_euro": 950,
+    "geprueft": "2026-12-26",
     "angebot": {
+      "url": "https://link.amazon/B09mCY3EZ",
       "shop": "Amazon",
-      "url": "https://link.amazon/B00t5xGwW",
       "affiliate": true
     },
     "quelle": {
-      "url": "https://www.amazon.de/dp/B0GYPB2TVJ",
-      "titel": "CSL A16001 mit RTX 5050 – Produktdaten"
+      "url": "https://www.amazon.de/dp/B0HS1LSX2Z",
+      "titel": "CyberTitan Turbo mit Radeon RX 7600 – Produktdaten"
     },
-    "bild": "/assets/img/komponenten/tower-1.webp",
-    "kartenbild": "/assets/img/komponenten/tower-1.webp",
-    "alt": "Symbolbild: Schwarzer Tower mit zwei mehrfarbigen Frontlüftern",
-    "breite": 418,
-    "hoehe": 418,
-    "seo_titel": "CSL A16001 mit RTX 5050 und Ryzen 5 5500",
-    "seo_beschreibung": "Der CSL A16001 kombiniert eine RTX 5050 mit 8 GB, 16 GB DDR4 und einer 500-GB-SSD. Wann dir der kompakte Fertig-PC reicht und was du prüfen solltest.",
+    "bild": "/assets/img/komponenten/cybertitan-turbo-rx-7600.jpg",
+    "kartenbild": "/assets/img/komponenten/cybertitan-turbo-rx-7600.jpg",
+    "alt": "CyberTitan Turbo mit V-förmiger RGB-Leiste an der Front",
+    "breite": 761,
+    "hoehe": 1278,
     "merkmale": {
       "Prozessor": "AMD Ryzen 5 5500",
-      "Grafikkarte": "NVIDIA GeForce RTX 5050 · 8 GB",
-      "Arbeitsspeicher": "16 GB DDR4 · 3.200 MT/s",
-      "SSD": "500 GB · Kingston NV3, M.2 NVMe",
+      "Grafikkarte": "AMD Radeon RX 7600 · 8 GB",
+      "Arbeitsspeicher": "16 GB DDR4",
+      "SSD": "512 GB · M.2 NVMe",
       "Betriebssystem": "Windows 11 Pro",
-      "Mainboard": "ASUS PRIME A520M-A/CSM",
+      "Mainboard": "ASRock A520",
       "Netzwerk": "Gigabit-LAN",
-      "Netzteil": "500 W, 80 PLUS Bronze",
-      "Gehäuse": "CSL Spectrum, schwarz"
+      "Netzteil": "650 W, 80 PLUS Bronze",
+      "Monitoranschlüsse": "HDMI und DisplayPort"
     },
     "karte": {
       "CPU": "Ryzen 5 5500",
-      "GPU": "RTX 5050 · 8 GB"
+      "GPU": "RX 7600 · 8 GB"
+    },
+    "stichworte": [
+      "16 GB DDR4",
+      "512 GB SSD"
+    ],
+    "details": "Ryzen 5 5500 · RX 7600 · 8 GB",
+    "seo_titel": "CyberTitan Turbo mit RX 7600 und Ryzen 5 5500",
+    "seo_beschreibung": "Für wen lohnt sich der CyberTitan Turbo mit RX 7600? So schätzt du ein, ob dir die 512-GB-SSD reicht und wann sich der Ryzen 5 5600X im SYSTEMTREFF lohnt.",
+    "einsatz": "Spielen in Full HD",
+    "auswahlgrund": "Unsere Wahl für Full HD",
+    "passt": "Die RX 7600 eignet sich für Full HD.",
+    "abwägen": "Prüfe, ob du WLAN nachrüsten musst.",
+    "einordnung": [
+      "Die Radeon RX 7600 eignet sich für Gaming in Full HD. Monitore mit HDMI oder DisplayPort lassen sich direkt anschließen. Im Vergleich zum ähnlichen SYSTEMTREFF ist vor allem die CPU unterschiedlich. Beide haben dieselbe Grafikkarte.",
+      "Beim Turbo kannst du zwischen mehreren Speichergrößen wählen. Wir vergleichen die Version mit 16 GB Arbeitsspeicher und 512 GB SSD. Installierst du mehrere große Spiele auf einmal, lohnt sich vor dem Kauf ein Blick auf den Aufpreis für 1 TB.",
+      "Steht der Router zu weit weg für ein Netzwerkkabel, prüfe vor dem Kauf, ob der PC WLAN hat. Für diese Variante ist nur der LAN-Anschluss eindeutig angegeben."
+    ],
+    "alternative": "systemtreff-ryzen-5-5600x-rx-7600",
+    "ratgeber_link": {
+      "text": "ob der PC WLAN hat",
+      "pfad": "/ratgeber/hat-mein-gaming-pc-wlan/"
+    },
+    "bildquelle": {
+      "seite": "https://www.amazon.de/dp/B0HS1LSX2Z",
+      "datei": "https://m.media-amazon.com/images/I/61RKvWHSxiL._AC_SL1402_.jpg"
+    },
+    "kartenvergleich": "systemtreff-ryzen-5-5600x-rx-7600"
+  },
+  "systemtreff-ryzen-5-5600x-rx-7600": {
+    "name": "SYSTEMTREFF mit Ryzen 5 5600X und RX 7600",
+    "kurz": "SYSTEMTREFF RX 7600",
+    "anker": "systemtreff-ryzen-5-5600x-rx-7600",
+    "aktiv": true,
+    "kategorie": "bis-1000-euro",
+    "asin": "B0DD7VZ6WJ",
+    "budget_ab_euro": 990,
+    "geprueft": "2026-12-26",
+    "angebot": {
+      "url": "https://link.amazon/B01MKOMiJ",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0DD7VZ6WJ",
+      "titel": "SYSTEMTREFF mit Ryzen 5 5600X und RX 7600 – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/systemtreff-ryzen-5-5600x-rx-7600.jpg",
+    "kartenbild": "/assets/img/komponenten/systemtreff-ryzen-5-5600x-rx-7600.jpg",
+    "alt": "SYSTEMTREFF mit Ryzen 5 5600X im weißen Gehäuse mit Glasfront",
+    "breite": 1040,
+    "hoehe": 1436,
+    "merkmale": {
+      "Prozessor": "AMD Ryzen 5 5600X",
+      "Grafikkarte": "AMD Radeon RX 7600 · 8 GB",
+      "Arbeitsspeicher": "16 GB DDR4",
+      "SSD": "500 GB · M.2 NVMe",
+      "Betriebssystem": "Windows 11 Pro",
+      "Netzwerk": "LAN"
+    },
+    "karte": {
+      "CPU": "Ryzen 5 5600X",
+      "GPU": "RX 7600 · 8 GB"
     },
     "stichworte": [
       "16 GB DDR4",
       "500 GB SSD"
     ],
-    "details": "Ryzen 5 5500 · RTX 5050 · 8 GB",
-    "einsatz": "Kompakter Gaming-PC",
-    "passt": "Der kompakte Tower passt auch auf kleine Schreibtische. Windows 11 Pro ist installiert.",
-    "abwägen": "Prüfe, ob dir die 500-GB-SSD reicht und ob du für WLAN einen Adapter brauchst.",
+    "details": "Ryzen 5 5600X · RX 7600 · 8 GB",
+    "seo_titel": "SYSTEMTREFF mit Ryzen 5 5600X und RX 7600 für Full HD",
+    "seo_beschreibung": "SYSTEMTREFF oder CyberTitan Turbo? Beide haben eine Radeon RX 7600. Wann der Ryzen 5 5600X den Aufpreis wert ist und worauf du bei der SSD achten solltest.",
+    "einsatz": "Full HD mit Ryzen 5 5600X",
+    "auswahlgrund": "Stärkerer Prozessor",
+    "linkname": "SYSTEMTREFF",
+    "passt": "Der Ryzen 5 5600X kann sich bei schnellen Shootern lohnen.",
+    "abwägen": "Prüfe vor dem Kauf die Grafikkarte und die SSD im Angebot.",
     "einordnung": [
-      "Für einen kleinen Schreibtisch ist der CSL A16001 interessant. Das Spectrum-Gehäuse ist gut 18 cm breit. Die RTX 5050 bringt 8 GB Grafikspeicher mit und bietet HDMI sowie DisplayPort für deinen Monitor.",
-      "Installierst du nur ein oder zwei Lieblingsspiele, kommst du mit der Kingston NV3 mit 500 GB eher zurecht als mit einer großen Spielebibliothek. Falls du direkt eine weitere SSD einplanst, vergleiche die Gesamtkosten mit einem Rechner, der schon 1 TB mitbringt."
+      "Spielst du zum Beispiel CS2 mit niedrigen Grafikeinstellungen, kann der Prozessor die Bildrate begrenzen. Dann spricht der Ryzen 5 5600X für den SYSTEMTREFF. Bei hohen Grafikdetails kommt es oft stärker auf die Grafikkarte an. Hier setzt auch der günstigere CyberTitan Turbo auf die Radeon RX 7600 mit 8 GB.",
+      "Die Produktbeschreibung nennt eine RX 7600 und eine 500-GB-SSD. In den technischen Angaben taucht unter „Farbe“ eine andere Konfiguration mit RTX 5060 und 1 TB auf. Lass dir bei Unklarheiten vor der Bestellung vom Händler bestätigen, welche Grafikkarte und welche SSD verbaut sind."
     ],
-    "alternative": "csl-a16002-rtx-5060"
-  },
-  "csl-a16002-rtx-5060": {
-    "name": "CSL A16002 mit RTX 5060",
-    "kurz": "CSL A16002",
-    "anker": "csl-a16002-rtx-5060",
-    "aktiv": true,
-    "kategorie": "bis-1000-euro",
-    "asin": "B0GYPHPMV4",
-    "budget_ab_euro": 1000,
-    "geprueft": "2026-12-12",
-    "angebot": {
-      "shop": "Amazon",
-      "url": "https://link.amazon/B0j8EGZu9",
-      "affiliate": true
-    },
-    "quelle": {
-      "url": "https://www.amazon.de/dp/B0GYPHPMV4",
-      "titel": "CSL A16002 mit RTX 5060 – Produktdaten"
-    },
-    "bild": "/assets/img/komponenten/tower-2.webp",
-    "kartenbild": "/assets/img/komponenten/tower-2.webp",
-    "alt": "Symbolbild: Schwarzer Mesh-Tower mit grün beleuchteten Lüftern",
-    "breite": 418,
-    "hoehe": 418,
-    "seo_titel": "CSL A16002 mit RTX 5060, Ryzen 7 5700 und 1 TB SSD",
-    "seo_beschreibung": "CSL A16002 im Überblick. Welche Vorteile dir die RTX 5060, 1 TB SSD und Windows 11 Pro beim Spielen bringen und worauf du beim WLAN achten solltest.",
-    "merkmale": {
-      "Prozessor": "AMD Ryzen 7 5700",
-      "Grafikkarte": "NVIDIA GeForce RTX 5060 · 8 GB",
-      "Arbeitsspeicher": "16 GB DDR4 · 3.200 MT/s",
-      "SSD": "1 TB · M.2 NVMe",
-      "Betriebssystem": "Windows 11 Pro",
-      "Mainboard": "ASUS PRIME A520M-A/CSM",
-      "Netzwerk": "Gigabit-LAN",
-      "Netzteil": "500 W, 80 PLUS Bronze",
-      "Gehäuse": "CSL Ventrix, schwarz",
-      "Kühlung": "CSL Alpha 100 Black aRGB und vier Gehäuselüfter"
-    },
-    "karte": {
-      "CPU": "Ryzen 7 5700",
-      "GPU": "RTX 5060 · 8 GB"
-    },
-    "stichworte": [
-      "16 GB DDR4",
-      "1 TB SSD"
-    ],
-    "details": "Ryzen 7 5700 · RTX 5060 · 8 GB",
-    "einsatz": "Full HD mit 1 TB SSD",
-    "passt": "Die RTX 5060 und 1 TB Speicher machen den CSL zur ersten Wahl, wenn du mehrere Spiele installiert lässt.",
-    "abwägen": "Für die Internetverbindung ist LAN angegeben. Kläre vor dem Kauf, ob du einen WLAN-Adapter brauchst.",
-    "einordnung": [
-      "Wenn du oft zwischen mehreren großen Spielen wechselst, ist die SSD ein guter Grund für den A16002. Mit 1 TB bietet sie doppelt so viel Platz wie die 500-GB-SSD im A16001. So musst du seltener ein Spiel löschen, um ein anderes zu installieren.",
-      "Der Ryzen 7 5700 und die RTX 5060 passen gut zusammen, wenn du in Full HD spielst. Für WQHD mit hohen Details lohnt sich ein Blick auf Tests der RTX 5060 mit 8 GB in deinen Lieblingsspielen. Beim A16002 ist ein LAN-Anschluss angegeben. Wenn du kein Netzwerkkabel legen möchtest, prüfe vor dem Kauf, ob der PC WLAN hat."
-    ],
-    "alternative": "csl-a16001-rtx-5050",
-    "ratgeber_link": {
-      "text": "ob der PC WLAN hat",
-      "pfad": "/ratgeber/hat-mein-gaming-pc-wlan/"
+    "alternative": "cybertitan-turbo-rx-7600",
+    "bildquelle": {
+      "seite": "https://www.amazon.de/dp/B0DD7VZ6WJ",
+      "datei": "https://m.media-amazon.com/images/I/71idZxnrt0L._AC_SL1500_.jpg"
     }
   },
   "shinobee-8690-rx-9060-xt": {
@@ -173,7 +183,7 @@
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0HK1BGCHG",
     "budget_ab_euro": 1200,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B07p5vK7z",
@@ -211,13 +221,14 @@
     ],
     "details": "Ryzen 9 3900 · RX 9060 XT · 16 GB",
     "einsatz": "Spiele mit großen Texturen",
-    "passt": "Die 16 GB Grafikspeicher der RX 9060 XT sind besonders praktisch, wenn du mit hochauflösenden Texturen spielst.",
-    "abwägen": "Der Ryzen 9 3900 ist ein älterer Prozessor. Für sehr hohe Bildraten lohnt ein Blick auf CPU-Tests.",
+    "passt": "16 GB VRAM helfen bei hochauflösenden Texturen.",
+    "abwägen": "Bei hohen FPS kann der ältere Ryzen 9 3900 bremsen.",
     "einordnung": [
       "Wenn du gerne umfangreiche Mods installierst oder in Rollenspielen hochauflösende Texturen nutzt, schau dir den 8690 an. Seine RX 9060 XT ist die Variante mit 16 GB Grafikspeicher. Dazu kommen 32 GB Arbeitsspeicher und eine SSD mit 1 TB.",
       "Die Bezeichnung Ryzen 9 klingt nach Spitzenklasse. Der 3900 stammt allerdings aus einer älteren Generation. Gerade bei niedrigen Grafikeinstellungen und sehr hohen Bildraten kann der Prozessor den Unterschied machen. Für den Anschluss ans Heimnetz kannst du LAN oder den mitgelieferten WLAN-Adapter verwenden."
     ],
-    "alternative": "csl-a16004-rtx-5060-ti"
+    "alternative": "csl-a16004-rtx-5060-ti",
+    "auswahlgrund": "Hohe Grafikeinstellungen"
   },
   "cyberpowerpc-wyvern-rtx-5060-ti": {
     "name": "CyberPowerPC Wyvern mit RTX 5060 Ti",
@@ -226,8 +237,8 @@
     "aktiv": true,
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0FD9YHHZN",
-    "budget_ab_euro": 1300,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 1360,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0889qRgi",
@@ -266,13 +277,14 @@
     ],
     "details": "Ryzen 7 5700X · RTX 5060 Ti · 8 GB",
     "einsatz": "Gaming über WLAN",
-    "passt": "Wi-Fi 5 und Windows 11 Home sind dabei. Du kannst den PC auch ohne Netzwerkkabel einrichten.",
-    "abwägen": "Die RTX 5060 Ti ist hier die Variante mit 8 GB Grafikspeicher.",
+    "passt": "Wi-Fi 5 ist integriert.",
+    "abwägen": "Die RTX 5060 Ti hat in dieser Version 8 GB Grafikspeicher.",
     "einordnung": [
       "Wenn vom Router kein Kabel zum Schreibtisch führt, ist der Wyvern eine praktische Wahl. Wi-Fi 5 gehört zur Ausstattung. Für eine stabilere Verbindung beim Online-Spielen kannst du bei Bedarf auf Ethernet wechseln.",
       "Der Ryzen 7 5700X arbeitet mit einer RTX 5060 Ti und 16 GB DDR4. Die Grafikkarte hat 8 GB eigenen Speicher. Vergleiche bei Tests genau diese Version, denn unter dem gleichen Namen findest du auch Karten mit 16 GB. Die 1-TB-SSD bietet Platz für Windows und mehrere größere Spiele."
     ],
-    "alternative": "csl-a16004-rtx-5060-ti"
+    "alternative": "csl-a16004-rtx-5060-ti",
+    "auswahlgrund": "WLAN integriert"
   },
   "csl-a16004-rtx-5060-ti": {
     "name": "CSL A16004 mit RTX 5060 Ti",
@@ -282,7 +294,7 @@
     "kategorie": "1000-bis-1500-euro",
     "asin": "B0H5X51J92",
     "budget_ab_euro": 1400,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0gPzW9wd",
@@ -321,13 +333,14 @@
     ],
     "details": "Ryzen 7 5700 · RTX 5060 Ti · 8 GB",
     "einsatz": "Spielen und aufnehmen",
-    "passt": "32 GB Arbeitsspeicher lassen Platz für dein Spiel, OBS und offene Browsertabs.",
-    "abwägen": "Die 32 GB beziehen sich auf den Arbeitsspeicher. Die Grafikkarte hat 8 GB.",
+    "passt": "32 GB RAM bieten Reserven für Gaming, OBS und Browser.",
+    "abwägen": "Die Grafikkarte hat 8 GB eigenen Speicher.",
     "einordnung": [
       "Du möchtest neben dem Spiel Discord, Aufnahmeprogramm und Browser offen lassen? Die 32 GB DDR4 im A16004 sind genau dann interessant. Für deine Aufnahmen steht eine 1-TB-SSD zur Verfügung, die sich Videos, Windows und Spiele teilen.",
       "Die RTX 5060 Ti hat in diesem PC 8 GB Grafikspeicher. Wenn ein Spiel wegen sehr großer Texturen an diese Grenze stößt, helfen die 32 GB RAM nur bedingt. Fürs Internet ist ein LAN-Anschluss angegeben. Prüfe bei Bedarf, ob du WLAN ergänzen musst."
     ],
-    "alternative": "cyberpowerpc-wyvern-rtx-5060-ti"
+    "alternative": "cyberpowerpc-wyvern-rtx-5060-ti",
+    "auswahlgrund": "Spielen mit OBS"
   },
   "memory-pc-de61238-rtx-5060-ti-16gb": {
     "name": "Memory PC DE61238 mit RTX 5060 Ti 16 GB",
@@ -337,8 +350,8 @@
     "aktiv": true,
     "kategorie": "1500-bis-2000-euro",
     "asin": "B0F54QG69J",
-    "budget_ab_euro": 1670,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 1800,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0haWVjnU",
@@ -376,8 +389,8 @@
     ],
     "details": "Ryzen 7 5700X · RTX 5060 Ti · 16 GB",
     "einsatz": "16 GB Grafikspeicher",
-    "passt": "Der DE61238 hat die größere Version der RTX 5060 Ti. Das ist bei speicherintensiven Mods interessant.",
-    "abwägen": "Der einzige M.2-Steckplatz ist belegt. Plane für eine weitere SSD einen SATA-Anschluss ein.",
+    "passt": "16 GB VRAM helfen bei speicherintensiven Mods.",
+    "abwägen": "Eine zweite SSD lässt sich bei freiem SATA-Anschluss ergänzen.",
     "einordnung": [
       "Zwei Rechner können beide eine RTX 5060 Ti haben und sich bei hochauflösenden Texturen unterschiedlich verhalten. Im DE61238 steckt die Version mit 16 GB Grafikspeicher. Der Ryzen 7 5700X und 32 GB Arbeitsspeicher ergänzen die Karte.",
       "Für ein späteres Speicherupgrade lohnt ein Blick auf das Mainboard. Die vorhandene NVMe-SSD belegt den einzigen M.2-Steckplatz. Willst du sie behalten, kannst du bei passendem Einbauplatz und freien Anschlüssen eine SATA-SSD ergänzen. Auch die beiden RAM-Plätze sind bereits mit je 16 GB belegt."
@@ -394,7 +407,7 @@
     "kategorie": "1500-bis-2000-euro",
     "asin": "B0HM4443LH",
     "budget_ab_euro": 1900,
-    "geprueft": "2026-12-12",
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B06qyIBGe",
@@ -432,8 +445,8 @@
     ],
     "details": "Ryzen 7 5700X · RTX 5070 · 12 GB",
     "einsatz": "Gaming in WQHD",
-    "passt": "Die RTX 5070 ist für hohe Grafikdetails in WQHD interessant. WLAN und Bluetooth sind dabei.",
-    "abwägen": "Wenn du später auf einen AM5-Prozessor wechseln willst, brauchst du auch ein neues Mainboard und DDR5.",
+    "passt": "Die RTX 5070 eignet sich für hohe Details in WQHD.",
+    "abwägen": "WLAN und Bluetooth sind dabei.",
     "einordnung": [
       "Der Falcon passt gut zu einem WQHD-Monitor, wenn dir hohe Grafikdetails in Einzelspielertiteln wichtig sind. Die RTX 5070 hat 12 GB Grafikspeicher. Entscheidend für die Bildrate ist auch, wie schnell die Karte die Szene berechnet. Deshalb kann sich die RTX 5070 trotz kleinerem Speicher gegenüber einer RTX 5060 Ti mit 16 GB lohnen.",
       "Die weiße Gehäusevariante trägt die Modellnummer 408-DE. WLAN und Bluetooth sind praktisch, wenn du einen Controller und ein kabelloses Headset verwendest. Wer später einen aktuellen AM5-Prozessor einbauen möchte, sollte den Wechsel von Mainboard und DDR4 gleich mit einplanen."
@@ -449,8 +462,8 @@
     "aktiv": true,
     "kategorie": "ab-2000-euro",
     "asin": "B0HFK7JQZ1",
-    "budget_ab_euro": 2060,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 2120,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B02I21eea",
@@ -490,11 +503,11 @@
     ],
     "details": "Ryzen 7 5700X · RX 9070 XT · 16 GB",
     "einsatz": "Radeon für hohe Auflösungen",
-    "passt": "Für detailreiche Spiele bringt die RX 9070 XT 16 GB Grafikspeicher mit.",
-    "abwägen": "Der Ryzen 7 5700X nutzt noch die AM4-Plattform. Für hohe E-Sport-Bildraten zählt auch die CPU.",
+    "passt": "Die RX 9070 XT bringt 16 GB Grafikspeicher mit.",
+    "abwägen": "Der Ryzen 7 5700X nutzt noch die ältere AM4-Plattform.",
     "einordnung": [
-      "Die Stärke des Ark Curve CGS480VR1654 liegt in der Grafikkarte. Wenn du auf einem WQHD- oder 4K-Monitor spielst und die Details hochstellst, lohnt ein Blick auf die RX 9070 XT. Ihre 16 GB Speicher sind etwa für große Texturen interessant.",
-      "Für Wettkampfspiele mit stark reduzierter Grafik ist das Verhältnis ein anderes. Dann kann der Ryzen 7 5700X die erreichbare Bildrate begrenzen. Vergleiche dafür CPU-Messungen zu deinem Spiel. Die Wasserkühlung allein verrät dir wenig über die Bildrate oder die tatsächliche Lautstärke."
+      "Beim Ark Curve CGS480VR1654 liegt der Schwerpunkt auf der Grafikkarte. Die RX 9070 XT eignet sich für hohe Grafikdetails in WQHD und 4K. 16 GB Grafikspeicher bieten Platz für hochauflösende Texturen.",
+      "Für Wettkampfspiele mit stark reduzierter Grafik ist das Verhältnis ein anderes. Bei schnellen Shootern kann der Ryzen 7 5700X die FPS begrenzen. Achte deshalb auch auf CPU-Benchmarks zu deinen Spielen. Eine Wasserkühlung allein garantiert keine geringe Lautstärke."
     ],
     "alternative": "cyberpowerpc-ark-curve-rtx-5070-ti"
   },
@@ -507,8 +520,8 @@
     "aktiv": true,
     "kategorie": "ab-2000-euro",
     "asin": "B0HFKJK3TT",
-    "budget_ab_euro": 2950,
-    "geprueft": "2026-12-12",
+    "budget_ab_euro": 2990,
+    "geprueft": "2026-12-26",
     "angebot": {
       "shop": "Amazon",
       "url": "https://link.amazon/B0aFZ2NpA",
@@ -548,10 +561,10 @@
     ],
     "details": "Ryzen 7 9800X3D · RTX 5070 Ti · 16 GB",
     "einsatz": "Hohe Bildraten und DDR5",
-    "passt": "Der Ryzen 7 9800X3D ist besonders für Spiele interessant, in denen der Prozessor die Bildrate begrenzt.",
-    "abwägen": "Für eine große Bibliothek kann eine zweite SSD sinnvoll sein. Auch hier bekommst du 1 TB.",
+    "passt": "Der Ryzen 7 9800X3D lohnt sich vor allem, wenn die CPU die Bildrate begrenzt.",
+    "abwägen": "Für Spiele steht 1 TB zur Verfügung.",
     "einordnung": [
-      "Wer auf einem schnellen Monitor zwischen Wettkampfspielen und grafisch aufwendigen Titeln wechselt, findet hier eine interessante Kombination. Der Ryzen 7 9800X3D bringt viel schnellen Zwischenspeicher mit. In Spielen, die stark vom Prozessor abhängen, kann das die Bildrate verbessern. Die RTX 5070 Ti übernimmt die Grafik.",
+      "Der Ryzen 7 9800X3D eignet sich besonders für CPU-limitierte Spiele: Sein großer Cache kann dort die Bildrate verbessern. Für grafisch anspruchsvolle Titel ist die RTX 5070 Ti zuständig.",
       "Achte bei der Bestellung auf die Modellnummer CGS480VR1640. Unter demselben Gehäusenamen gibt es auch PCs mit anderer Hardware. Diese Variante hat ein B650M-Mainboard, 32 GB DDR5 und eine 1-TB-SSD. Rechne den Platz für lokale Aufnahmen und deine Spielesammlung vorher durch."
     ],
     "alternative": "cyberpowerpc-ark-curve-rx-9070-xt"

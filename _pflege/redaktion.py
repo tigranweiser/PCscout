@@ -1,3 +1,4 @@
+import leseansicht
 """Gemeinsame Artikelvorlage für Zubehörvergleiche und Ratgeber."""
 from html import escape
 from pathlib import Path
@@ -13,7 +14,7 @@ PFLEGE = Path(__file__).resolve().parent
 RATGEBER = "/ratgeber/"
 MARKER = "<!-- pcscout:ratgeber-erganzungen -->"
 END_MARKER = "<!-- /pcscout:ratgeber-erganzungen -->"
-SLOT = re.compile(r"@@(bild|angebot):([a-z0-9]+)@@")
+SLOT = re.compile(r"@@(bild|angebot):([a-z0-9]+(?:-[a-z0-9]+)*)@@")
 
 
 def ratgeber_daten(lesen, check_slug):
@@ -79,28 +80,25 @@ def artikel(item, katalog, photo, bild, button):
         if not check:
             raise ValueError("Keine Grafikkarten mit Maß für den Platzcheck")
         body = body.replace("@@platzcheck@@", check)
+    if "@@budgetmodell@@" in body:
+        pc = item["budgetmodell"]
+        if not pc["aktiv"] or pc["budget_ab_euro"] >= 800:
+            karte = '<p>Das bisherige Beispiel liegt außerhalb unserer Auswahl. Schau in den <a href="/gaming-pcs/bis-1000-euro/">aktuellen Vergleich</a>.</p>'
+        else:
+            karte = Template((PFLEGE / "vorlagen/budgetmodell.tpl").read_text(encoding="utf-8")).substitute(
+                modell=escape(pc["kurz"]),
+                preis=pc["budget_ab_euro"], link=escape(pc["anker"]),
+                cpu=escape(pc["karte"]["CPU"]), gpu=escape(pc["karte"]["GPU"]),
+                ram=escape(pc["merkmale"]["Arbeitsspeicher"]), ssd=escape(pc["merkmale"]["SSD"]))
+        body = body.replace("@@budgetmodell@@", karte)
     if "@@" in body:
         raise ValueError(f'Offener Baustein in {details["fragment"]}')
-    # In den Kaufhilfen gehört der Vorspann zusammen. Die Lesespalte
-    # beginnt mit der ersten Zwischenüberschrift, auch auf kleinen Geräten.
-    einleitung = f'<p>{escape(item["einleitung"])}</p>'
-    if item.get("thema"):
-        vorspann, titel, rest = body.partition("<h2")
-        if titel and vorspann.strip() and re.fullmatch(r"(?:\s*<p>[^<]*</p>\s*)+", vorspann):
-            einleitung += vorspann.strip()
-            body = titel + rest
-    erweiterung = ' pc-guide' if item.get("thema") else ''
-    fotoklasse = ' class="guide-cutout"' if item.get('produktfoto') else ''
-    anzeigetitel = escape(item["h1"]).replace("Weihnachtsgeschenke", "Weihnachts&shy;geschenke")
-    return (
-        f'<article class="wrap mouse-page gear-article{erweiterung}">'
-        f'<header class="mouse-hero gear-hero"><div class="mouse-heading">'
-        f'<span class="cmp-label">{escape(details["rubrik"])}</span>'
-        f'<h1>{anzeigetitel}</h1>{einleitung}</div>'
-        f'<figure{fotoklasse}>{photo}</figure></header>'
-        f'<div class="gear-prose">{body}</div>'
-        '</article>'
-    )
+    klassen='gear-article'
+    if item.get('thema'):
+        klassen+=' pc-guide'
+    if details.get('rechner') or details.get('budgetmodell'):
+        klassen+=' pc-story'
+    return leseansicht.beitrag(item, body, photo, klassen)
 
 
 def ratgeber_karten(items, foto):

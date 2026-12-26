@@ -2,25 +2,25 @@
 <nav class="quick" aria-label="Was fehlt im Stream?">
   <h2>Was fehlt im Stream?</h2>
   <ul>
-    <li><a href="#p-am8">Die Stimme geht unter</a><p>Ein Mikrofon nah am Mund ist ein guter Start, wenn beim Sprechen viel Raumgeräusch zu hören ist.</p></li>
-    <li><a href="#p-keyneo">Das Gesicht bleibt dunkel</a><p>Eine Leuchte lohnt sich, wenn die Webcam schon da ist.</p></li>
-    <li><a href="#p-streamneo">Das Steuern kostet Zeit</a><p>Tasten für Szenenwechsel und Stummschalten können den Ablauf erleichtern.</p></li>
+    <li><a href="#p-am8">Die Stimme geht unter</a><p>– Ein Mikrofon nah am Mund ist ein guter Start, wenn beim Sprechen viel Raumgeräusch zu hören ist.</p></li>
+    <li><a href="#p-keyneo">Das Gesicht bleibt dunkel</a><p>– Eine Leuchte lohnt sich, wenn die Webcam schon da ist.</p></li>
+    <li><a href="#p-streamneo">Szenenwechsel sind umständlich</a><p>– Tasten für Szenenwechsel und Stummschalten können den Ablauf erleichtern.</p></li>
   </ul>
 </nav>
 <section id="fuer-den-einstieg">
   <h2>Geschenke für die ersten Streams</h2>
-  <p>Für den Einstieg reichen oft ein verständliches Mikrofon und eine ruhige Ecke. Eine Kamera ist dann interessant, wenn die Person sich im Stream zeigen möchte. Falls sie schon eine hat, reicht womöglich etwas besseres Licht.</p>
+  <p>Für den ersten Stream zählen vor allem ein klarer Ton und wenig Hintergrundlärm. Wenn die Person ihre Webcam nutzt, kann besseres Licht die Aufnahme stärker verbessern als eine neue Kamera.</p>
 </section>
 <section class="gear-product" id="p-am8" data-product-id="am8">
   <figure class="gear-product-image">@@bild:am8@@</figure><div class="gear-product-copy"><h3>1. Ein USB-Mikrofon für den ersten Stream</h3>
   <p class="model">FIFINE AM8 <span>· 40–70 € einplanen</span></p>
-  <p>Das FIFINE AM8 passt zu jemandem, der bisher über das Headset streamt und seine Stimme deutlicher aufnehmen möchte. Am PC lässt es sich direkt per USB anschließen. Stell es nah vor den Mund, damit das Mikrofon weniger von der Umgebung im Verhältnis zur Stimme aufnimmt.</p>
+  <p>Das FIFINE AM8 passt zu jemandem, der bisher über das Headset streamt und seine Stimme deutlicher aufnehmen möchte. Am PC lässt es sich direkt per USB anschließen. Sprich aus kurzer Entfernung in die Oberseite des Mikrofons. So ist deine Stimme im Verhältnis zum Tastaturklappern besser zu hören.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Auf dem Schreibtisch sollte Platz für das Mikrofon in Mundnähe sein. Ein Mikrofonarm kann helfen, falls die Tastatur viel Fläche belegt.</p>
-  <p class="pcscout-variantenhinweis">Verlinkt ist das AM8 in Weiß mit Tischständer.</p><div>@@angebot:am8@@</div></div></section>
+  <p class="pcscout-variantenhinweis">Verlinkt ist das schwarze AM8 mit Tischständer.</p><div>@@angebot:am8@@</div></div></section>
 <section class="gear-product" id="p-keyneo" data-product-id="keyneo">
   <figure class="gear-product-image">@@bild:keyneo@@</figure><div class="gear-product-copy"><h3>2. Eine Leuchte für eine schon vorhandene Webcam</h3>
   <p class="model">Elgato Key Light Neo <span>· 60–100 € einplanen</span></p>
-  <p>Ist das Gesicht in Abendsessions dunkel, weil nur der Monitor leuchtet, kann das Elgato Key Light Neo helfen. Das kleine Panel lässt sich am Monitor befestigen und beleuchtet die Person von vorn. Damit holt sie mehr aus der Kamera heraus, die sie schon benutzt.</p>
+  <p>Ist das Gesicht in Abendsessions dunkel, weil nur der Monitor leuchtet, kann das Elgato Key Light Neo helfen. Das kleine Panel lässt sich am Monitor befestigen und beleuchtet die Person von vorn. Bei besserem Licht kann die vorhandene Webcam ein klareres Bild liefern.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Schau, ob oben am Monitor Platz neben der Webcam ist und ein USB-Anschluss für die Stromversorgung frei bleibt. Für eine andere Position gibt es passende Halterungen.</p>
   <div>@@angebot:keyneo@@</div></div></section>
 <section class="gear-product" id="p-c920" data-product-id="c920">
@@ -53,13 +53,13 @@
   <div>@@angebot:wave3mk2@@</div></div></section>
 <section class="gear-product" id="p-captureneo" data-product-id="captureneo">
   <figure class="gear-product-image">@@bild:captureneo@@</figure><div class="gear-product-copy"><h3>7. Eine Capture Card für Konsolenspiele im PC-Stream</h3>
-  <p class="model">Elgato Game Capture Neo <span>· Aktuellen Preis prüfen</span></p>
+  <p class="model">Elgato Game Capture Neo</p>
   <p>Wer an der Konsole spielt und den Stream am Rechner gestaltet, kann mit dem Elgato Game Capture Neo das HDMI-Bild der Konsole in OBS holen. Die Aufnahme am Rechner reicht bis Full HD mit 60 Bildern pro Sekunde. Damit lässt sich das Konsolenspiel etwa mit Chat und einer eigenen Kamera-Szene kombinieren.</p>
   <p class="check"><strong>Vor dem Kauf</strong> Kläre, ob die Person zusätzlich zur Konsole einen PC oder Laptop fürs Streaming einsetzt. Der Rechner braucht einen USB-3-Anschluss, und das HDMI-Signal der Konsole muss sich aufnehmen lassen.</p>
   <div>@@angebot:captureneo@@</div></div></section>
 <section id="wenn-du-unsicher-bist">
   <h2>Wenn du das Setup kaum kennst</h2>
-  <p>Für einen neuen Streamer kannst du eine Aufnahme mit ihm anschauen und fragen, ob ihn zuerst Ton, Licht oder die Bedienung stört. Möchtest du die Überraschung behalten, frag jemanden, der regelmäßig zuschaut. Bei einer Anschaffung über 100 € lohnt sich ein Link zur genauen Modellversion auf der Wunschliste.</p>
+  <p>Sieh dir einen früheren Stream an. Ist die Stimme schwer zu verstehen, das Gesicht zu dunkel oder fehlt bestimmtes Zubehör? Falls du unsicher bist, frag nach dem gewünschten Modell, besonders bei Geschenken über 100 €.</p>
 </section>
 <section class="faq">
 <h2>Häufige Fragen</h2>

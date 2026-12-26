@@ -12,7 +12,7 @@
 .budget-table-scroll:focus-visible {outline:2px solid #547536;outline-offset:3px}
 .budget-table {width:100%;border-collapse:collapse;min-width:900px;font-size:13px;font-variant-numeric:tabular-nums;text-align:left;line-height:1.4}
 .budget-table th,.budget-table td {padding:15px 12px;vertical-align:middle;border-bottom:1px solid var(--rule)}
-.budget-table thead th {font-size:12px;font-weight:650;background:#eff1ec;color:#414b40;white-space:nowrap}
+.budget-table thead th {font-size:12px;font-weight:650;background:var(--band);color:#394843;white-space:nowrap}
 .budget-table tbody tr:last-child>* {border-bottom:0}
 .budget-table tbody th {font-weight:650;min-width:135px}
 .budget-table tbody th a {color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#bcc4b9}

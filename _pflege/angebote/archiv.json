@@ -74,12 +74,12 @@
       "CPU": "AMD Ryzen 5 5500",
       "GPU": "Radeon RX 9060 · 8 GB"
     },
-    "alternative": "csl-a16001-rtx-5050",
+    "alternative": "cybertitan-turbo-rx-7600",
     "kategorie": "bis-1000-euro",
     "seo_titel": "CSL Sprint 5538 – Ausstattung und Alternative",
     "seo_beschreibung": "CSL Sprint 5538 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · Radeon RX 9060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
     "vergleich": {
-      "csl-a16001-rtx-5050": "Der CSL A16001 hat ebenfalls einen Ryzen 5 5500, 16 GB RAM und eine 500-GB-SSD. Er kommt mit einer RTX 5050 statt der RX 9060. Windows 11 Pro ist beim A16001 schon dabei."
+      "cybertitan-turbo-rx-7600": "Der CyberTitan Turbo hat ebenfalls einen Ryzen 5 5500 und 16 GB RAM. Er kombiniert die Radeon RX 7600 mit einer 512-GB-SSD. Windows 11 Pro ist beim Turbo bereits installiert."
     }
   },
   "systemtreff-ryzen-5-5500-rtx-5060": {
@@ -115,12 +115,12 @@
       "CPU": "AMD Ryzen 5 5500",
       "GPU": "GeForce RTX 5060 · 8 GB"
     },
-    "alternative": "csl-a16002-rtx-5060",
+    "alternative": "cybertitan-turbo-rx-7600",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "Systemtreff RTX 5060 – Ausstattung und Alternative",
     "seo_beschreibung": "Systemtreff RTX 5060 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
     "vergleich": {
-      "csl-a16002-rtx-5060": "Die RTX 5060 mit 8 GB und die 16 GB RAM findest du auch im CSL A16002. Seine SSD bietet mit 1 TB doppelt so viel Platz für Spiele. Als Prozessor kommt ein Ryzen 7 5700 statt des Ryzen 5 5500 zum Einsatz."
+      "cybertitan-turbo-rx-7600": "Beim CyberTitan Turbo bleiben der Ryzen 5 5500 und 16 GB Arbeitsspeicher gleich. Seine Radeon RX 7600 hat wie die RTX 5060 im früheren SYSTEMTREFF 8 GB Grafikspeicher."
     }
   },
   "dubaro-ryzen-5-5600-rx-7600": {
@@ -199,12 +199,12 @@
       "CPU": "AMD Ryzen 5 8400F",
       "GPU": "GeForce RTX 5060 · 8 GB"
     },
-    "alternative": "csl-a16002-rtx-5060",
+    "alternative": "systemtreff-ryzen-5-5600x-rx-7600",
     "kategorie": "1000-bis-1500-euro",
     "seo_titel": "Systemtreff RTX 5060 DDR5 – Ausstattung und Alternative",
     "seo_beschreibung": "Systemtreff RTX 5060 DDR5 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
     "vergleich": {
-      "csl-a16002-rtx-5060": "Die RTX 5060, 16 GB RAM und die 1-TB-SSD bekommst du auch beim CSL A16002. Anders als der Ryzen 5 8400F im Systemtreff nutzt der Ryzen 7 5700 im CSL DDR4. Falls du schon DDR5-Speicher hast, kannst du ihn dort nicht weiterverwenden."
+      "systemtreff-ryzen-5-5600x-rx-7600": "Der aktuelle SYSTEMTREFF mit RX 7600 setzt auf einen Ryzen 5 5600X und DDR4. Die DDR5-Module aus dem früheren Modell kannst du dort nicht weiterverwenden. Auch die SSD ist mit 500 GB laut Beschreibung kleiner."
     }
   },
   "csl-sprint-5772-rtx-5070": {
@@ -361,19 +361,19 @@
       "GPU": "GeForce RTX 5060 · 8 GB"
     },
     "seo_titel": "CAPTIVA Entry Gaming R10-3113 – Ausstattung und Alternative",
-    "seo_beschreibung": "Lohnt sich der Captiva R10-3113 mit RTX 5060 und Ryzen 7 5700X? Wir zeigen, wann die 500-GB-SSD knapp wird und was der CSL A16002 anders macht.",
+    "seo_beschreibung": "Was bot der Captiva R10-3113 mit RTX 5060 und Ryzen 7 5700X? Wir zeigen, wann die 500-GB-SSD knapp wird und wie sich die Alternative für Full HD unterscheidet.",
     "einordnung": [
-      "Wenn du in Full HD spielst und meist bei ein oder zwei Lieblingsspielen bleibst, kann der Captiva gut zu dir passen. WLAN ist laut Hersteller schon dabei. Wenn du dagegen regelmäßig zwischen mehreren großen Spielen wechselst, wird der Speicher schnell knapp. Bei ähnlichen Preisen würden wir dann den CSL mit 1 TB wählen. Im Vergleich zwischen Captiva und CSL siehst du, was die beiden PCs außer der SSD unterscheidet."
+      "Der Captiva R10-3113 kombinierte eine RTX 5060 mit einem Ryzen 7 5700X. WLAN war laut Hersteller schon dabei. Auf der 500-GB-SSD konnte es eng werden, wenn du mehrere große Spiele installiert lassen wolltest. Darum lohnt es sich, auch bei PCs mit gleicher Grafikkarte auf die übrige Ausstattung zu achten."
     ],
-    "alternative": "csl-a16002-rtx-5060",
+    "alternative": "cybertitan-turbo-rx-7600",
     "kategorie": "bis-1000-euro",
     "vergleich": {
-      "csl-a16002-rtx-5060": "Der CSL A16002 hat dieselbe RTX 5060 und ebenfalls 16 GB RAM. Auf seine 1-TB-SSD passt doppelt so viel wie auf die 500-GB-SSD des Captiva. Beim Prozessor setzt CSL auf den Ryzen 7 5700, Captiva auf den 5700X."
+      "cybertitan-turbo-rx-7600": "Der CyberTitan Turbo bietet mit 512 GB ähnlich viel Platz wie der Captiva. Er kombiniert den Ryzen 5 5500 mit einer Radeon RX 7600. Wenn du WLAN brauchst, prüfe, ob ein Adapter beiliegt."
     },
     "quelle_wlan": "https://www.captiva-power.de/produkte/gaming-pc/entry-gaming-r10-3113",
     "einordnung_titel": "Für wen lohnt sich der Captiva R10-3113?",
     "ratgeber_link": {
-      "text": "Vergleich zwischen Captiva und CSL",
+      "text": "PCs mit gleicher Grafikkarte",
       "pfad": "/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/"
     }
   },
@@ -458,6 +458,97 @@
     "kategorie": "1500-bis-2000-euro",
     "vergleich": {
       "cyberpowerpc-ark-curve-rx-9070-xt": "Die RX 9070 XT und die 1-TB-SSD bleiben erhalten. Im CyberPowerPC Ark Curve arbeitet ein Ryzen 7 5700X mit 32 GB DDR4. Der Speed 4521 kombinierte einen Core Ultra 5 245KF mit 16 GB DDR5."
+    }
+  },
+  "csl-a16001-rtx-5050": {
+    "name": "CSL A16001 mit RTX 5050",
+    "kurz": "CSL A16001",
+    "anker": "csl-a16001-rtx-5050",
+    "bild": "/assets/img/komponenten/tower-1.webp",
+    "kartenbild": "/assets/img/komponenten/tower-1.webp",
+    "alt": "Symbolbild: Schwarzer Tower mit zwei mehrfarbigen Frontlüftern",
+    "breite": 418,
+    "hoehe": 418,
+    "merkmale": {
+      "Prozessor": "AMD Ryzen 5 5500",
+      "Grafikkarte": "NVIDIA GeForce RTX 5050 · 8 GB",
+      "Arbeitsspeicher": "16 GB DDR4 · 3.200 MT/s",
+      "SSD": "500 GB · Kingston NV3, M.2 NVMe",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "ASUS PRIME A520M-A/CSM",
+      "Netzwerk": "Gigabit-LAN",
+      "Netzteil": "500 W, 80 PLUS Bronze",
+      "Gehäuse": "CSL Spectrum, schwarz"
+    },
+    "details": "Ryzen 5 5500 · RTX 5050 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "500 GB SSD"
+    ],
+    "karte": {
+      "CPU": "Ryzen 5 5500",
+      "GPU": "RTX 5050 · 8 GB"
+    },
+    "kategorie": "bis-1000-euro",
+    "aktiv": false,
+    "geprueft": "2026-12-26",
+    "alternative": "cybertitan-turbo-rx-7600",
+    "seo_titel": "CSL A16001 mit RTX 5050 – Ausstattung und Alternative",
+    "seo_beschreibung": "Der CSL A16001 gehörte zur früheren PCScout-Auswahl. Vergleiche seine RTX 5050, den Ryzen 5 5500 und die 500-GB-SSD mit dem CyberTitan Turbo.",
+    "einordnung": [
+      "Im kompakten CSL A16001 steckten eine RTX 5050 mit 8 GB Grafikspeicher und ein Ryzen 5 5500. HDMI und DisplayPort standen für den Anschluss eines Monitors zur Verfügung.",
+      "Auf der Kingston NV3 mit 500 GB konnte der Platz für mehrere große Spiele knapp werden. Wenn du diesen PC schon hast, prüfe vor dem Kauf einer weiteren SSD, welche Anschlüsse auf dem Mainboard noch frei sind."
+    ],
+    "vergleich": {
+      "cybertitan-turbo-rx-7600": "Auch der CyberTitan Turbo hat einen Ryzen 5 5500 und 16 GB Arbeitsspeicher. Anstelle der RTX 5050 steckt im Turbo eine Radeon RX 7600. Beide bieten 8 GB Grafikspeicher."
+    }
+  },
+  "csl-a16002-rtx-5060": {
+    "name": "CSL A16002 mit RTX 5060",
+    "kurz": "CSL A16002",
+    "anker": "csl-a16002-rtx-5060",
+    "bild": "/assets/img/komponenten/tower-2.webp",
+    "kartenbild": "/assets/img/komponenten/tower-2.webp",
+    "alt": "Symbolbild: Schwarzer Mesh-Tower mit grün beleuchteten Lüftern",
+    "breite": 418,
+    "hoehe": 418,
+    "merkmale": {
+      "Prozessor": "AMD Ryzen 7 5700",
+      "Grafikkarte": "NVIDIA GeForce RTX 5060 · 8 GB",
+      "Arbeitsspeicher": "16 GB DDR4 · 3.200 MT/s",
+      "SSD": "1 TB · M.2 NVMe",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "ASUS PRIME A520M-A/CSM",
+      "Netzwerk": "Gigabit-LAN",
+      "Netzteil": "500 W, 80 PLUS Bronze",
+      "Gehäuse": "CSL Ventrix, schwarz",
+      "Kühlung": "CSL Alpha 100 Black aRGB und vier Gehäuselüfter"
+    },
+    "details": "Ryzen 7 5700 · RTX 5060 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "1 TB SSD"
+    ],
+    "karte": {
+      "CPU": "Ryzen 7 5700",
+      "GPU": "RTX 5060 · 8 GB"
+    },
+    "kategorie": "bis-1000-euro",
+    "aktiv": false,
+    "geprueft": "2026-12-26",
+    "alternative": "systemtreff-ryzen-5-5600x-rx-7600",
+    "seo_titel": "CSL A16002 mit RTX 5060 – Ausstattung und Alternative",
+    "seo_beschreibung": "Der CSL A16002 kombinierte eine RTX 5060 mit einem Ryzen 7 5700 und einer 1-TB-SSD. Vergleiche die frühere Ausstattung mit einer aktuellen Alternative für Full HD.",
+    "einordnung": [
+      "Der CSL A16002 hatte mit seiner 1-TB-SSD doppelt so viel Speicherplatz wie der A16001. Das war praktisch, wenn du mehrere große Spiele gleichzeitig installiert lassen wolltest.",
+      "Zur damaligen Ausstattung gehörten ein Ryzen 7 5700, eine RTX 5060 mit 8 GB und ein LAN-Anschluss. Falls du ein gebrauchtes Gerät ins Auge fasst, kläre vor dem Kauf, ob der PC WLAN hat."
+    ],
+    "ratgeber_link": {
+      "text": "ob der PC WLAN hat",
+      "pfad": "/ratgeber/hat-mein-gaming-pc-wlan/"
+    },
+    "vergleich": {
+      "systemtreff-ryzen-5-5600x-rx-7600": "Der SYSTEMTREFF ist eine Alternative für Full HD mit Ryzen 5 5600X und Radeon RX 7600. Seine SSD fasst laut Beschreibung 500 GB. Wenn du den Platz der 1-TB-SSD im CSL brauchst, plane das beim Vergleich ein."
     }
   }
 }

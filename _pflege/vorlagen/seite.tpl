@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>$titel</title><meta name="description" content="$beschreibung">
+<title>$html_titel</title><meta name="description" content="$beschreibung">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="$canonical">
 <meta property="og:locale" content="de_DE"><meta property="og:site_name" content="PCScout"><meta property="og:type" content="$ogtyp">
 <meta property="og:title" content="$titel"><meta property="og:description" content="$beschreibung"><meta property="og:url" content="$canonical"><meta property="og:image" content="$ogbild">

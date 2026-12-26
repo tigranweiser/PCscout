@@ -5,24 +5,25 @@
   "h1": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?",
   "kurztitel": "Logitech G305 vs. Razer Basilisk V3 X",
   "teaser": "Kompakt fürs kleine Mauspad oder mehr Auflage für die rechte Hand? Bei diesen beiden Mäusen macht vor allem die Form den Unterschied.",
-  "einleitung": "Beide Mäuse funken am PC und kommen mit einer AA-Batterie aus. Welches Modell besser zu dir passt, entscheidet sich oft schon beim Griff. Die G305 ist kurz und rund, während die längere Basilisk dem rechten Daumen eine Ablage bietet. Und wenn du die Maus auch am Notebook nutzen möchtest, lohnt sich ein Blick auf die Verbindung.",
+  "einleitung": "Die G305 ist kompakter, die Basilisk bietet eine Daumenablage und Bluetooth. Wir vergleichen Griff, Gewicht und Anschluss.",
   "lesezeit": 3,
+  "auswahl_anker": "kapitel-2",
   "auswahl_titel": "Welche der beiden würde ich nehmen?",
   "auswahl": [
     {
       "produkt": "g305",
       "urteil": "Wenn du eine kompakte Maus für den Desktop suchst",
       "absaetze": [
-        "Du führst deine Maus mit leicht angewinkelten Fingern und hebst sie beim Zielen oft an? Dann würde ich mit der G305 anfangen. Ihr kürzeres Gehäuse lässt mehr Platz zwischen Handballen und Mauspad. Für Zurück und Vor im Browser oder zwei häufige Aktionen im Spiel reichen die beiden linken Seitentasten gut aus.",
-        "Ihr USB-Empfänger muss beim Spielen eingesteckt sein. Wenn du zwischen einem festen PC und einem Notebook wechselst, wandert der Empfänger also mit."
+        "Die G305 passt gut, wenn du die Maus mit leicht angewinkelten Fingern führst. Ihr kurzes Gehäuse lässt mehr Platz zwischen Handballen und Mauspad. Zwei Seitentasten bieten Platz für häufige Befehle im Browser oder im Spiel.",
+        "Wenn du zwischen Gaming-PC und Notebook wechselst, musst du den USB-Empfänger umstecken. Bluetooth unterstützt die G305 nicht."
       ]
     },
     {
       "produkt": "basilisk",
       "urteil": "Wenn du die Hand auflegst oder zwei Rechner nutzt",
       "absaetze": [
-        "Bei der Basilisk ruht der rechte Daumen auf einer kleinen Ablage. Davor sitzt ein weiterer Auslöser. In einem Spiel lässt sich darauf etwa eine Fähigkeit legen, während Zeige- und Mittelfinger auf den Maustasten bleiben. Wer mit kurzen Fingern spielt, sollte ausprobieren, ob er den zusätzlichen Knopf bequem mit dem Daumen erreicht.",
-        "Am Gaming-PC kannst du den USB-Empfänger eingesteckt lassen und die Maus über Bluetooth mit deinem Notebook koppeln. Dafür braucht die Basilisk auf dem Pad mehr Platz."
+        "Bei der Basilisk ruht der rechte Daumen auf einer Ablage. Davor sitzt ein weiterer Auslöser, den du zum Beispiel mit einer Fähigkeit im Spiel belegst. Prüfe vor dem Kauf, ob du ihn mit dem Daumen bequem erreichst.",
+        "Du kannst den USB-Empfänger am Gaming-PC eingesteckt lassen und die Maus per Bluetooth mit dem Notebook koppeln. Die größere Grundfläche braucht dafür mehr Platz auf dem Mauspad."
       ]
     }
   ],
@@ -34,11 +35,11 @@
       "inhalt": [
         {
           "typ": "p",
-          "text": "Leg deine Maus so vor dich, als würdest du gerade spielen. Schließt dein Daumen gern eng am Gehäuse ab, oder streift er übers Pad, obwohl du ihn lieber ablegen würdest? Im ersten Fall passt die schmale G305 eher zu deinem Griff. Im zweiten lohnt der Blick auf die Basilisk."
+          "text": "Halte deine bisherige Maus mit dem gewohnten Griff. Liegt dein Daumen eng am Gehäuse, kann die schmalere G305 gut passen. Streift dein Daumen über das Mauspad und du möchtest ihn lieber abstützen, bietet die Basilisk eine Daumenablage."
         },
         {
           "typ": "p",
-          "text": "Miss anschließend die Länge deiner Maus. Ist sie ungefähr zwölf Zentimeter lang und passt dir gut, liegt die G305 näher an der gewohnten Größe. Bei rund dreizehn Zentimetern und einer Vorliebe für breitere Gehäuse lohnt sich ein Blick auf die Basilisk. Die Länge gibt dir einen Anhaltspunkt. Wie gut du die Seitentasten erreichst, hängt auch von deinem Griff ab."
+          "text": "Miss die Länge deiner Maus. Passt dir ein etwa zwölf Zentimeter langes Gehäuse, liegt die G305 näher an der gewohnten Größe. Magst du breitere Mäuse mit etwa dreizehn Zentimetern Länge, schau dir die Basilisk an. Ob du die Seitentasten gut erreichst, hängt auch von deinem Griff ab."
         }
       ],
       "kurz": "Form und Griff"
@@ -49,7 +50,7 @@
       "inhalt": [
         {
           "typ": "p",
-          "text": "Wenn dein Notebook nur USB-C-Anschlüsse hat und du ohne Adapter arbeiten möchtest, spricht Bluetooth für die Basilisk. Die G305 ist dagegen kürzer und leichter zu verstauen, wenn am Gerät ein USB-A-Anschluss frei ist. Einen Akku, den man per USB-Kabel auflädt, bringt keines der beiden Modelle mit."
+          "text": "Hat dein Notebook nur USB-C-Anschlüsse und du möchtest keinen Adapter verwenden, spricht Bluetooth für die Basilisk. Die kompaktere G305 benötigt dagegen einen freien USB-A-Anschluss für ihren Empfänger. Beide Modelle nutzen AA-Batterien und können nicht per USB-Kabel aufgeladen werden."
         }
       ]
     }

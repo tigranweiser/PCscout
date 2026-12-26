@@ -1,19 +1,19 @@
 {
   "typ": "redaktion",
   "thema": "pcs",
-  "titel": "RTX 5060 im Gaming-PC: Warum Preise unterschiedlich sind",
-  "h1": "Zwei Gaming-PCs mit RTX 5060 – warum kostet einer mehr?",
-  "beschreibung": "Zwei PCs haben dieselbe RTX 5060, aber einen anderen Preis. Erfahre, welche Unterschiede bei Prozessor, SSD und Ausstattung sich für dich lohnen.",
-  "einleitung": "Du vergleichst zwei Gaming-PCs. Auf beiden Produktseiten steht „RTX 5060“, trotzdem unterscheiden sich die Preise. Hat der teurere Rechner automatisch mehr Leistung?",
-  "kurztitel": "PCs mit RTX 5060",
-  "kartentitel": "Warum kosten zwei PCs mit RTX 5060 unterschiedlich viel?",
-  "teaser": "An zwei Konfigurationen siehst du, wie sich Prozessor, Speicher und Windows trotz gleicher Grafikkarte unterscheiden.",
+  "titel": "Gleiche Grafikkarte, anderer Preis – zwei PCs mit RX 7600",
+  "h1": "Gleiche Grafikkarte, anderer Preis – wofür zahlst du mehr?",
+  "beschreibung": "CyberTitan Turbo und SYSTEMTREFF haben beide eine Radeon RX 7600 und 16 GB RAM. Erfahre, wann sich der Aufpreis für den Ryzen 5 5600X lohnt.",
+  "einleitung": "Zwei Fertig-PCs mit RX 7600 und 16 GB RAM. Einer kostet rund 40 € mehr. Lohnt sich der Aufpreis für den stärkeren Prozessor?",
+  "kurztitel": "Gleiche Grafikkarte, anderer Preis",
+  "kartentitel": "Warum kosten zwei PCs mit derselben Grafikkarte unterschiedlich viel?",
+  "teaser": "Beim CyberTitan Turbo und beim SYSTEMTREFF steckt der Unterschied vor allem im Prozessor. Für wen sich die rund 40 Euro Aufpreis lohnen.",
   "reihenfolge": 18,
   "bild": {
-    "src": "/assets/img/komponenten/tower-3.webp",
-    "breite": 418,
-    "hoehe": 418,
-    "alt": "Beispiel für einen Gaming-PC mit seitlichem Glasfenster"
+    "src": "/assets/img/komponenten/cybertitan-turbo-rx-7600.jpg",
+    "breite": 761,
+    "hoehe": 1278,
+    "alt": "CyberTitan Turbo mit V-förmiger RGB-Leiste an der Front"
   },
   "auswahl": [],
   "redaktion": {

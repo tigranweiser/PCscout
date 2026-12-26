@@ -444,7 +444,7 @@
       "abfragerate": "1.000 Hz",
       "verbindung": "Kabellos",
       "plus": "Symmetrische Form mit anpassbaren Seitentasten auf beiden Seiten.",
-      "hinweis": "Sie ist schwerer als viele neuere Modelle. Interessant bleibt sie vor allem wegen der Tastenanordnung oder bei einem guten Preis."
+      "hinweis": "In der Spielerstatistik steht die G Pro Wireless. Als Alternative verlinken wir die schwarze Logitech G PRO 2 LIGHTSPEED."
     },
     "quelle": {
       "titel": "Logitech G Pro Wireless – Herstellerinformationen",
@@ -453,7 +453,9 @@
     "pressequelle": "https://press.logitech.eu/de-de/die-neue-kabellose-logitech-g-pro-gaming-maus-geschaffen-um-zu-gewinnen/",
     "angebot": {
       "shop": "Amazon",
-      "url": "https://link.amazon/B0hjs8sm5",
+      "url": "https://link.amazon/B0cLdbolh",
+      "alternative": "PRO 2",
+      "asin": "B0DBZDXMFD",
       "affiliate": true
     },
     "freigestellt": true
