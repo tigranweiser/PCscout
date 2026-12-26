@@ -1,0 +1,35 @@
+{
+  "typ": "redaktion",
+  "titel": "Last-Minute-Geschenke für Gamer ohne Paketversand",
+  "h1": "5 Last-Minute-Geschenke für Gamer, die ohne Paket auskommen",
+  "beschreibung": "Fünf Last-Minute-Geschenke für Gamer ohne Versand. Finde passende Gutscheine für Steam, PS5 und Fortnite oder verschenke ein Budget für ein Wunschspiel.",
+  "einleitung": "Steam, PlayStation oder Fortnite? Finde den passenden Gutschein oder verschenke ein festes Budget für ein Wunschspiel.",
+  "kurztitel": "Last-Minute-Geschenke für Gamer",
+  "teaser": "Fünf Geschenke ohne Paketversand, von Steam-Guthaben bis zum Gutschein für ein Wunschspiel.",
+  "reihenfolge": 14,
+  "bild": {
+    "src": "/assets/img/beitrag/last-minute-geschenke.webp",
+    "klein": "/assets/img/beitrag/last-minute-geschenke-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Digitales Geschenk auf einem Smartphone neben einem Gamepad"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "fragment": "last-minute-geschenke-fuer-gamer.tpl",
+    "rubrik": "Ratgeber",
+    "spiel": null,
+    "quellen": [
+      "https://store.steampowered.com/digitalgiftcards/faq?l=german",
+      "https://www.playstation.com/de-de/playstation-gift-cards/",
+      "https://www.playstation.com/de-de/support/store/ps-store-voucher-code-problems/",
+      "https://www.epicgames.com/help/c-41804731/c-32735058/a20559943?lang=de",
+      "https://www.epicgames.com/help/c-34254770/c-39884448/a19714423?lang=de",
+      "https://store.steampowered.com/digitalgiftcards/selectgiftcard?l=german",
+      "https://help.steampowered.com/de/faqs/view/2C02-3563-B72F-F117",
+      "https://www.playstation.com/de-de/support/store/redeem-ps-store-voucher-code/",
+      "https://www.playstation.com/de-de/support/store/payment-methods-accepted-on-ps-store/"
+    ],
+    "werkzeug": false
+  }
+}

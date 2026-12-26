@@ -1,0 +1,24 @@
+<p>Bei Aufbauspielen reichen vielen Spielern 60 Hz. In schnellen Shootern kann eine höhere Bildwiederholrate Bewegungen flüssiger darstellen.</p>
+<h2>Was ist der Unterschied zwischen FPS und Hertz?</h2>
+<p>Stell dir ein Spiel wie ein Daumenkino vor. Je mehr verschiedene Bilder pro Sekunde gezeigt werden, desto gleichmäßiger können Bewegungen wirken.</p>
+<p>Dein Gaming-PC berechnet diese Bilder. Die Anzahl nennt man FPS, kurz für „Frames per Second“. Schafft dein Rechner 120 FPS, berechnet er in einer Sekunde ungefähr 120 Spielbilder.</p>
+<p>Der Bildschirm zeigt die Bilder an. Seine Bildwiederholrate wird in Hertz (Hz) angegeben. Ein Monitor mit 144 Hz kann sich bei dieser Einstellung bis zu 144-mal pro Sekunde aktualisieren.</p>
+<p>Beide Zahlen hängen zusammen. Spielst du mit 60 FPS auf einem Monitor mit 240 Hz, entstehen pro Sekunde weiterhin etwa 60 neue Spielbilder. Der schnelle Monitor kann zusätzliche Vorteile bei der Darstellung und Reaktionszeit bieten. Er erhöht jedoch durch seine Bildwiederholrate nicht die vom PC berechnete Bildrate.</p>
+<h2>Finde heraus, wie viele FPS dein eigener PC schafft</h2>
+<p>Viele Spiele bieten in ihren Einstellungen eine FPS-Anzeige an. Aktiviere sie und spiele eine typische Runde. Schau auch in einem etwas hektischeren Abschnitt auf den Wert, denn genau dort kann die Bildrate niedriger ausfallen.</p>
+<p>Wähle die Auflösung und Grafikeinstellungen, mit denen du langfristig spielen möchtest. Ein Spiel kann bei niedrigen Einstellungen deutlich höhere FPS erreichen als bei sehr vielen Details.</p>
+<p>Gib deinen ungefähren Wert in den FPS-Rechner ein. Im <a href="/vergleiche/monitore/valorant/#fps-check">Monitorvergleich für Valorant</a> kannst du anschließend konkrete Modelle prüfen.</p>
+@@fps-check@@
+<p>Bei 60 FPS und 240 Hz zeigt der Rechner 25 Prozent. Bei 120 FPS sind es 50 Prozent, bei 240 FPS rechnerisch 100 Prozent. Die Prozentwerte beschreiben hier das Verhältnis von FPS zu Hertz.</p>
+<p>Wie gut der Monitor das Spiel tatsächlich darstellt, kannst du daran allein nicht erkennen. Auch unregelmäßige FPS, Verzögerungen und die Abstimmung zwischen PC und Monitor spielen eine Rolle.</p>
+<h2>60, 144 oder 240 Hz – was passt zu dir?</h2>
+<dl class="guide-facts"><div><dt>60 bis 75 Hz</dt><dd>Gelegentliches Spielen und Spiele, in denen eine Bildrate um 60 FPS genügt.</dd></div><div><dt>120 bis 165 Hz</dt><dd>Ein vielseitiger Einstieg für Menschen, die flüssigere Bewegungen erleben möchten.</dd></div><div><dt>240 Hz</dt><dd>Schnelle Spiele und Rechner, die häufiger hohe Bildraten erreichen.</dd></div><div><dt>Über 240 Hz</dt><dd>Vor allem für schnelle Wettkampfspiele, bei denen auch kleine Verbesserungen interessant sein können.</dd></div></dl>
+<p>Die Bereiche sind Empfehlungen zur Orientierung. Ein Monitor mit mehr Hertz als deinen üblichen FPS muss kein Fehlkauf sein. Vielleicht wechselst du später den Rechner oder spielst zwischendurch ein weniger anspruchsvolles Spiel.</p>
+<p>Beachte auch die Auflösung, gerade wenn du zwischen <a href="/ratgeber/gaming-monitor-24-oder-27-zoll/">24 und 27 Zoll</a> schwankst. Der Sprung von Full HD zu QHD kann mehr Grafikleistung erfordern. Kaufst du einen Monitor mit hoher Auflösung und hoher Bildwiederholrate, muss dein PC beides in deinen Spielen bewältigen können.</p>
+<p>Du suchst noch den passenden Rechner? Anhand von Messwerten für CS2 und Fortnite zeigen wir, <a href="/ratgeber/gaming-pc-144-oder-240-fps/">welcher Gaming-PC für 144 oder 240 FPS infrage kommt</a>.</p>
+<h2>Hast du die hohe Bildwiederholrate überhaupt eingestellt?</h2>
+<p>Auch bei einem bereits gekauften Monitor lohnt sich ein kurzer Blick in Windows. Öffne in den Einstellungen den Bereich System, dann Bildschirm beziehungsweise Anzeige und die erweiterte Anzeige.</p>
+<p>Dort kannst du die aktuelle Bildwiederholrate des gewählten Bildschirms prüfen und eine unterstützte Einstellung auswählen. Welche Werte zur Verfügung stehen, hängt unter anderem von Monitor, Anschluss und Auflösung ab.</p>
+<p>Wenn du erst noch einen Bildschirm kaufen willst, schau dir unsere <a href="/vergleiche/monitore/">Gaming-Monitor-Vergleiche</a> an. Wer den Rechner gleich mit auswählt, findet passende Einstiege in unseren <a href="/gaming-pcs/">Fertig-PCs nach Budget</a>.</p>
+<div class="guide-references"><strong>Quellen</strong> <a href="https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows">Microsoft · Bildwiederholrate in Windows</a></div>
+<a class="ep-next" href="/ratgeber/gaming-pc-am-4k-fernseher/"><img width="418" height="418" src="/assets/img/komponenten/tower-6.webp" alt="" loading="lazy" decoding="async"><span><span class="ep-next-hint">Weiterlesen</span><strong>Den Gaming-PC am 4K-Fernseher anschließen</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>

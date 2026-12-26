@@ -1,0 +1,139 @@
+{
+  "typ": "direkt",
+  "titel": "RTX 5060 oder RTX 5070 im Gaming-PC? Wyvern und Falcon",
+  "beschreibung": "CyberPowerPC Wyvern mit RTX 5060 oder Megaport Falcon mit RTX 5070? Beide haben den Ryzen 7 5700X. So unterscheiden sie sich bei Grafik und Arbeitsspeicher.",
+  "h1": "RTX 5060 oder RTX 5070 im Fertig-PC?",
+  "kurztitel": "RTX 5060 oder RTX 5070 im Fertig-PC?",
+  "teaser": "Wyvern und Falcon haben den gleichen Prozessor. Wann sich die RTX 5070 und 32 GB RAM für dich lohnen.",
+  "einleitung": "Beide PCs haben den Ryzen 7 5700X. Für rund 620 € mehr bekommst du im Falcon die RTX 5070, 12 statt 8 GB VRAM und 32 statt 16 GB RAM.",
+  "lesezeit": 3,
+  "bild": {
+    "src": "/assets/img/guide-pc.webp",
+    "breite": 1150,
+    "hoehe": 255,
+    "alt": "",
+    "legende": "Symbolbild. Die genaue Gehäuseausführung findest du beim jeweiligen Modell."
+  },
+  "auswahl_titel": "CyberPowerPC Wyvern und Megaport Falcon im Vergleich",
+  "auswahl": [
+    {
+      "produkt": "cyberpowerpc-wyvern-rtx-5060",
+      "urteil": "Fürs Spielen in Full HD",
+      "absaetze": [
+        "Im Wyvern stecken ein Ryzen 7 5700X und eine RTX 5060 mit 8 GB Grafikspeicher. Wenn diese Kombination in Full HD bereits deine gewünschte Bildrate erreicht, kannst du dir den Aufpreis für den Falcon sparen.",
+        "Der PC bringt 16 GB RAM, eine 1-TB-SSD und WLAN mit. Ein Netzwerkkabel kannst du ebenfalls anschließen. Beim Modellnamen lohnt sich ein Blick auf den Zusatz „Ti“: Unter dem Namen Wyvern gibt es auch eine Variante mit RTX 5060 Ti."
+      ]
+    },
+    {
+      "produkt": "megaport-falcon-408-de-rtx-5070",
+      "urteil": "Für hohe Details in WQHD",
+      "absaetze": [
+        "In WQHD muss die Grafikkarte rund 78 Prozent mehr Bildpunkte berechnen als in Full HD. Die RTX 5070 ist hier besonders interessant. Ihre 12 GB Grafikspeicher bieten mehr Platz für hochauflösende Texturen.",
+        "Mit 32 GB RAM hast du zudem mehr Spielraum für OBS und Browser-Tabs neben deinem Spiel. Die 1-TB-SSD bietet ungefähr genauso viel Platz für Spiele wie beim Wyvern."
+      ]
+    }
+  ],
+  "abschnitte": [
+    {
+      "id": "monitor",
+      "titel": "Wann bemerkst du den Unterschied beim Spielen?",
+      "kurz": "Monitor und Grafik",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Für schnelle Shooter auf einem Full-HD-Monitor mit 144 Hz kann die RTX 5060 bereits ausreichen. Erreicht der Wyvern auch mitten im Gefecht zuverlässig 144 FPS, wirst du den Leistungsunterschied beim Spielen unter Umständen kaum bemerken. In WQHD mit 2.560 × 1.440 Pixeln muss dieselbe Grafikkarte bei gleichen Einstellungen deutlich mehr leisten."
+        },
+        {
+          "typ": "p",
+          "text": "Suche nach einem Leistungstest für dein Lieblingsspiel und deine Auflösung. Vergleiche die FPS bei gleichen Grafikeinstellungen und zunächst ohne Frame Generation, also künstlich erzeugte Zwischenbilder. Erreicht die RTX 5060 bereits dein FPS-Ziel, kann sich ein Monitor-Upgrade eher lohnen. In den <a href=\"/vergleiche/monitore/\">Monitorvergleichen</a> siehst du, wie gut deine FPS zu den Hertz des Bildschirms passen."
+        }
+      ]
+    },
+    {
+      "id": "gesamtes-paket",
+      "titel": "Ist die RTX 5060 Ti eine Alternative?",
+      "kurz": "RTX 5060 Ti",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Im <a href=\"/gaming-pcs/angebote/cyberpowerpc-wyvern-rtx-5060-ti/\">Wyvern mit RTX 5060 Ti</a> und im <a href=\"/gaming-pcs/angebote/csl-a16004-rtx-5060-ti/\">CSL A16004</a> hat die Grafikkarte 8 GB Speicher. Der <a href=\"/gaming-pcs/angebote/memory-pc-de61238-rtx-5060-ti-16gb/\">Memory PC DE61238</a> enthält die Ti mit 16 GB. Wenn du zwischen den Varianten schwankst, hilft unser <a href=\"/ratgeber/rtx-5060-ti-8-oder-16-gb-fertig-pc/\">Vergleich der RTX 5060 Ti mit 8 und 16 GB</a>."
+        },
+        {
+          "typ": "p",
+          "text": "Wenn dein Budget schon feststeht, kannst du auch direkt die <a href=\"/gaming-pcs/bis-1000-euro/\">PCs bis 1.000 Euro</a>, die <a href=\"/gaming-pcs/1000-bis-1500-euro/\">PCs bis 1.500 Euro</a> oder die <a href=\"/gaming-pcs/1500-bis-2000-euro/\">PCs bis 2.000 Euro</a> vergleichen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Kann ich auch mit der RTX 5060 in WQHD spielen?",
+      "antwort": "Ja. Je nach Spiel musst du Details reduzieren oder eine Funktion wie DLSS nutzen, die ein niedriger aufgelöstes Bild hochskaliert. Prüfe Tests für die Bildrate, die du erreichen möchtest."
+    },
+    {
+      "frage": "Ist mehr Grafikspeicher dasselbe wie mehr Arbeitsspeicher?",
+      "antwort": "Grafikspeicher sitzt auf der Grafikkarte und enthält zum Beispiel Texturen. Arbeitsspeicher teilen sich Windows, dein Spiel und andere Programme. Ein RAM-Upgrade erhöht den Speicher der Grafikkarte nicht."
+    }
+  ],
+  "methode": "Wir vergleichen die Ausstattung des CyberPowerPC Wyvern mit RTX 5060 und des Megaport Falcon 408-DE anhand der Produktangaben. Unsere Preisrichtwerte: rund 1.280 € für den Wyvern und 1.900 € für den Falcon. Eigene Leistungsmessungen liegen uns für diese beiden Rechner nicht vor.",
+  "weiter": [
+    {
+      "titel": "Alle Fertig-PCs nach Budget ansehen",
+      "pfad": "/gaming-pcs/"
+    },
+    {
+      "titel": "Nvidia oder AMD für deine Spiele?",
+      "pfad": "/ratgeber/nvidia-oder-amd-2026/"
+    },
+    {
+      "pfad": "/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/",
+      "titel": "Warum kosten zwei PCs mit derselben Grafikkarte unterschiedlich viel?"
+    }
+  ],
+  "vergleichsmodelle": {
+    "cyberpowerpc-wyvern-rtx-5060": {
+      "name": "CyberPowerPC Wyvern mit RTX 5060",
+      "kurz": "CyberPowerPC Wyvern (RTX 5060)",
+      "anker": "cyberpowerpc-wyvern-rtx-5060",
+      "aktiv": true,
+      "asin": "B0FD9Y2H5G",
+      "geprueft": "2026-12-26",
+      "budget_ab_euro": 1280,
+      "angebot": {
+        "url": "https://link.amazon/B07WQUJ0z",
+        "affiliate": true,
+        "shop": "Amazon"
+      },
+      "quelle": {
+        "titel": "CyberPowerPC Wyvern mit RTX 5060 – technische Daten bei Amazon",
+        "url": "https://www.amazon.de/dp/B0FD9Y2H5G"
+      },
+      "karte": {
+        "GPU": "RTX 5060 · 8 GB",
+        "CPU": "Ryzen 7 5700X"
+      },
+      "stichworte": [
+        "16 GB DDR4",
+        "1 TB SSD"
+      ],
+      "merkmale": {
+        "Grafikkarte": "NVIDIA GeForce RTX 5060 · 8 GB",
+        "Prozessor": "AMD Ryzen 7 5700X",
+        "Arbeitsspeicher": "16 GB DDR4",
+        "SSD": "1 TB M.2 NVMe",
+        "Betriebssystem": "Windows 11 Home",
+        "Netzwerk": "Wi-Fi 5 und LAN",
+        "Netzteil": "650 W, 80 PLUS"
+      },
+      "bild": "/assets/img/komponenten/cyberpowerpc-wyvern-rtx-5060.jpg",
+      "alt": "CyberPowerPC Wyvern mit RTX 5060 im schwarzen Gehäuse",
+      "breite": 1077,
+      "hoehe": 1500,
+      "bildquelle": {
+        "seite": "https://www.amazon.de/dp/B0FD9Y2H5G",
+        "datei": "https://m.media-amazon.com/images/I/71oz9vsX+aL._AC_SL1500_.jpg"
+      },
+      "kartenbild": "/assets/img/komponenten/cyberpowerpc-wyvern-rtx-5060.jpg"
+    }
+  }
+}

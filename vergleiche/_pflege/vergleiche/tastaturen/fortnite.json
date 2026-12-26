@@ -1,0 +1,45 @@
+{
+  "typ": "redaktion",
+  "titel": "Tastaturen für Fortnite – 60 % oder TKL für Builds?",
+  "h1": "Tastaturen für Fortnite im Vergleich – 60 % oder TKL?",
+  "beschreibung": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
+  "einleitung": "Liegen deine Build-Binds rund um WASD, spart ein 60-Prozent-Layout Platz für die Maus. Nutzt du F1–F5, ist TKL oft bequemer.",
+  "kurztitel": "Tastaturen für Fortnite",
+  "teaser": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
+  "reihenfolge": 1,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-tastaturen-fortnite.webp",
+    "klein": "/assets/img/beitrag/gaming-tastaturen-fortnite-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Wooting 80HE+"
+  },
+  "auswahl": [
+    {
+      "produkt": "w80"
+    },
+    {
+      "produkt": "huntmini"
+    },
+    {
+      "produkt": "hunt"
+    },
+    {
+      "produkt": "apexpro"
+    },
+    {
+      "produkt": "alloy"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-tastaturen-fortnite.tpl",
+    "rubrik": "Gaming-Tastaturen",
+    "spiel": "Fortnite",
+    "quellen": [
+      "https://prosettings.net/guides/fortnite-keyboard/",
+      "https://wooting.io/wooting-80he-plus",
+      "https://www.razer.com/de-de/gaming-keyboards/Razer-Huntsman-V3-Pro-Mini/RZ03-04990400-R3G1"
+    ],
+    "werkzeug": false
+  }
+}

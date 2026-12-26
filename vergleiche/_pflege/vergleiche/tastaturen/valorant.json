@@ -1,0 +1,48 @@
+{
+  "typ": "redaktion",
+  "titel": "Tastaturen für Valorant – was Rapid Trigger bringt",
+  "h1": "Wie viel bringt Rapid Trigger? Sechs Gaming-Tastaturen für Valorant im Vergleich",
+  "beschreibung": "Sechs Tastaturen für Valorant im Vergleich. Erfahre, was Rapid Trigger beim Stoppen verändert und wann Wooting, Razer oder eine einfache HyperX zu dir passt.",
+  "einleitung": "Sechs Valorant-Tastaturen im Vergleich. Wir erklären, was Rapid Trigger beim Stoppen bringt und wann klassische Schalter ausreichen.",
+  "kurztitel": "Tastaturen für Valorant",
+  "teaser": "Sechs Tastaturen für Valorant im Vergleich. Erfahre, was Rapid Trigger beim Stoppen verändert und wann Wooting, Razer oder eine einfache HyperX zu dir passt.",
+  "reihenfolge": 2,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-tastaturen-valorant.webp",
+    "klein": "/assets/img/beitrag/gaming-tastaturen-valorant-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Wooting 60HE v2"
+  },
+  "auswahl": [
+    {
+      "produkt": "w60v2"
+    },
+    {
+      "produkt": "apexpro"
+    },
+    {
+      "produkt": "hunt"
+    },
+    {
+      "produkt": "w80"
+    },
+    {
+      "produkt": "huntmini"
+    },
+    {
+      "produkt": "alloy"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-tastaturen-valorant.tpl",
+    "rubrik": "Gaming-Tastaturen",
+    "spiel": "Valorant",
+    "quellen": [
+      "https://prosettings.net/guides/valorant-keyboard/",
+      "https://wooting.io/wooting-80he-plus",
+      "https://steelseries.com/de-de/gaming-keyboards/apex-pro-gen-3?color=steel&connectivityType=wired&keyboardLanguage=german&keyboardSize=tkl"
+    ],
+    "werkzeug": false
+  }
+}

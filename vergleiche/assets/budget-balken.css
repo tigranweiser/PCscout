@@ -1,0 +1,105 @@
+/* Direkter Vergleich auf den vier PC-Budgetseiten */
+.pcbar-frame {
+  --p-ink:#17231f; --p-soft:#53635d; --p-green:#146044;
+  --p-line:#dde4df; --p-inset:clamp(16px,2vw,26px);
+  color:var(--p-ink); background:#fff; line-height:1.35;
+  border:1px solid #cdd7d0; border-radius:10px; min-width:0;
+  font-variant-numeric:tabular-nums; isolation:isolate;
+}
+.pcbar-frame * {box-sizing:border-box}
+.pcbar-frame [hidden] {display:none!important}
+.pcbar-frame button {background:none;border:0;border-radius:0;font:inherit;cursor:pointer;margin:0;padding:0;letter-spacing:inherit}
+.pcbar-frame :is(a,button):focus-visible {outline:2px solid #18794e;outline-offset:3px}
+.pcbar-frame .pcbar-tabs {
+  display:flex;align-items:stretch;gap:clamp(25px,3vw,49px);
+  background:#f6f8f6;padding:0 var(--p-inset);border-radius:9px 9px 0 0;
+  border-bottom:1px solid var(--p-line);
+}
+.pcbar-frame .pcbar-tab {
+  position:relative;font-size:14px;color:var(--p-soft);font-weight:600;min-height:45px;
+}
+.pcbar-frame .pcbar-tab[aria-pressed=true],.pcbar-frame .pcbar-tab:hover {color:var(--p-green)}
+.pcbar-frame .pcbar-tab[aria-pressed=true]::after {
+  content:"";height:3px;background:var(--p-green);position:absolute;inset:auto 0 -1px;
+}
+.pcbar-frame .pcbar-tab:focus-visible {outline-offset:0}
+.pcbar-row {
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.65fr) 134px;
+  grid-template-areas:"model bar link" "details details details";align-items:center;
+  gap:0 clamp(22px,3.8vw,56px);padding:14px var(--p-inset);min-height:74px;
+}
+.pcbar-row+.pcbar-row {border-top:1px solid var(--p-line)}
+.pcbar-model {grid-area:model;min-width:0;line-height:1.2}
+.pcbar-frame .pcbar-name {
+  font-size:clamp(16px,1.45vw,18px);font-weight:710;letter-spacing:-.025em;
+  color:var(--p-ink);text-decoration:none;text-wrap:pretty;hyphens:manual;word-break:normal;
+}
+.pcbar-frame .pcbar-name:hover {color:var(--p-green);text-decoration:underline;text-underline-offset:3px}
+.pcbar-variant {display:block;white-space:nowrap}
+.pcbar-pick {display:flex;align-items:center;gap:7px;color:var(--p-green);font-size:12px;font-weight:625;margin-top:4px}
+.pcbar-pick::before {content:"";width:10px;height:5px;border:solid currentColor;border-width:0 0 1.7px 1.7px;transform:translateY(-1px) rotate(-45deg)}
+.pcbar-measure {grid-area:bar;min-width:0}
+.pcbar-value {display:flex;align-items:baseline;justify-content:space-between;gap:9px;line-height:1.25}
+.pcbar-num {color:var(--p-ink);font-weight:720;font-size:18px;letter-spacing:-.027em;white-space:nowrap}
+.pcbar-num small {color:var(--p-soft);font-weight:465;font-size:13px;letter-spacing:0}
+.pcbar-sub {font-size:13px;color:var(--p-soft);text-align:right}
+.pcbar-track {margin-top:7px;height:7px;border-radius:2px;background:#edf1ee}
+.pcbar-fill {height:100%;border-radius:inherit;background:#7da48f;transition:width .22s ease-out}
+.pcbar-recommended .pcbar-fill {background:var(--p-green)}
+.pcbar-frame .pcbar-offer {
+  grid-area:link;display:flex;align-items:center;justify-content:center;min-height:41px;
+  border:1px solid #84968d;border-radius:5px;font-weight:680;letter-spacing:-.01em;
+  font-size:14px;color:var(--p-ink);text-decoration:none;white-space:nowrap;
+}
+.pcbar-offer sup {font-size:11px;line-height:1;align-self:center;transform:translateY(-3px);margin-left:2px}
+.pcbar-frame .pcbar-offer:hover {color:#fff;background:#1a3028;border-color:#1a3028}
+.pcbar-frame .pcbar-facts {
+  grid-area:details;display:grid;grid-template-columns:1.3fr 1.1fr 1fr .85fr 1.1fr;
+  margin:13px 0 0;padding:12px 0 2px;gap:12px 22px;border-top:1px dashed var(--p-line);text-align:left;
+}
+.pcbar-facts dt,.pcbar-facts dd {margin:0;padding:0}
+.pcbar-facts dt {font-size:12px;color:var(--p-soft);font-weight:500}
+.pcbar-facts dd {font-size:14px;line-height:1.25;font-weight:600;margin-top:3px}
+.pcbar-foot {display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--p-line);padding:2px var(--p-inset);gap:14px}
+.pcbar-note {color:var(--p-soft);font-size:13px;line-height:1.45}
+.pcbar-frame .pcbar-more {
+  display:flex;align-items:center;gap:8px;flex-shrink:0;min-height:42px;font-size:14px;
+  color:var(--p-green);font-weight:675;
+}
+.pcbar-more::before {content:"+";font-size:19px;font-weight:450;line-height:1}
+.pcbar-more[aria-expanded=true]::before {content:"−"}
+.pcbar-more:hover {text-decoration:underline;text-underline-offset:3px}
+.pcbar-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:950px){
+  .pcbar-row {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 119px;column-gap:20px}
+  .pcbar-num {font-size:17px}
+  .pcbar-frame .pcbar-facts {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pcbar-frame .pcbar-offer {font-size:13px}
+}
+@media (max-width:740px){
+  .pcbar-frame {--p-inset:15px}
+  .pcbar-frame .pcbar-tabs {justify-content:space-between;gap:10px}
+  .pcbar-frame .pcbar-tab {font-size:13px;min-height:44px}
+  .pcbar-row {grid-template-columns:minmax(0,1fr) 112px;grid-template-areas:"model link" "bar bar" "details details";padding-block:13px;column-gap:11px}
+  .pcbar-measure {margin-top:9px}
+  .pcbar-track {height:6px;margin-top:5px}
+  .pcbar-frame .pcbar-name {font-size:16px}
+  .pcbar-pick {font-size:11.5px;margin-top:3px}
+  .pcbar-frame .pcbar-offer {min-height:39px}
+  .pcbar-frame .pcbar-facts {grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px}
+  .pcbar-facts dd {font-size:13px}
+  .pcbar-foot {align-items:start;gap:0;flex-direction:column;padding-top:10px;padding-bottom:1px}
+  .pcbar-note {font-size:12px}
+  .pcbar-num small,.pcbar-sub {font-size:12px}
+  .pcbar-frame .pcbar-more {min-height:38px;font-size:13px}
+}
+@media (max-width:375px){
+  .pcbar-frame {--p-inset:11px}
+  .pcbar-frame .pcbar-tab {font-size:12px}
+  .pcbar-row {grid-template-columns:minmax(0,1fr) 100px;column-gap:7px}
+  .pcbar-frame .pcbar-offer {font-size:12px}
+  .pcbar-frame .pcbar-name {font-size:15px}
+  .pcbar-pick {font-size:11px;gap:5px}
+}
+@media (prefers-reduced-motion:reduce){.pcbar-fill{transition:none}}
+@media (forced-colors:active){.pcbar-fill{background:CanvasText;forced-color-adjust:none}.pcbar-track{outline:1px solid CanvasText}}
