@@ -1,0 +1,25 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Gleiche Grafikkarte, anderer Preis – zwei PCs mit RX 7600",
+  "h1": "Gleiche Grafikkarte, anderer Preis – wofür zahlst du mehr?",
+  "beschreibung": "CyberTitan Turbo und SYSTEMTREFF haben beide eine Radeon RX 7600 und 16 GB RAM. Erfahre, wann sich der Aufpreis für den Ryzen 5 5600X lohnt.",
+  "einleitung": "Zwei Fertig-PCs mit RX 7600 und 16 GB RAM. Einer kostet rund 40 € mehr. Lohnt sich der Aufpreis für den stärkeren Prozessor?",
+  "kurztitel": "Gleiche Grafikkarte, anderer Preis",
+  "kartentitel": "Warum kosten zwei PCs mit derselben Grafikkarte unterschiedlich viel?",
+  "teaser": "Beim CyberTitan Turbo und beim SYSTEMTREFF steckt der Unterschied vor allem im Prozessor. Für wen sich die rund 40 Euro Aufpreis lohnen.",
+  "reihenfolge": 18,
+  "bild": {
+    "src": "/assets/img/komponenten/cybertitan-turbo-rx-7600.jpg",
+    "breite": 761,
+    "hoehe": 1278,
+    "alt": "CyberTitan Turbo mit V-förmiger RGB-Leiste an der Front"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pcs-gleiche-grafikkarte-preisunterschied.tpl",
+    "quellen": []
+  },
+  "produktfoto": true
+}

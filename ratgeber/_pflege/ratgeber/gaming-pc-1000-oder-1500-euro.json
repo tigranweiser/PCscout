@@ -1,0 +1,27 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Gaming-PC für 1.000 oder 1.500 Euro? Der Unterschied",
+  "h1": "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?",
+  "beschreibung": "Was bringt ein Gaming-PC für 500 Euro mehr? Vergleiche Leistung, Ausstattung und die Gesamtkosten für PC, Monitor und Zubehör.",
+  "einleitung": "Für Full HD können 1.000 € reichen. Für höhere Auflösungen und anspruchsvolle Spiele kann sich ein PC für 1.500 € lohnen.",
+  "kurztitel": "1.000 oder 1.500 Euro?",
+  "kartentitel": "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?",
+  "teaser": "Zwei Beispielrechnungen zeigen, wie viel vom Budget für den PC bleibt, wenn du auch Monitor, Maus und Tastatur brauchst.",
+  "reihenfolge": 1,
+  "bild": {
+    "src": "/assets/img/hero.webp",
+    "breite": 1200,
+    "hoehe": 800,
+    "alt": "Gaming-PC mit beleuchteten Lüftern und sichtbarer Grafikkarte"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-1000-oder-1500-euro.tpl",
+    "quellen": [
+      "https://www.amd.com/de/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+      "https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5060-family/"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "typ": "direkt",
+  "titel": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?",
+  "beschreibung": "Zwei kabellose Gaming-Mäuse mit AA-Batterie, zwei verschiedene Formen. Vergleiche Griff, Daumentasten und Bluetooth und entscheide, welche besser zu deinem Setup passt.",
+  "h1": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?",
+  "kurztitel": "Logitech G305 vs. Razer Basilisk V3 X",
+  "teaser": "Kompakt fürs kleine Mauspad oder mehr Auflage für die rechte Hand? Bei diesen beiden Mäusen macht vor allem die Form den Unterschied.",
+  "einleitung": "Die G305 ist kompakter, die Basilisk bietet eine Daumenablage und Bluetooth. Wir vergleichen Griff, Gewicht und Anschluss.",
+  "lesezeit": 3,
+  "auswahl_anker": "kapitel-2",
+  "auswahl_titel": "Welche der beiden würde ich nehmen?",
+  "auswahl": [
+    {
+      "produkt": "g305",
+      "urteil": "Wenn du eine kompakte Maus für den Desktop suchst",
+      "absaetze": [
+        "Die G305 passt gut, wenn du die Maus mit leicht angewinkelten Fingern führst. Ihr kurzes Gehäuse lässt mehr Platz zwischen Handballen und Mauspad. Zwei Seitentasten bieten Platz für häufige Befehle im Browser oder im Spiel.",
+        "Wenn du zwischen Gaming-PC und Notebook wechselst, musst du den USB-Empfänger umstecken. Bluetooth unterstützt die G305 nicht."
+      ]
+    },
+    {
+      "produkt": "basilisk",
+      "urteil": "Wenn du die Hand auflegst oder zwei Rechner nutzt",
+      "absaetze": [
+        "Bei der Basilisk ruht der rechte Daumen auf einer Ablage. Davor sitzt ein weiterer Auslöser, den du zum Beispiel mit einer Fähigkeit im Spiel belegst. Prüfe vor dem Kauf, ob du ihn mit dem Daumen bequem erreichst.",
+        "Du kannst den USB-Empfänger am Gaming-PC eingesteckt lassen und die Maus per Bluetooth mit dem Notebook koppeln. Die größere Grundfläche braucht dafür mehr Platz auf dem Mauspad."
+      ]
+    }
+  ],
+  "tabellenhinweis": "Die Angaben beziehen sich auf die G305 Lightspeed und die Basilisk V3 X HyperSpeed mit eingelegter AA-Batterie. Die angegebene Breite der Basilisk umfasst die Daumenablage.",
+  "abschnitte": [
+    {
+      "id": "griffvergleich",
+      "titel": "So entscheidest du mit deiner bisherigen Maus",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Halte deine bisherige Maus mit dem gewohnten Griff. Liegt dein Daumen eng am Gehäuse, kann die schmalere G305 gut passen. Streift dein Daumen über das Mauspad und du möchtest ihn lieber abstützen, bietet die Basilisk eine Daumenablage."
+        },
+        {
+          "typ": "p",
+          "text": "Miss die Länge deiner Maus. Passt dir ein etwa zwölf Zentimeter langes Gehäuse, liegt die G305 näher an der gewohnten Größe. Magst du breitere Mäuse mit etwa dreizehn Zentimetern Länge, schau dir die Basilisk an. Ob du die Seitentasten gut erreichst, hängt auch von deinem Griff ab."
+        }
+      ],
+      "kurz": "Form und Griff"
+    },
+    {
+      "id": "unterwegs",
+      "titel": "Welche ist fürs Notebook praktischer?",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Hat dein Notebook nur USB-C-Anschlüsse und du möchtest keinen Adapter verwenden, spricht Bluetooth für die Basilisk. Die kompaktere G305 benötigt dagegen einen freien USB-A-Anschluss für ihren Empfänger. Beide Modelle nutzen AA-Batterien und können nicht per USB-Kabel aufgeladen werden."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Lohnt sich ein Aufpreis für die Basilisk?",
+      "antwort": "Für die Daumenablage, den zusätzlichen Auslöser oder den Wechsel zum Notebook per Bluetooth kann sich der Aufpreis lohnen. Wenn deine Maus an einem einzigen PC bleibt und du zwei Seitentasten nutzt, ist die G305 auch dann eine gute Wahl, wenn du mehr ausgeben könntest."
+    },
+    {
+      "frage": "Gibt es eine leichtere Alternative mit Akku?",
+      "antwort": "Die HyperX Pulsefire Haste 2 Mini Wireless hat einen eingebauten Akku und wiegt laut Hersteller rund 59 Gramm. Im <a href=\"/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/\">Vergleich der drei kabellosen Gaming-Mäuse</a> findest du ihre Maße und siehst, für welche Handhaltung sie sich anbietet."
+    }
+  ],
+  "methode": "Für diesen Direktvergleich haben wir die vom Hersteller veröffentlichten Daten der beiden Modelle einander gegenübergestellt. Die Empfehlungen leiten wir aus Form, Bedienelementen und Verbindungsarten ab.",
+  "weiter": [
+    {
+      "titel": "Alle drei kabellosen Gaming-Mäuse bis 50 Euro ansehen",
+      "pfad": "/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/league-of-legends/",
+      "titel": "Gaming-Mäuse für League of Legends vergleichen"
+    }
+  ],
+  "bild": {
+    "src": "/assets/img/g305-basilisk-direktvergleich.webp",
+    "klein": "/assets/img/g305-basilisk-direktvergleich-768.webp",
+    "breite": 1440,
+    "hoehe": 720,
+    "alt": "Logitech G305 in Lila und Razer Basilisk V3 X HyperSpeed in Schwarz"
+  },
+  "groessenvergleich": true
+}

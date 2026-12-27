@@ -1,0 +1,32 @@
+{
+  "titel": "Gaming-PC-Komplettset für 1.000 € mit Monitor und Zubehör",
+  "h1": "Gaming-PC für 1.000 € mit Monitor, Maus und Tastatur",
+  "kurztitel": "Komplettset für 1.000 €",
+  "kartentitel": "Gaming-PC mit Monitor, Maus und Tastatur für 1.000 €",
+  "beschreibung": "So verteilst du 1.000 Euro auf Gaming-PC, Monitor, Maus und Tastatur. Berechne dein PC-Budget und vergleiche ein Komplettset mit dem Einzelkauf.",
+  "teaser": "1.000 € für das ganze Setup? Wir zeigen dir, wo wir sparen würden und wie viel Geld am Ende für den Rechner übrig bleibt.",
+  "einleitung": "Für ein Full-HD-Setup mit 1.000 € würden wir rund 750 € in den PC stecken. Den Rest planst du für Monitor, Maus, Tastatur und Reserve ein.",
+  "typ": "redaktion",
+  "thema": "pcs",
+  "auswahl": [],
+  "reihenfolge": -3,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-pc-komplettset-1000-euro.webp",
+    "klein": "/assets/img/beitrag/gaming-pc-komplettset-1000-euro-karte.webp",
+    "breite": 1280,
+    "hoehe": 720,
+    "alt": "Symbolbild – Monitor, kompakter Gaming-PC, Maus und Tastatur zusammen auf einem Schreibtisch"
+  },
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-komplettset-1000-euro.tpl",
+    "quellen": [
+      "https://www.aoc.com/api/asset/pi31658?ext=pdf#page=27",
+      "https://www.dell.com/support/kbdoc/de-de/000132110/anzeigeprobleme-mit-dell-monitoren-beheben",
+      "https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows"
+    ],
+    "datum": "2026-12-26",
+    "rechner": "Budget planen",
+    "kategorie": "Komplettset"
+  }
+}

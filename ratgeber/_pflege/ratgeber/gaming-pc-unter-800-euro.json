@@ -1,0 +1,33 @@
+{
+  "titel": "Gaming-PC unter 800 € – worauf kannst du verzichten?",
+  "h1": "Was taugt ein Gaming-PC unter 800 €?",
+  "kurztitel": "Gaming-PC unter 800 €",
+  "kartentitel": "Gaming-PC unter 800 € – wo kannst du sparen?",
+  "beschreibung": "Was taugt ein Gaming-PC unter 800 Euro? Vergleiche die RTX 3050 mit 6 und 8 GB in CS2, Diablo IV und Cyberpunk 2077 und erfahre, wo du sparen kannst.",
+  "teaser": "Reicht die RTX 3050 für deine Spiele? Wir vergleichen die Versionen mit 6 und 8 GB und zeigen, wo du beim Fertig-PC sparen kannst.",
+  "einleitung": "Für CS2 und Diablo IV in Full HD kann ein PC unter 800 € reichen. In Cyberpunk 2077 schafft die RTX 3050 im Test keine 60 FPS auf Hoch.",
+  "typ": "redaktion",
+  "thema": "pcs",
+  "auswahl": [],
+  "reihenfolge": -1,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-pc-unter-800-euro.webp",
+    "klein": "/assets/img/beitrag/gaming-pc-unter-800-euro-karte.webp",
+    "breite": 1280,
+    "hoehe": 720,
+    "alt": "Symbolbild – Schwarzer Gaming-PC mit luftgekühltem Prozessor und separater Grafikkarte"
+  },
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-unter-800-euro.tpl",
+    "quellen": [
+      "https://store.epicgames.com/p/fortnite?lang=de",
+      "https://www.nvidia.com/de-de/geforce/graphics-cards/30-series/rtx-3050/",
+      "https://www.computerbase.de/artikel/grafikkarten/geforce-rtx-3050-6gb-test.86897/",
+      "https://www.computerbase.de/artikel/grafikkarten/geforce-rtx-3050-6gb-test.86897/seite-2"
+    ],
+    "datum": "2026-12-26",
+    "kategorie": "Kaufberatung",
+    "budgetmodell": "shinobee-8097-rtx-3050"
+  }
+}

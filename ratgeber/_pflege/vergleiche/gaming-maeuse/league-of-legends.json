@@ -1,0 +1,202 @@
+{
+  "typ": "top5",
+  "titel": "Mäuse für League of Legends: Faker, Knight und die Top 5",
+  "h1": "Gaming-Mäuse für League of Legends im Vergleich",
+  "kurztitel": "LoL-Mäuse im Pro-Vergleich",
+  "beschreibung": "Welche Maus nutzen Faker und Knight? Vergleiche fünf Gaming-Mäuse aus 167 LoL-Spielerprofilen und lege ihre Formen im Größenvergleich übereinander.",
+  "teaser": "Die Mäuse von Faker und Knight im Vergleich. Mit ergonomischen und symmetrischen Modellen für lange Matches.",
+  "einleitung": "Welche Maus liegt auch nach vielen Matches bequem in der Hand? Wir vergleichen fünf Modelle aus 167 League-of-Legends-Setups.",
+  "reihenfolge": 13,
+  "groessenvergleich": true,
+  "bild": {
+    "src": "/assets/img/esport/league-of-legends-cover.webp",
+    "klein": "/assets/img/esport/league-of-legends-cover-768.webp",
+    "alt": "Rote Razer Viper V3 Pro Faker Edition als Sondermodell im League-of-Legends-Mausvergleich",
+    "breite": 1200,
+    "hoehe": 678,
+    "karte": {
+      "src": "/assets/img/esport/league-of-legends-karte.webp",
+      "breite": 960,
+      "hoehe": 540
+    },
+    "artikel": {
+      "src": "/assets/img/esport/league-of-legends-titelfoto.webp",
+      "breite": 1024,
+      "hoehe": 468,
+      "produkt": "v3-faker",
+      "akzent": "#8fcbca"
+    }
+  },
+  "auswahl": [
+    {
+      "produkt": "sl2",
+      "anzahl": 24,
+      "spieler": [
+        {
+          "name": "Knight",
+          "url": "https://prosettings.net/players/knight-2/"
+        },
+        {
+          "name": "Elk",
+          "url": "https://prosettings.net/players/elk/"
+        },
+        {
+          "name": "ON",
+          "url": "https://prosettings.net/players/on/"
+        },
+        {
+          "name": "Beichuan",
+          "url": "https://prosettings.net/players/beichuan/"
+        }
+      ],
+      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für League. Mit ihrem niedrigen Gewicht und der neutralen Form bietet sie sich auch an, wenn du neben League Shooter spielst."
+    },
+    {
+      "produkt": "sl1",
+      "anzahl": 21,
+      "spieler": [
+        {
+          "name": "Inspired",
+          "url": "https://prosettings.net/players/inspired/"
+        },
+        {
+          "name": "Bwipo",
+          "url": "https://prosettings.net/players/bwipo/"
+        },
+        {
+          "name": "shad0w",
+          "url": "https://prosettings.net/players/shad0w/"
+        },
+        {
+          "name": "PerfecT",
+          "url": "https://prosettings.net/players/perfect/"
+        }
+      ],
+      "kommentar": "Wenn dir die bekannte Form der Superlight gefällt und die erste Generation deutlich günstiger ist als die Superlight 2, lohnt sich das ältere Modell weiterhin."
+    },
+    {
+      "produkt": "gpw",
+      "anzahl": 17,
+      "spieler": [
+        {
+          "name": "Bdd",
+          "url": "https://prosettings.net/players/bdd/"
+        },
+        {
+          "name": "Oner",
+          "url": "https://prosettings.net/players/oner/"
+        },
+        {
+          "name": "Delight",
+          "url": "https://prosettings.net/players/delight/"
+        },
+        {
+          "name": "LazyFeel",
+          "url": "https://prosettings.net/players/lazyfeel/"
+        }
+      ],
+      "kommentar": "Die G Pro Wireless ist etwas schwerer als die beiden Superlight-Modelle. Spielst du mit der linken Hand, kannst du die Daumentasten auf der rechten Seite anbringen."
+    },
+    {
+      "produkt": "d3",
+      "anzahl": 9,
+      "spieler": [
+        {
+          "name": "Faker",
+          "url": "https://prosettings.net/players/faker/"
+        },
+        {
+          "name": "Ragner",
+          "url": "https://prosettings.net/players/ragner/"
+        },
+        {
+          "name": "Eika",
+          "url": "https://prosettings.net/players/eika/"
+        }
+      ],
+      "kommentar": "Legst du bei langen Matches gern die Handfläche auf, bietet die DeathAdder V3 Pro eine breite Auflage. Faker nutzt die rote Sonderedition. Die normale Variante hat dieselbe Form."
+    },
+    {
+      "produkt": "v4",
+      "anzahl": 9,
+      "spieler": [
+        {
+          "name": "Myrwn",
+          "url": "https://prosettings.net/players/myrwn/"
+        },
+        {
+          "name": "Elyoya",
+          "url": "https://prosettings.net/players/elyoya-2/"
+        },
+        {
+          "name": "Alvaro",
+          "url": "https://prosettings.net/players/alvaro/"
+        },
+        {
+          "name": "Supa",
+          "url": "https://prosettings.net/players/supa/"
+        }
+      ],
+      "kommentar": "Die leichte Viper V4 Pro lässt sich beim schnellen Bewegen des Cursors leicht führen. Für League genügt aber auch eine gute 1.000-Hz-Maus. Ob sich der Aufpreis lohnt, hängt davon ab, wie wichtig dir das niedrige Gewicht ist."
+    }
+  ],
+  "esport": {
+    "spiel": "League of Legends",
+    "gesamt": 167,
+    "datenstand": "29. November 2026",
+    "quelle": "https://prosettings.net/guides/lol-mouse/",
+    "liste": "https://prosettings.net/lists/league-of-legends/",
+    "sondermodelle": [
+      {
+        "produkt": "v3-faker",
+        "titel": "Viper V3 Pro Faker Edition: Für wen lohnt sich die rote Maus?",
+        "text": "Wenn dir Fakers rotes Design gefällt und du eine symmetrische Maus suchst, passt die Viper V3 Pro Faker Edition. Sie hat dieselbe Form wie die reguläre Viper V3 Pro und ist unser zusätzlicher Kauftipp außerhalb der Top 5. In Fakers erfasstem Setup steht die DeathAdder V3 Pro Faker Edition, deren ergonomisches Gehäuse der rechten Hand mehr Auflage bietet.",
+        "quelle": "https://prosettings.net/players/faker/"
+      }
+    ],
+    "zusaetzlich": [
+      "v3-faker",
+      "g305",
+      "cobra"
+    ],
+    "budgettext": "Du möchtest beim Preis unter der Pro-Klasse bleiben? Hier findest du drei",
+    "rat": "Achte bei vielen schnellen Rechtsklicks im Teamfight darauf, dass deine Hand locker bleibt. Eine bequeme Form macht gerade nach mehreren Matches oft mehr aus als wenige Gramm Gewichtsunterschied. Stell die Mausgeschwindigkeit so ein, dass du die Minikarte schnell erreichst und trotzdem einzelne Minions präzise anklicken kannst.",
+    "fazit": "Für League of Legends ist die Superlight 2 unser erster Tipp. Wenn du die ergonomische Form aus Fakers Setup magst, schau dir die DeathAdder V3 Pro an.",
+    "fragen": [
+      [
+        "Welche Maus benutzt Faker?",
+        "In Fakers ProSettings-Profil steht die Razer DeathAdder V3 Pro Faker Edition."
+      ],
+      [
+        "Welche Maus benutzt Knight?",
+        "Knight nutzt laut ProSettings die Logitech G Pro X Superlight 2."
+      ],
+      [
+        "Brauche ich eine ultraleichte Maus für League of Legends?",
+        "Auch eine etwas schwerere Maus kann sich in League gut spielen. Wichtiger ist, dass sie bequem in deiner Hand liegt und du viele Klicks hintereinander sicher auslösen kannst."
+      ]
+    ]
+  },
+  "weiter": [
+    {
+      "pfad": "/vergleiche/gaming-maeuse/fortnite/",
+      "titel": "Gaming-Mäuse für Fortnite im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/cs2/",
+      "titel": "Gaming-Mäuse für CS2 im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/valorant/",
+      "titel": "Gaming-Mäuse für Valorant im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/",
+      "titel": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/",
+      "titel": "Alle Gaming-Maus-Vergleiche"
+    }
+  ]
+}

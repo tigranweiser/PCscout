@@ -1,0 +1,36 @@
+{
+  "titel": "Gaming-PC für 144 oder 240 FPS in CS2, Fortnite & Valorant",
+  "h1": "Welchen Gaming-PC brauche ich für 144 oder 240 FPS?",
+  "beschreibung": "Welche CPU und Grafikkarte brauchst du für 144 oder 240 FPS? Vergleiche CS2, Fortnite und Valorant und prüfe deine Durchschnitts-FPS und 1%-Lows.",
+  "einleitung": "Im CS2-Test erreicht die RX 7600 mit dem 7950X3D auf „Mittel“ im Schnitt 381 FPS. Stabile 144 oder 240 FPS hängen auch von der CPU ab.",
+  "kurztitel": "Gaming-PC für 144 oder 240 FPS",
+  "kartentitel": "Welcher Gaming-PC schafft 144 oder 240 FPS?",
+  "teaser": "Welche CPU und GPU lohnen sich für CS2, Fortnite und Valorant? Vergleiche echte Benchmarks und check deine 1%-Lows.",
+  "typ": "redaktion",
+  "thema": "pcs",
+  "auswahl": [],
+  "reihenfolge": -2,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-pc-144-oder-240-fps.webp",
+    "klein": "/assets/img/beitrag/gaming-pc-144-oder-240-fps-karte.webp",
+    "breite": 1280,
+    "hoehe": 720,
+    "alt": "Symbolbild – Rennspiel auf einem Gaming-Monitor über einer Tastatur"
+  },
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-144-oder-240-fps.tpl",
+    "quellen": [
+      "https://playvalorant.com/de-de/specs/",
+      "https://www.computerbase.de/artikel/gaming/counter-strike-2-benchmark-test.87904/",
+      "https://www.computerbase.de/artikel/gaming/fortnite-benchmark-test.87822/",
+      "https://www.capframex.com/blog/post/Explanation%20of%20different%20performance%20metrics",
+      "https://www.techspot.com/review/3111-every-ryzen-x3d-cpu/",
+      "https://www.epicgames.com/help/c-34254770/c-38015632/how-do-i-enable-performance-mode-in-fortnite-a20197720?lang=de",
+      "https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows"
+    ],
+    "datum": "2026-12-26",
+    "rechner": "FPS prüfen",
+    "kategorie": "Leistung"
+  }
+}

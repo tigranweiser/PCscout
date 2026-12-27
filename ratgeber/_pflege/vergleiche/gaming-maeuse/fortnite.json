@@ -1,0 +1,196 @@
+{
+  "typ": "top5",
+  "titel": "Welche Maus nutzen Fortnite-Profis? Top 5 im Vergleich",
+  "h1": "Gaming-Mäuse für Fortnite im Vergleich",
+  "kurztitel": "Fortnite-Mäuse im Pro-Vergleich",
+  "beschreibung": "Welche Maus nutzen Peterbot und Malibuca? Vergleiche die fünf beliebtesten Mäuse aus 342 Fortnite-Profilen und lege ihre Formen direkt übereinander.",
+  "teaser": "Fünf Pro-Modelle für Builds, Edits und schnelle Zielwechsel. Mit den Mäusen von Peterbot und Malibuca.",
+  "einleitung": "Die Viper V3 Pro führt in der Auswertung von 342 Fortnite-Setups. Welche Maus passt zu deinen Build-Binds, deinem Aim und deinem Griff?",
+  "reihenfolge": 10,
+  "groessenvergleich": true,
+  "bild": {
+    "src": "/assets/img/esport/fortnite-cover.webp",
+    "klein": "/assets/img/esport/fortnite-cover-768.webp",
+    "alt": "Razer Viper V3 Pro im Mausvergleich für Fortnite",
+    "breite": 1200,
+    "hoehe": 678,
+    "karte": {
+      "src": "/assets/img/esport/fortnite-karte.webp",
+      "breite": 960,
+      "hoehe": 540
+    },
+    "artikel": {
+      "src": "/assets/img/esport/fortnite-titelfoto.webp",
+      "breite": 1200,
+      "hoehe": 548,
+      "produkt": "v3",
+      "akzent": "#c6ed89"
+    }
+  },
+  "auswahl": [
+    {
+      "produkt": "v3",
+      "anzahl": 79,
+      "spieler": [
+        {
+          "name": "Bugha",
+          "url": "https://prosettings.net/players/bugha/"
+        },
+        {
+          "name": "Mongraal",
+          "url": "https://prosettings.net/players/mongraal/"
+        },
+        {
+          "name": "Deyy",
+          "url": "https://prosettings.net/players/deyy/"
+        }
+      ],
+      "kommentar": "Die leichte Viper V3 Pro lässt sich bei weiten Mausbewegungen gut umsetzen. Ihre zwei Daumentasten kannst du für Build-Binds nutzen."
+    },
+    {
+      "produkt": "sl1",
+      "anzahl": 41,
+      "spieler": [
+        {
+          "name": "TaySon",
+          "url": "https://prosettings.net/players/tayson/"
+        },
+        {
+          "name": "aqua",
+          "url": "https://prosettings.net/players/aqua/"
+        },
+        {
+          "name": "Ajerss",
+          "url": "https://prosettings.net/players/ajerss/"
+        }
+      ],
+      "kommentar": "Liegt dir die Form der ersten Superlight und findest du sie deutlich günstiger als die zweite Generation, ist sie für Fortnite eine gute Wahl. Ihre 1.000 Hz reichen dafür aus."
+    },
+    {
+      "produkt": "x2",
+      "anzahl": 26,
+      "spieler": [
+        {
+          "name": "Peterbot",
+          "url": "https://prosettings.net/players/peterbot/"
+        },
+        {
+          "name": "Setty",
+          "url": "https://prosettings.net/players/setty/"
+        },
+        {
+          "name": "Noahreyli",
+          "url": "https://prosettings.net/players/noahreyli/"
+        },
+        {
+          "name": "Queasy",
+          "url": "https://prosettings.net/players/queasy/"
+        }
+      ],
+      "kommentar": "Bei der Superstrike lässt sich einstellen, wie früh die Haupttasten auslösen. Wenn du Builds oder Edits per Maustaste ausführst, kannst du einen früheren Auslösepunkt ausprobieren. Achte darauf, keine Klicks versehentlich auszulösen."
+    },
+    {
+      "produkt": "sl2",
+      "anzahl": 25,
+      "spieler": [
+        {
+          "name": "MrSavage",
+          "url": "https://prosettings.net/players/mrsavage/"
+        },
+        {
+          "name": "AsianJeff",
+          "url": "https://prosettings.net/players/asianjeff/"
+        },
+        {
+          "name": "Pxlarized",
+          "url": "https://prosettings.net/players/pxlarized/"
+        }
+      ],
+      "kommentar": "Der rundere Rücken der Superlight 2 kann zu deinem Griff passen, wenn du beim Zielen den Handballen gern abstützt. Durch die geringe Masse eignet sie sich auch für andere Shooter."
+    },
+    {
+      "produkt": "v4",
+      "anzahl": 20,
+      "spieler": [
+        {
+          "name": "Muz",
+          "url": "https://prosettings.net/players/muz/"
+        },
+        {
+          "name": "ilyynina",
+          "url": "https://prosettings.net/players/ilyynina/"
+        },
+        {
+          "name": "Demus",
+          "url": "https://prosettings.net/players/demus/"
+        },
+        {
+          "name": "Rax",
+          "url": "https://prosettings.net/players/rax/"
+        }
+      ],
+      "kommentar": "Wenn du bei niedriger Empfindlichkeit häufig neu ansetzt, merkst du das geringe Gewicht der Viper V4 Pro am ehesten. Wie viel dir die paar Gramm Unterschied zur V3 wert sind, hängt auch vom Preisabstand ab."
+    }
+  ],
+  "esport": {
+    "spiel": "Fortnite",
+    "gesamt": 342,
+    "datenstand": "29. November 2026",
+    "quelle": "https://prosettings.net/guides/fortnite-mouse/",
+    "liste": "https://prosettings.net/lists/fortnite/",
+    "zusaetzlich": [
+      "x3",
+      "cobra",
+      "g305"
+    ],
+    "budgettext": "Suchst du etwas Günstigeres für dein Fortnite-Setup? In unserem Budgetvergleich findest du drei",
+    "rat_verweis": {
+      "text": "Mauspad",
+      "pfad": "/vergleiche/mauspads/mauspad-geheimtipps/"
+    },
+    "rat": "Prüfe mit deinem gewohnten Griff, ob du beide Seitentasten bequem erreichst. Das ist besonders wichtig, wenn du damit baust oder die Waffe wechselst. Lass auf dem Mauspad Platz für schnelle Drehungen. Falls du 8.000 Hz ausprobierst, behalte die FPS im Match im Blick: Eine höhere Abfragerate kann den PC zusätzlich belasten.",
+    "fazit": "Für Fortnite würden wir zuerst zur Viper V3 Pro greifen. Wenn dir ein runderer Mausrücken besser liegt, ist die Superlight 2 eine Alternative. Die X2 und X3 bieten sich vor allem an, wenn du den Auslösepunkt der Haupttasten individuell einstellen möchtest.",
+    "fragen": [
+      [
+        "Welche Maus benutzt Peterbot?",
+        "Peterbot spielt laut ProSettings mit der Logitech G Pro X2 SUPERSTRIKE. Malibuca nutzt laut seinem Profil die X3 SUPERSTRIKE in Midnight Black. Beide kannst du oben im Größenvergleich gegenüberstellen."
+      ],
+      [
+        "Brauche ich 8.000 Hz für Fortnite?",
+        "Für Fortnite reichen vielen Spielern 1.000 Hz. Eine höhere Abfragerate kann den Rechner stärker belasten, deshalb lohnt sich beim Ausprobieren ein Blick auf die Bildrate."
+      ]
+    ],
+    "sondermodelle": [],
+    "faq_modelle": {
+      "Welche Maus benutzt Peterbot?": "x3"
+    },
+    "profilquellen": [
+      {
+        "titel": "Malibucas Maus und Setup",
+        "url": "https://prosettings.net/players/malibuca/"
+      }
+    ]
+  },
+  "weiter": [
+    {
+      "pfad": "/vergleiche/gaming-maeuse/cs2/",
+      "titel": "Gaming-Mäuse für CS2 im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/valorant/",
+      "titel": "Gaming-Mäuse für Valorant im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/league-of-legends/",
+      "titel": "Gaming-Mäuse für League of Legends im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/",
+      "titel": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/",
+      "titel": "Alle Gaming-Maus-Vergleiche"
+    }
+  ]
+}

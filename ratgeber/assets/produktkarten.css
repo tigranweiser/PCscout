@@ -1,0 +1,250 @@
+/* Redaktionelle Auswahl auf der Startseite und in den Angebotslisten. */
+.newgrid { padding-top: 24px; }
+.titleblock h1 {
+  font-size: clamp(34px,4vw,55px);
+  line-height: 1.04;
+  letter-spacing: -.058em;
+  text-wrap: balance;
+  font-weight: 745;
+}
+.titleblock p {
+  max-width: 82ch;
+  color: var(--muted);
+  font-size: 16px;
+  margin: 12px 0 19px;
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+.newgrid .listing-controls, .home-pcs .filter-line { margin-bottom: 24px; }
+.catalog-toggle { display: none; }
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: start;
+  gap: 19px clamp(19px,2.1vw,36px);
+}
+.choice-slot { min-width:0; }
+.choice {
+  --side: clamp(14px,1.45vw,21px);
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--panel-line);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  transition: border-color .18s, box-shadow .18s;
+}
+.choice:is(:hover,:focus-within) {
+  border-color: var(--panel-line-active);
+  box-shadow: var(--panel-shadow-hover);
+}
+
+.choice .photo, .catalog-figure {
+  display: grid;
+  position: relative;
+  place-items: center;
+  overflow: hidden;
+  background: var(--photo);
+  height: clamp(174px,15.2vw,236px);
+  isolation: isolate;
+}
+:is(.choice .photo,.catalog-figure) img {
+  width: 100%; height: 100%;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  object-fit: contain;
+  transition: transform .24s;
+}
+:is(.choice .photo,.catalog-figure) img[src$="cybertitan-turbo-rx-7600.jpg"] { height: 84%; }
+:is(.choice .photo,.catalog-figure) img[src$="systemtreff-ryzen-5-5600x-rx-7600.jpg"] { height: 85%; }
+.choice .photo small, .catalog-figure figcaption {
+  position:absolute;
+  right:11px; bottom:7px;
+  font-size:11px; color:#535965;
+}
+.choice .summary { padding-top:20px; display:grid; gap:5px; align-content:start; }
+.choice .role, .detail .buy-side .kicker {
+  font-weight: 665; font-size: 14px; letter-spacing: -.012em; color: var(--green);
+  display: flex; align-items: center; gap: 8px; line-height: 1.5;
+}
+.choice .role::before, .detail .buy-side .ticks {
+  display: none;
+}
+.choice :is(h2,h3) {
+  font-size:clamp(21px,1.9vw,29px);
+  font-weight:700; letter-spacing:-.042em; line-height:1.18;
+  text-wrap: pretty; min-width: 0;
+}
+.choice :is(h2,h3) a:hover { text-decoration:underline; text-underline-offset:3px; }
+.price-line { font-size:21px; font-weight:700; letter-spacing:-.045em; line-height:1.3; }
+.price-line span { font-size:14px; color:#58615b; font-weight:480; letter-spacing:0; }
+.choice .why { margin:7px 0; }
+.choice .basics {
+  font-size:clamp(13px,1.03vw,15px);
+  color:var(--muted); line-height:1.5; font-weight:480; letter-spacing:-.015em;
+  text-wrap: pretty;
+}
+.choice .basics i { padding-inline:1px; color:#839181; }
+.choice .why p { font-size:14px; letter-spacing:-.006em; line-height:1.5; color:var(--muted); margin:8px 0 0; }
+.choices .rowend { margin:0 var(--side); padding:14px 0 15px; border-top:1px solid var(--rule); position:relative; }
+.choice summary, .gotopc {
+  display:flex; font-size:14px; font-weight:630; align-items:center; cursor:pointer; min-height:40px;
+}
+.choice summary { list-style:none; gap:9px; color:#37463f; width:fit-content; }
+.choice summary::-webkit-details-marker { display:none; }
+.choice summary::after, .catalog-toggle::after {
+  content:""; height:6px; width:6px; transform:rotate(45deg);
+  border-right:1.6px solid; border-bottom:1.6px solid; margin-bottom:4px;
+}
+.choice details[open] summary::after, .catalog-toggle[aria-expanded=true]::after {
+  transform:rotate(225deg); margin-bottom:-3px;
+}
+.choice summary:focus-visible { outline: 2px solid #547536; outline-offset: 3px; }
+.choice dl { margin:12px 0 0; font-size:13px; }
+.choice dl div { display:flex; gap:8px; justify-content:space-between; align-items:baseline; border-top:1px solid #f0f2ed; padding-block:6px; }
+.choice dt { color:var(--muted); }
+.choice dd { margin:0; min-width:0; text-align:right; font-weight:550; overflow-wrap:anywhere; }
+.gotopc { position:absolute; right:0; top:14px; justify-content:center; min-width:60px; color:var(--green); }
+.choice .gotopc:hover, .choice:has(.photo:hover) .gotopc { text-decoration: underline; text-underline-offset: .22em; }
+@media (hover:hover) and (pointer:fine) { .choice .photo:hover img { transform:scale(1.025); } }
+.choice summary:hover { color:var(--green); }
+.choice .price-line { font-size:clamp(17px,1.35vw,20px); letter-spacing:-.03em; font-weight:680; font-variant-numeric:tabular-nums; }
+.choice .price-line span { font:inherit; color:inherit; letter-spacing:inherit; }
+.listing-controls .sort { font-family:inherit; font-size:13px; }
+@media (max-width: 980px) {
+  .newgrid .listing-controls { gap:9px 20px; }
+  .listing-controls .sort { padding-bottom:6px; }
+}
+.footnote { font-size:13px; margin-top:14px; color:var(--muted); }
+
+/* Dieselbe Bildfläche und Preishierarchie auf der Modellseite. */
+.catalog-figure {
+  height:clamp(320px,31vw,450px);
+  border:1px solid var(--panel-line);
+  border-radius:7px;
+  margin:0;
+}
+.detail-top .catalog-figure img { inset:0 0 18px; max-height:94%; width:92%; }
+.catalog-figure figcaption { max-width:calc(100% - 22px); text-align:right; }
+.detail .buy-side .kicker { font-family:inherit; text-transform:none; margin-bottom:10px; }
+.buy-side .price-line { font-size:clamp(23px,2vw,29px); margin:16px 0; }
+.buy-side .price-line span { font-size:16px; }
+.detail .buy-side .shop { background:#1a2c23; border-radius:5px; }
+.detail .buy-side .shop:hover { background:#304937; }
+.detail-top > * { min-width:0; }
+
+@media (min-width:861px) {
+  .choices:has(> .choice-slot:nth-child(2):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .choice-slot:only-child { grid-column:span 2; max-width:610px; }
+  /* Titel, technische Daten und Preishinweise je Reihe aneinander ausrichten. */
+  .choices .choice {
+    display:grid; align-self:stretch; grid-template-columns:minmax(0,1fr) auto;
+    padding:0 var(--side) 4px;
+    grid-template-rows:auto auto auto 1fr auto auto; row-gap:0;
+  }
+  /* Sechs gemeinsame Zeilen bis „Ausstattung“. Nur eine aufgeklappte Karte
+     belegt mit ihrem Datenblatt auch die siebte Zeile. */
+  @supports (grid-template-rows:subgrid) and selector(:has(*)) {
+    .choices { row-gap:0; }
+    .choice-slot { display:grid; grid-template-rows:subgrid; grid-row:span 7; }
+    .choice-slot:nth-child(n+4) { margin-top:22px; }
+    .choices .choice { grid-template-rows:subgrid; grid-row:1/7; }
+    .choices .choice:has(details[open]) { grid-row-end:8; }
+    .choices .choice details[open] { display:grid; grid-template-rows:subgrid; grid-row:6/8; }
+  }
+  .choices .summary, .choices .rowend { display:contents; }
+  .choice :is(.photo, .role, h2, h3, .why, details) { grid-column:1/-1; }
+  .choice .photo { grid-row:1; margin-inline:calc(-1 * var(--side)); border-bottom:1px solid #e2e4df; }
+  .choice details[open] { padding-bottom:10px; }
+  .choice .role { grid-row:2; margin:15px 0 4px; }
+  .choice :is(h2,h3) { grid-row:3; }
+  .choice .why { grid-row:4; }
+  .choice .price-line { grid-row:5; grid-column:1; align-self:center; }
+  .choice .gotopc { position:static; grid-row:5; grid-column:2; justify-content:flex-end; min-height:44px; font-size:.94rem; }
+  .choice details { grid-row:6; border-top:1px solid var(--rule); margin-top:5px; }
+  .choice summary { width:100%; min-height:44px; justify-content:space-between; }
+  .choice summary::after { margin-right:4px; }
+  .choice .photo:has(img[src*="bauteil-"]) img { height:118%; inset:-9% 0; width:95%; }
+  .choice .photo:has(img[src*="bauteil-"]) img:is([src$="bauteil-0.webp"],[src$="bauteil-1.webp"]) { height:150%; inset:-25% 0; }
+}
+@media (min-width:861px) and (max-width:1140px) {
+  .choice :is(h2,h3) { font-size:clamp(19px,2vw,23px); }
+  .choice .basics { font-size:12px; }
+  .choice .gotopc { min-width:69px; }
+  .choice .photo small { font-size:10px; right:6px; bottom:4px; }
+}
+@media (max-width:860px) {
+  .choices { grid-template-columns:1fr; gap:16px; }
+  .choice {
+    display:grid;
+    grid-template-columns:min(35%,190px) minmax(0,1fr);
+    row-gap:0; padding:var(--side) var(--side) 6px; column-gap:clamp(12px,3.8vw,17px);
+  }
+  .choice details[open] { padding-bottom:8px; }
+  .choice .photo { height:auto; min-height:112px; border-radius:7px; }
+  .choice .photo small { font-size:10px; right:auto; bottom:3px; }
+  .choice .photo img { max-height:82%; margin:auto; bottom:14%; top:0; }
+  .choice .summary { align-self:center; gap:5px; padding:5px 0; }
+  .choice .why, .choice .rowend { grid-column:1/-1; margin:0; padding:0; }
+  .choice .why { margin:13px 0 3px; }
+  .choice .why p { margin-top:5px; }
+  .choice .basics { font-size:13px; }
+  .choices .choice .rowend { padding:0; margin:9px 0 0; border-top:1px solid var(--rule); }
+  .choice summary, .choice .gotopc { min-height:44px; }
+  .gotopc { top:0; justify-content:flex-end; }
+  .choice :is(h2,h3) { font-size:clamp(19px,4.8vw,23px); }
+  .choice .role { font-size:12px; gap:5px; }
+  .choice .role::before { width:11px; }
+}
+@media (max-width:740px) {
+  /* Die Wochenübersicht steht über der Zeile mit Titel und Link. */
+  .home-pcs .sect-head {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;
+    row-gap:0;
+  }
+  .home-pcs .sect-head > div { display:contents; }
+  .home-pcs .sect-head .kicker { grid-column:1 / -1; }
+  .block.home-pcs .sect-head .text-link {
+    grid-column:2;
+    grid-row:2;
+    white-space:nowrap;
+    text-decoration:underline;
+    text-decoration-thickness:1px;
+    text-underline-offset:.22em;
+    min-height:44px;
+    margin-block:-11px;
+  }
+  .newgrid { padding-top:15px; }
+  .titleblock h1 { font-size:clamp(25px,7.56vw,34px); }
+  .titleblock p { font-size:15px; margin-top:10px; margin-bottom:12px; }
+  .newgrid .listing-controls, .home-pcs .filter-line { margin-bottom:14px; }
+  .js .catalog-toggle {
+    display:flex; align-items:center; gap:10px;
+    justify-content:flex-start; cursor:pointer;
+    font-weight:640; font-size:14px; color:var(--green);
+    padding:0; border:0; background:none; min-height:44px;
+  }
+  .js .catalog-toggle[aria-expanded=false] + #produktfilter { display:none; }
+  .catalog-filter .filters { margin:6px 0 3px; }
+  .catalog-filter:has(.catalog-toggle[aria-expanded=true]) { width:100%; }
+  .catalog-figure { height:clamp(195px,56vw,265px); }
+  .detail-top .catalog-figure img { max-height:calc(100% - 33px); inset:0 0 22px; }
+  .detail .buy-side .kicker { font-size:12px; }
+  .detail .buy-side h1 { font-size:clamp(27px,7.6vw,36px); }
+  .detail .buy-side .detail-sub { margin:12px 0; font-size:15px; }
+  .buy-side .price-line { margin:12px 0 15px; }
+}
+@media (max-width:369px) {
+  .choice { --side:11px; gap:0 11px; }
+  .choice .role::before { display:none; }
+  .choice .basics { font-size:12px; }
+  .choice .role { font-size:11.5px; }
+  .choice :is(h2,h3) { font-size:18px; }
+}
+@media (max-width:339px) {
+  .home-pcs .sect-head h2 { font-size:max(1rem,5vw); }
+}
