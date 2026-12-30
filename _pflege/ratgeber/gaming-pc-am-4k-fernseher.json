@@ -1,28 +1,35 @@
 {
   "typ": "redaktion",
   "thema": "pcs",
-  "titel": "Gaming-PC am 4K-Fernseher: Welche Leistung brauchst du?",
-  "h1": "Gaming-PC am 4K-Fernseher – was muss der Rechner wirklich können?",
-  "beschreibung": "Am Fernseher PC-Spiele genießen, ohne unnötig viel auszugeben. Erfahre, welche Grafikkarte, Auflösung, Bildrate und HDMI-Verbindung wichtig sind.",
-  "einleitung": "Am 4K-Fernseher kannst du auch in Full HD spielen. Erfahre, welche GPU und welche HDMI-Verbindung für flüssiges Gaming wichtig sind.",
+  "titel": "Gaming-PC am 4K-Fernseher – welche GPU für 60 oder 120 FPS?",
+  "h1": "Gaming-PC am 4K-Fernseher – welche Grafikkarte reicht für 60 oder 120 FPS?",
+  "beschreibung": "Wie viele FPS schaffen RTX 5070, RTX 5070 Ti und RX 9070 XT in 4K? Benchmarks aus zwei Spielen und Tipps, wenn Windows am Fernseher nur 60 Hz anzeigt.",
+  "einleitung": "Bei 4K mit DLSS schafft die RTX 5070 in F1 25 im Schnitt 97 FPS. Schaltest du Raytracing ein, sind es noch 55 FPS.",
   "kurztitel": "PC am 4K-Fernseher",
-  "kartentitel": "Wie viel Leistung braucht ein Gaming-PC am 4K-Fernseher?",
-  "teaser": "Auf dem Sofa spielen mit 60 oder 120 Hz. Was du bei Grafikkarte, Auflösung und HDMI beachten solltest.",
+  "kartentitel": "Welche Grafikkarte brauchst du am 4K-Fernseher?",
+  "teaser": "Welche Grafikkarte reicht für 60 oder 120 FPS? Wir vergleichen 4K-Benchmarks aus F1 25 und The Last of Us Part II.",
   "reihenfolge": 27,
   "bild": {
-    "src": "/assets/img/komponenten/tower-6.webp",
-    "breite": 418,
-    "hoehe": 418,
-    "alt": "Gaming-PC mit orange beleuchteten Gehäuselüftern"
+    "src": "/assets/img/beitrag/gaming-pc-4k-tv.webp",
+    "klein": "/assets/img/beitrag/gaming-pc-4k-tv-karte.webp",
+    "breite": 1536,
+    "hoehe": 1024,
+    "alt": "Gaming-PC neben einem großen Fernseher mit einer Rennspielszene im Wohnzimmer",
+    "motiv": "szene",
+    "legende": "KI-Symbolbild"
   },
   "auswahl": [],
   "redaktion": {
     "rubrik": "Ratgeber",
     "fragment": "gaming-pc-am-4k-fernseher.tpl",
     "quellen": [
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-amd-radeon-benchmark-test-2026.97097/seite-5",
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-amd-radeon-benchmark-test-2026.97097/",
+      "https://www.computerbase.de/artikel/grafikkarten/nvidia-geforce-amd-radeon-benchmark-test-2026.97097/seite-8",
       "https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows",
-      "https://hdmiforum.org/specifications/ultra-high-speed-hdmi-cable/"
-    ]
-  },
-  "produktfoto": true
+      "https://hdmiforum.org/specifications/ultra-high-speed-hdmi-cable/",
+      "https://www.sony.de/electronics/support/televisions-projectors-oled-tvs-android-/articles/00349851"
+    ],
+    "aktualisiert": "2026-12-30"
+  }
 }

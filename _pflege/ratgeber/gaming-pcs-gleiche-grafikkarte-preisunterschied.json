@@ -1,25 +1,32 @@
 {
   "typ": "redaktion",
   "thema": "pcs",
-  "titel": "Gleiche Grafikkarte, anderer Preis – zwei PCs mit RX 7600",
-  "h1": "Gleiche Grafikkarte, anderer Preis – wofür zahlst du mehr?",
-  "beschreibung": "CyberTitan Turbo und SYSTEMTREFF haben beide eine Radeon RX 7600 und 16 GB RAM. Erfahre, wann sich der Aufpreis für den Ryzen 5 5600X lohnt.",
-  "einleitung": "Zwei Fertig-PCs mit RX 7600 und 16 GB RAM. Einer kostet rund 40 € mehr. Lohnt sich der Aufpreis für den stärkeren Prozessor?",
+  "titel": "Gleiche Grafikkarte, anderer Preis – was bringen 40 € mehr?",
+  "h1": "Gleiche Grafikkarte, anderer Preis – lohnen sich 40 € mehr?",
+  "beschreibung": "Zwei Gaming-PCs mit RX 7600 im Vergleich. Benchmarks zum Ryzen 5 5500 und 5600X zeigen, welche CPU sich lohnt. So berechnest du deine FPS pro Euro.",
+  "einleitung": "Beide PCs haben eine RX 7600. Lohnen sich 40 € Aufpreis für den stärkeren Ryzen 5 5600X?",
   "kurztitel": "Gleiche Grafikkarte, anderer Preis",
   "kartentitel": "Warum kosten zwei PCs mit derselben Grafikkarte unterschiedlich viel?",
-  "teaser": "Beim CyberTitan Turbo und beim SYSTEMTREFF steckt der Unterschied vor allem im Prozessor. Für wen sich die rund 40 Euro Aufpreis lohnen.",
+  "teaser": "Beide PCs haben dieselbe RX 7600. Wir zeigen dir, wann der schnellere Ryzen den Aufpreis von 40 € wert ist.",
   "reihenfolge": 18,
   "bild": {
-    "src": "/assets/img/komponenten/cybertitan-turbo-rx-7600.jpg",
-    "breite": 761,
-    "hoehe": 1278,
-    "alt": "CyberTitan Turbo mit V-förmiger RGB-Leiste an der Front"
+    "src": "/assets/img/beitrag/gleiche-grafikkarte.webp",
+    "klein": "/assets/img/beitrag/gleiche-grafikkarte-karte.webp",
+    "breite": 1536,
+    "hoehe": 1024,
+    "alt": "Zwei Gaming-PCs mit verglasten Seitenwänden und schwarzem und weißem Gehäuse",
+    "motiv": "szene",
+    "legende": "KI-Symbolbild"
   },
   "auswahl": [],
   "redaktion": {
     "rubrik": "Ratgeber",
     "fragment": "gaming-pcs-gleiche-grafikkarte-preisunterschied.tpl",
-    "quellen": []
-  },
-  "produktfoto": true
+    "quellen": [
+      "https://www.amd.com/de/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5500.html",
+      "https://www.amd.com/de/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600x.html",
+      "https://tweakers.net/reviews/10066/amd-ryzen-5-5500-en-5600-identieke-cpus-zijn-opvallend-verschillend.html"
+    ],
+    "aktualisiert": "2026-12-30"
+  }
 }

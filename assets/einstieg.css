@@ -248,13 +248,30 @@
 .pc-pilot .pilot-head .pc-jump[hidden] {display:none}
 .pc-pilot .bild-produkt figure {background:var(--photo,#f1f2f6);isolation:isolate}
 .pc-pilot .bild-produkt figure:has([src*="tower-"]) {background:var(--photo-light,#f1f2f8)}
-@media (min-width:881px){.pc-pilot .bild-produkt figure {width:43.5%}}
-.pc-pilot .bild-produkt figure::before {display:none}
+/* Titelmotiv und Produktfotos teilen die dunkle Fläche des Artikelkopfs.
+   Der Verlauf liegt über dem Bild und endet vor dessen Mittelpunkt. */
+.pc-pilot .pilot-head:is(.bild-produkt,.bild-szene) figure::before {
+  background:linear-gradient(90deg, var(--kopf) 0%,rgba(18,34,27,.985) 5%,rgba(18,34,27,.92) 10%,rgba(18,34,27,.69) 17%,rgba(18,34,27,.34) 24%,rgba(18,34,27,.09) 31%,rgba(18,34,27,0) 38%);
+}
+@media(min-width:881px){
+ .pc-pilot .bild-produkt figure {padding-left:7.5%}
+ .pc-pilot .bild-produkt figure:has(img[src*="/beitrag/"]) {display:flex;align-items:center}
+ .pc-pilot .bild-produkt figure img[src*="/beitrag/"] {height:auto;max-height:100%;aspect-ratio:16/9}
+ .pc-pilot .bild-szene figure:has(img[src*="gta-6-am-pc"])::before {background-size:122% 100%}
+ .pc-pilot .bild-szene figure img {object-position:55% 50%}
+ .pc-pilot .bild-szene figure img[src*="gaming-pc-4k-tv"] {object-position:87% 51%}
+ .pc-pilot .bild-szene figure img[src*="gleiche-grafikkarte"] {object-position:50% 50%}
+ .pc-pilot .bild-szene figure img[src*="fortnite-tastatur"] {object-position:41% 50%}
+}
 .pc-pilot .bild-produkt figure img {width:100%;margin-inline:auto;object-fit:contain;object-position:50% 50%;mask-image:linear-gradient(to right,transparent,#000 9%,#000 95%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
 .pc-pilot .bild-produkt figure:has([src*="komponenten/"]) img {height:95%;position:relative;top:2.5%}
 .pc-pilot .bild-produkt figure:has([src$=".jpg"]) img {mix-blend-mode:multiply}
 .pc-pilot .bild-produkt figure:has([src$=".jpg"]) img {height:78%;top:11%;position:relative;mask-image:none}
 .pc-pilot .bild-produkt figcaption {text-shadow:none;color:#35443e}
+.pc-pilot .bild-szene figure::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 142px 42px at right bottom,rgba(0,0,0,.78) 0%,rgba(0,0,0,.54) 60%,transparent 100%)
+}
 .pc-pilot .bild-sport figcaption,.pc-pilot .bild-panorama figcaption {background:#0d191ace;font-size:.77rem;max-width:65%;padding:5px 9px;border-radius:4px;}
 .pc-pilot .bild-sport figure img {object-position:57% 50%}
 .pc-pilot .bild-turm figure img {object-position:63% 50%}
@@ -306,8 +323,15 @@
  .pc-pilot .pilot-head figure::before {background:linear-gradient(#12221b 0%,transparent 32%)}
  .pc-pilot .pilot-head figure img {display:block;object-position:50% 46%;height:auto;aspect-ratio:2.28}
  .pc-pilot .bild-produkt figure img,.pc-pilot .bild-produkt figure:has(img[src]) img {width:100%;position:static;height:auto;max-height:286px;padding-block:6px;margin:auto;aspect-ratio:2.18;object-position:50% 50%;object-fit:contain;}
- .pc-pilot .bild-produkt .pilot-intro {padding-bottom:clamp(18px,4.2vw,32px)}
+ .pc-pilot .pilot-head:is(.bild-produkt,.bild-szene) figure::before {
+   background:linear-gradient(180deg,var(--kopf) 0%,rgba(18,34,27,.95) 5%,rgba(18,34,27,.72) 12%,rgba(18,34,27,.33) 21%,rgba(18,34,27,.08) 29%,rgba(18,34,27,0) 36%);
+ }
+ .pc-pilot .bild-produkt figure {padding-top:clamp(24px,6vw,48px)}
+ .pc-pilot .bild-szene figure img {aspect-ratio:2.08;object-position:50% 48%}
+ .pc-pilot .bild-szene figure img[src*="streaming-geschenk"] {object-position:50% 63%}
+ .pc-pilot .bild-szene figure img[src*="gaming-pc-4k-tv"] {object-position:50% 36%}
  .pc-pilot .bild-produkt figure:has([src$=".jpg"]) img {padding-block:14px}
+ .pc-pilot .bild-produkt figure:has(img[src]) img[src*="/beitrag/"] {width:min(88%,490px);aspect-ratio:16/9;padding:0}
  .pc-pilot .bild-panorama figure img {aspect-ratio:2.7}
  .pc-pilot .bild-turm figure img {object-fit:contain;background:#0d120e}
  .pc-pilot .bild-panorama figcaption, .pc-pilot .bild-sport figcaption {max-width:90%;font-size:.67rem}
@@ -318,6 +342,7 @@
 }
 @media(max-width:680px){
  .pc-pilot .pilot-head figure img {aspect-ratio:1.9}
+ .pc-pilot .pilot-head.bild-szene figure img {aspect-ratio:1.73}
  .pc-pilot .pilot-head .pilot-intro h1 {font-size:clamp(1.55rem,7.15vw,2.44rem)}
  .pc-pilot .pilot-head.lang .pilot-intro h1 {font-size:clamp(1.5rem,6.9vw,2.22rem)}
  .pc-pilot .bild-produkt figure img,.pc-pilot .bild-produkt figure:has(img[src]) img {aspect-ratio:1.95}

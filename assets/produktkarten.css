@@ -199,6 +199,25 @@
   .choice .role::before { width:11px; }
 }
 @media (max-width:740px) {
+  /* Die Wochenübersicht steht über der Zeile mit Titel und Link. */
+  .home-pcs .sect-head {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;
+    row-gap:0;
+  }
+  .home-pcs .sect-head > div { display:contents; }
+  .home-pcs .sect-head .kicker { grid-column:1 / -1; }
+  .block.home-pcs .sect-head .text-link {
+    grid-column:2;
+    grid-row:2;
+    white-space:nowrap;
+    text-decoration:underline;
+    text-decoration-thickness:1px;
+    text-underline-offset:.22em;
+    min-height:44px;
+    margin-block:-11px;
+  }
   .newgrid { padding-top:15px; }
   .titleblock h1 { font-size:clamp(25px,7.56vw,34px); }
   .titleblock p { font-size:15px; margin-top:10px; margin-bottom:12px; }
@@ -225,4 +244,7 @@
   .choice .basics { font-size:12px; }
   .choice .role { font-size:11.5px; }
   .choice :is(h2,h3) { font-size:18px; }
+}
+@media (max-width:339px) {
+  .home-pcs .sect-head h2 { font-size:max(1rem,5vw); }
 }

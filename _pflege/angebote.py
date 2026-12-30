@@ -53,10 +53,11 @@ def foto(p):
             'fetchpriority="high" decoding="async">')
 
 
-def kartenfilter(group, sub=''):
+def kartenfilter(group, sub='', *, offen=False):
     label = 'Budget wechseln' if group == PCS else 'Kategorie wechseln'
+    expanded = 'true' if offen else 'false'
     return ('<div class="catalog-filter">'
-            f'<button type="button" class="catalog-toggle" aria-controls="produktfilter" aria-expanded="false">{label}</button>'
+            f'<button type="button" class="catalog-toggle" aria-controls="produktfilter" aria-expanded="{expanded}">{label}</button>'
             '<div id="produktfilter">' + filterleiste(group, sub) + '</div></div>')
 
 
@@ -363,7 +364,7 @@ def produktseiten(site,lesen,lokal,layout,origin):
             classes='wrap listing newgrid'+(' budget-page' if budgetseite else '')
             intro=f'<p>{q(cfg["einstieg"])}</p>' if cfg["einstieg"] else ''
             body=(f'<div class="{classes}"><div class="titleblock"><h1>{q(cfg["h1"])}</h1>{intro}</div>'
-                  f'<div class="listing-controls">{kartenfilter(group,sub)}{sort}</div>'
+                  f'<div class="listing-controls">{kartenfilter(group, sub, offen=group==PCS and not sub)}{sort}</div>'
                   +karten(group,items)+(budgetvergleich(items,cfg) if budgetseite else '')
                   +beratung(group,sub,cfg,data))
             if budgetseite:

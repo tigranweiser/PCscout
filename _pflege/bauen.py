@@ -147,6 +147,9 @@ def hero_bild(item, katalog, route, eager=False, card=False):
     small = ''
     if h.get('klein'):
         sizes = '(max-width:730px) 95vw, 50vw'
+        if h.get('motiv') == 'szene':
+            sizes = ('(max-width:680px) 95vw, (max-width:1000px) 48vw, 420px'
+                     if card else '(max-width:880px) 96vw, (max-width:1280px) 52vw, 572px')
         small = f' srcset="{Q(relativ(route,h["klein"]))} 768w, {Q(relativ(route,h["src"]))} {h["breite"]}w" sizes="{sizes}"'
     return (f'<img src="{Q(h["src"])}"{small} width="{h["breite"]}" height="{h["hoehe"]}" '
             f'alt="{Q("" if card else h["alt"])}" {load} decoding="async">')
@@ -394,6 +397,10 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
         if info.get('datum'):
             story.update(datePublished=info['datum'], dateModified=info.get('aktualisiert',info['datum']),
                          publisher=story['author'], url=absolute)
+        elif info.get('aktualisiert'):
+            story.update(dateModified=info['aktualisiert'], publisher=story['author'], url=absolute)
+        if info.get('aktualisiert'):
+            seitenstil += f'<meta property="article:modified_time" content="{Q(info["aktualisiert"])}">'
         if info.get('quellen'):
             story['citation'] = info['quellen']
         if liste:
@@ -613,7 +620,8 @@ def bauen():
             raise ValueError('Ratgeber-Bereich in index.html fehlt.')
         home = home.split(startmark)[0]+startmark+lokal(''.join(karten),'/')+endmark+home.split(endmark)[1]
     xml = sitemap(set(pages) | set(legacy))
-    for eintrag in ratgeber:
+    aktualisierte_vergleiche = [it for it in articles.values() if it.get('redaktion',{}).get('aktualisiert')]
+    for eintrag in [*ratgeber, *aktualisierte_vergleiche]:
         artikeldaten = eintrag['redaktion']
         datum = artikeldaten.get('aktualisiert',artikeldaten.get('datum'))
         if datum:

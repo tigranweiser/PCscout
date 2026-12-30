@@ -20,7 +20,7 @@
 </tbody></table></div>
 <p class="small">Inklusive 50 € Puffer für Versand, eventuell fehlende Kabel oder ein Headset. Bei den Beträgen handelt es sich um Planungswerte, die tatsächlichen Shoppreise können abweichen.</p>
 <p>Das lässt sich an zwei konkreten Fertig-PCs aus unserem <a href="/gaming-pcs/bis-1000-euro/">Vergleich bis 1.000 €</a> gut zeigen. Für ein komplett neues Setup kommt der <a href="/gaming-pcs/angebote/shinobee-8097-rtx-3050/">shinobee 8097 mit RTX 3050</a> infrage.</p>
-<p>Mit einem Richtwert von rund 700 € für den PC und den 200 € für Maus, Monitor und Tastatur landest du bei etwa 900 €. Von den übrigen 100 € könntest du 50 € für eine größere SSD ausgeben, sofern der Shop das Upgrade anbietet, und hast noch einen Puffer.</p>
+<p>Unser Beispiel: 700 € für den shinobee, 140 € für den AOC 24G4X, 35 € für die <a href="/vergleiche/gaming-maeuse/kabellose-gaming-maeuse-bis-50-euro/">Logitech G305</a> und 25 € für die <a href="/ratgeber/weihnachtsgeschenke-fuer-gamer/#p-callaz">Trust GXT 834 Callaz TKL (DE)</a>. Zusammen sind das 900 € und du hast noch 100 € für Versand, Headset oder eine größere SSD. Die Beträge sind gerundete Planwerte und Preisziele, keine aktuellen Shoppreise.</p>
 <p>Mit dem <a href="/gaming-pcs/angebote/cybertitan-turbo-rx-7600/">CyberTitan Turbo mit RX 7600</a> sieht die Rechnung ganz anders aus. Für rund 950 € passt er ins Budget, wenn du dein vorhandenes Zubehör weiterverwendest.</p>
 <p>Brauchst du alles neu, bist du mit denselben 200 € fürs Zubehör schon bei 1.150 €. Und da ist noch kein Puffer drin. Vergleiche den tatsächlichen Gesamtpreis inklusive Zubehör und Versand.</p>
 

@@ -80,4 +80,4 @@
     <li><a href="https://www.playstation.com/de-de/support/store/payment-methods-accepted-on-ps-store/">PlayStation · Guthaben für Kinderkonten</a></li>
   </ul>
 </section>
-<a class="ep-next" href="/ratgeber/geschenke-fuer-streamer/"><img width="768" height="432" src="/assets/img/beitrag/geschenke-fuer-streamer-karte.webp" alt="" loading="lazy" decoding="async"><span><span class="ep-next-hint">Weiterlesen</span><strong>Was du Streamern schenken kannst</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="ep-next" href="/ratgeber/geschenke-fuer-streamer/"><img width="768" height="512" src="/assets/img/beitrag/streaming-geschenk-karte.webp" alt="" loading="lazy" decoding="async"><span><span class="ep-next-hint">Weiterlesen</span><strong>Was du Streamern schenken kannst</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>

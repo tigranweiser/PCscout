@@ -5,7 +5,7 @@
   "h1": "RTX 5060 oder RTX 5070 im Fertig-PC?",
   "kurztitel": "RTX 5060 oder RTX 5070 im Fertig-PC?",
   "teaser": "Wyvern und Falcon haben den gleichen Prozessor. Wann sich die RTX 5070 und 32 GB RAM für dich lohnen.",
-  "einleitung": "Zwei Fertig-PCs mit dem Ryzen 7 5700X im Vergleich. Wann reicht die RTX 5060 für Full HD und wann lohnt sich der Aufpreis zur RTX 5070?",
+  "einleitung": "Beide PCs haben den Ryzen 7 5700X. Für rund 620 € mehr bekommst du im Falcon die RTX 5070, 12 statt 8 GB VRAM und 32 statt 16 GB RAM.",
   "lesezeit": 3,
   "bild": {
     "src": "/assets/img/guide-pc.webp",
@@ -75,7 +75,7 @@
       "antwort": "Grafikspeicher sitzt auf der Grafikkarte und enthält zum Beispiel Texturen. Arbeitsspeicher teilen sich Windows, dein Spiel und andere Programme. Ein RAM-Upgrade erhöht den Speicher der Grafikkarte nicht."
     }
   ],
-  "methode": "Wir vergleichen die Ausstattung des CyberPowerPC Wyvern mit RTX 5060 und des Megaport Falcon 408-DE anhand der Produktangaben. Die Preise sind gerundete Richtwerte. Eigene Leistungsmessungen liegen uns für diese beiden Rechner nicht vor.",
+  "methode": "Wir vergleichen die Ausstattung des CyberPowerPC Wyvern mit RTX 5060 und des Megaport Falcon 408-DE anhand der Produktangaben. Unsere Preisrichtwerte: rund 1.280 € für den Wyvern und 1.900 € für den Falcon. Eigene Leistungsmessungen liegen uns für diese beiden Rechner nicht vor.",
   "weiter": [
     {
       "titel": "Alle Fertig-PCs nach Budget ansehen",

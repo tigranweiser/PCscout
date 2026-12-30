@@ -1,18 +1,20 @@
 {
   "typ": "redaktion",
-  "titel": "Tastaturen für Fortnite – 60 % oder TKL für Builds?",
-  "h1": "Tastaturen für Fortnite im Vergleich – 60 % oder TKL?",
-  "beschreibung": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
-  "einleitung": "Fünf Tastaturen für Fortnite im Vergleich. Finde das passende Layout für deine Build-Binds, schnelle Edits und ausreichend Mausplatz.",
+  "titel": "Welche Tastatur für Fortnite? Was nutzen die Pros 2027?",
+  "h1": "Welche Tastatur für Fortnite? 60 % oder TKL im Vergleich",
+  "beschreibung": "Fünf Tastaturen für Fortnite im Vergleich. Was bringt die Razer Mini? Mit Build-Binds zum Ausprobieren und Tipps für Rapid Trigger und schnelle Edits.",
+  "einleitung": "Die Razer Mini ist 6,5 cm schmaler als die TKL. Baust du dein Dach mit F4, fehlt dir die F-Reihe.",
   "kurztitel": "Tastaturen für Fortnite",
-  "teaser": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
+  "teaser": "F1 bis F4 zum Bauen oder mehr Platz für die Maus? Teste zwei Belegungen für Fortnite, bevor du eine neue Tastatur kaufst.",
   "reihenfolge": 1,
   "bild": {
-    "src": "/assets/img/beitrag/gaming-tastaturen-fortnite.webp",
-    "klein": "/assets/img/beitrag/gaming-tastaturen-fortnite-karte.webp",
-    "breite": 1200,
-    "hoehe": 675,
-    "alt": "Wooting 80HE+"
+    "src": "/assets/img/beitrag/fortnite-tastatur.webp",
+    "klein": "/assets/img/beitrag/fortnite-tastatur-karte.webp",
+    "breite": 1536,
+    "hoehe": 1024,
+    "alt": "Kompakte Gaming-Tastatur mit vier türkisfarbenen Tasten und einer Maus",
+    "motiv": "szene",
+    "legende": "KI-Symbolbild"
   },
   "auswahl": [
     {
@@ -37,9 +39,20 @@
     "spiel": "Fortnite",
     "quellen": [
       "https://prosettings.net/guides/fortnite-keyboard/",
+      "https://prosettings.net/players/clix/",
+      "https://prosettings.net/players/pulga/",
+      "https://store.epicgames.com/news/fortnite-on-pc-best-settings-for-competitive-play-in-2026?lang=de",
+      "https://www.fortnite.com/competitive/rules-guidelines/rules-library/fortnite-global-championship-2026-official-rules",
       "https://wooting.io/wooting-80he-plus",
-      "https://www.razer.com/de-de/gaming-keyboards/Razer-Huntsman-V3-Pro-Mini/RZ03-04990400-R3G1"
+      "https://wooting.io/post/wooting-80he-vs-80he-and-what-actually-changed",
+      "https://www.razer.com/de-de/gaming-keyboards/Razer-Huntsman-V3-Pro-Mini/RZ03-04990400-R3G1",
+      "https://www.razer.com/de-de/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless/RZ03-04980400-R3G1",
+      "https://geizhals.de/razer-huntsman-v3-pro-mini-rz03-04990400-r3g1-a3026695.html",
+      "https://geizhals.de/razer-huntsman-v3-pro-tenkeyless-rz03-04980400-r3g1-a3026691.html",
+      "https://steelseries.com/de-de/gaming-keyboards/apex-pro-gen-3?color=steel&connectivityType=wired&keyboardLanguage=german&keyboardSize=tkl",
+      "https://geizhals.de/hp-hyperx-alloy-origins-core-hx-kb7rdx-de-a2671770.html"
     ],
-    "werkzeug": false
+    "werkzeug": false,
+    "aktualisiert": "2026-12-30"
   }
 }

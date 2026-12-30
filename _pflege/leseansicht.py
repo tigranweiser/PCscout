@@ -123,7 +123,10 @@ def beitrag(item, body, foto, klassen='', legende='', zeit=None):
         body=re.sub(r'(?<=>)[^<]+(?=<)',lambda m:typografie(m[0]),body)
     body=formatieren(body)
     cover='foto'
-    if re.search(r'(?:komponenten/|aw2524hf\.jpg|gaming-(?:mauspad|tastaturen|headsets|monitore)-|geschenke-fuer-streamer|beste-webcams-zum-streamen)',foto):
+    if item.get('bild',{}).get('motiv') == 'szene':
+        cover='szene'
+        legende=q(item['bild'].get('legende',''))
+    elif re.search(r'(?:komponenten/|aw2524hf\.jpg|gaming-(?:mauspad|tastaturen|headsets|monitore)-|geschenke-fuer-streamer|beste-webcams-zum-streamen)',foto):
         cover='produkt'
     elif 'titelfoto.webp' in foto:
         cover='sport'
