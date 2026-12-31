@@ -274,7 +274,6 @@ a:hover .guide-more .icon, a.text-link:hover .icon { transform:translateX(3px); 
 .bread a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #b3b8b0; }
 .guides-page .page-intro { max-width: none; position: relative; }
 .guide-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 0 0 19px; }
-.guide-count { font: 12px/1.5 var(--mono); color: var(--muted); }
 .mag-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(15px,1.7vw,26px); }
 .guide-card a { display: flex; flex-direction: column; height: 100%; }
 .guide-card h2,.guide-card h3 { margin: 7px 0 10px; color: inherit; font-size: clamp(21px,1.75vw,28px); font-weight: 665; letter-spacing: -.047em; line-height: 1.13; }

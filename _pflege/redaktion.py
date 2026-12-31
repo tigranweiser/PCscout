@@ -149,5 +149,4 @@ def ratgeber_uebersicht(site, items, foto, lokal):
     liste.update(numberOfItems=total, itemListElement=eintraege)
     daten = json.dumps(struktur, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c")
     text = text[:script.start(1)] + daten + text[script.end(1):]
-    return re.sub(r'(<span class="guide-count" aria-live="polite">)\d+ Artikel',
-                  rf'\g<1>{total} Artikel', text, count=1)
+    return text

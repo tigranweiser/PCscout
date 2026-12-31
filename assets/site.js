@@ -202,7 +202,6 @@
   if (guideControl) {
     const grid = guideControl.nextElementSibling;
     const buttons = [...guideControl.querySelectorAll('button[data-topic]')];
-    const count = guideControl.querySelector('.guide-count');
     function filterBy(button) {
       const topic = button.dataset.topic;
       const all = topic === 'alle';
@@ -212,7 +211,6 @@
         other.classList.toggle('selected',other === button);
         other.setAttribute('aria-pressed',String(other === button));
       });
-      count.textContent = [...grid.children].filter(card => !card.hidden).length + ' Artikel';
     }
     for (const button of buttons) button.addEventListener('click', () => {
       filterBy(button);
