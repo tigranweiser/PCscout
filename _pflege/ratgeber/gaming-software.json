@@ -1,0 +1,49 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Gaming-Software für den PC – welche Tools lohnen sich?",
+  "h1": "Welche Gaming-Software brauchst du wirklich?",
+  "beschreibung": "Welche Software braucht dein Gaming-PC? So findest du die Ursache für Ruckler, misst deinen Ping in Fortnite und entscheidest, ob sich ExitLag oder reWASD lohnt.",
+  "einleitung": "Dein Spiel ruckelt trotz 120 FPS? So findest du heraus, woran es liegt und welche Tools dir wirklich helfen.",
+  "kurztitel": "Gaming-Software",
+  "kartentitel": "Welche Gaming-Software brauchst du wirklich?",
+  "teaser": "Was hilft, wenn das Bild stockt, die Maus träge reagiert oder der Ping mitten im Match in die Höhe schießt?",
+  "reihenfolge": -4,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-software.webp",
+    "klein": "/assets/img/beitrag/gaming-software-karte.webp",
+    "breite": 1536,
+    "hoehe": 1024,
+    "alt": "Rennspiel mit einer Spitze im Frametime-Verlauf auf dem Monitor, davor Tastatur, Maus und Controller",
+    "motiv": "szene",
+    "legende": "KI-Symbolbild"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-software.tpl",
+    "quellen": [
+      "https://store.epicgames.com/download?lang=de",
+      "https://support.microsoft.com/de-de/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers",
+      "https://help.steampowered.com/de/faqs/view/3462-CD4C-36BD-5767",
+      "https://www.capframex.com/features",
+      "https://www.nvidia.com/de-de/geforce/technologies/reflex/",
+      "https://www.amd.com/de/products/software/adrenalin/radeon-software-anti-lag.html",
+      "https://www.computerbase.de/artikel/grafikkarten/counter-strike-2-amd-anti-lag-2-vs-nvidia-reflex-latenz-benchmark-test.88268/",
+      "https://www.epicgames.com/help/c-34254770/c-38015632/a23914081?lang=de",
+      "https://www.epicgames.com/help/c-34254770/c-0/a22355516?lang=de",
+      "https://www.exitlag.com/blog/packet-loss-test-how-to-run-and-fix-it/",
+      "https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay",
+      "https://help.rewasd.com/first-launch.html",
+      "https://help.rewasd.com/basic-functions/advanced-mouse-settings.html",
+      "https://partner.steamgames.com/doc/features/steam_controller/concepts?l=german",
+      "https://support.activision.com/de/articles/call-of-duty-security-and-enforcement-policy",
+      "https://support.discord.com/hc/de/articles/360020641332-Mikrofon-Test",
+      "https://help.steampowered.com/de/faqs/view/23B7-49AD-4A28-9590",
+      "https://obsproject.com/kb/game-capture-source"
+    ],
+    "datum": "2027-01-01",
+    "kategorie": "Software",
+    "frametime_demo": true
+  }
+}

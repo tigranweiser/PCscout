@@ -429,6 +429,8 @@ def layout(route, titel, beschreibung, crumbs, inhalt, ogbild, item=None, liste=
     if 'pc-pilot' in inhalt or 'pc-reading' in inhalt:
         seitenstil += '<link rel="stylesheet" href="/assets/einstieg.css">'
         script += '<script src="/assets/einstieg.js" defer></script>'
+    if item and item.get("redaktion", {}).get("frametime_demo"):
+        seitenstil += '<link rel="stylesheet" href="/assets/gaming-software.css">'
     text = Template(vorlage('seite')).substitute(titel=Q(titel+' | PCScout'),beschreibung=Q(beschreibung),canonical=absolute,
         html_titel=Q((html_titel or titel)+' | PCScout'),
         ogtyp='article' if item else 'website',ogbild=ORIGIN+ogbild,schema=schema,route=route,
