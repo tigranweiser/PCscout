@@ -18,6 +18,7 @@ from mausgroesse import groessenvergleich, masswert
 import esport
 import redaktion
 import leseansicht
+import studio
 
 PFLEGE = Path(__file__).resolve().parent
 SITE = PFLEGE.parent
@@ -594,33 +595,7 @@ def bauen():
         pages[redaktion.RATGEBER] = redaktion.ratgeber_uebersicht(
             SITE, ratgeber, lambda item: hero_bild(item, katalog, redaktion.RATGEBER, card=True), lokal
         )
-    feature = ''.join(karte(it,products[it['kategorie']],'/') for it in highlights)
-    home_section = ('<section class="cmp-home"><div class="wrap block"><div class="sect-head"><div><h2>Vergleiche</h2></div>'
-                    '<a href="/vergleiche/" class="text-link">Alle Vergleiche</a></div><div class="cmp-collection">'+feature
-                    +'</div></div></section>')
-    home = legacy.pop('/')
-    begin, end = '<!-- pcscout:vergleiche-start -->', '<!-- /pcscout:vergleiche-start -->'
-    if home.count(begin)!=1 or home.count(end)!=1:
-        raise ValueError('Vergleichsbereich in index.html fehlt.')
-    home = home.split(begin)[0] + begin + '\n' + lokal(home_section,'/') + '\n' + end + home.split(end)[1]
-    if start.get('ratgeber'):
-        nach_slug = {item['route'].strip('/').split('/')[-1]:item for item in ratgeber}
-        karten = []
-        for slug in start['ratgeber']:
-            item = nach_slug[slug]
-            foto = hero_bild(item, {}, '/', card=True)
-            karten.append(
-                f'<article class="guide-card" data-topic="{Q(item["thema"])}"><a href="{Q(item["route"])}">'
-                f'<div class="guide-pic">{foto}</div><div class="guide-text">'
-                f'<span class="store">{Q(item["redaktion"].get("kategorie","Ratgeber"))}</span>'
-                f'<h3>{Q(item["kartentitel"])}</h3><p>{Q(item["teaser"])}</p>'
-                '<span class="guide-more">Artikel lesen <span aria-hidden="true">→</span></span></div></a></article>'
-            )
-        startmark = '<!-- pcscout:ratgeber-start -->'
-        endmark = '<!-- /pcscout:ratgeber-start -->'
-        if home.count(startmark)!=1 or home.count(endmark)!=1:
-            raise ValueError('Ratgeber-Bereich in index.html fehlt.')
-        home = home.split(startmark)[0]+startmark+lokal(''.join(karten),'/')+endmark+home.split(endmark)[1]
+    home = studio.startseite(lesen,lokal,ORIGIN,start,ratgeber,highlights,products,hero_bild)
     xml = sitemap(set(pages) | set(legacy))
     aktualisierte_vergleiche = [it for it in articles.values() if it.get('redaktion',{}).get('aktualisiert')]
     for eintrag in [*ratgeber, *aktualisierte_vergleiche]:
@@ -631,6 +606,7 @@ def bauen():
             xml = re.sub(re.escape(loc) + r'(?:\s*<lastmod>[^<]+</lastmod>)?',
                          loc + f'<lastmod>{datum}</lastmod>',xml)
     dateien = {pfad(route): output for route, output in {**legacy, **pages, '/': home}.items()}
+    atomic_write(SITE/'assets/studio-suche.js',studio.suche(xml,dateien,pfad,ORIGIN))
     versionen = {datei.name: sha256(datei.read_bytes()).hexdigest()[:12]
                  for datei in (SITE/'assets').iterdir() if datei.suffix in ('.css', '.js')}
     for datei in set(dateien).union(SITE.rglob('index.html'), [SITE/'404.html']):
@@ -641,6 +617,8 @@ def bauen():
         elif 'class="wrap basic pc-reading"' in output:
             route = '/'+datei.relative_to(SITE).as_posix().removesuffix('index.html')
             output = leseansicht.infoseite(output,route)
+        route = '/'+datei.relative_to(SITE).as_posix().removesuffix('index.html')
+        output = studio.rahmen(output, route, lokal)
         atomic_write(datei, mit_assetversion(output, versionen))
     atomic_write(SITE/'sitemap.xml',xml)
     print(f'{len(articles)} redaktionelle Vergleiche und {len(ratgeber)} neue Ratgeber.')

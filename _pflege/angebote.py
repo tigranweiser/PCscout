@@ -24,14 +24,6 @@ BUCH = ('<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" st
         '<path d="M3 5c3-1 6-.5 9 1.5C15 4.5 18 4 21 5v14c-3-1-6-.5-9 1.5C9 18.5 6 18 3 19Zm9 2v13"/></svg>')
 
 
-def slot(html, k, value):
-    start = '<!-- pcscout:angebot-'+k+' -->'
-    end = '<!-- /pcscout:angebot-'+k+' -->'
-    if html.count(start)!=1 or html.count(end)!=1:
-        raise ValueError('Vorlage enthält keinen eindeutigen Bereich: '+k)
-    return html.split(start)[0]+start+value+end+html.split(end)[1]
-
-
 def geld(p):
     """Gerundeter Budgetrichtwert, kein vom Händler übernommener Angebotspreis."""
     return 'ab ca. ' + format(p['budget_ab_euro'], ',d').replace(',', '.') + ' €'
@@ -77,24 +69,56 @@ def preiszeile(p):
     return '<span>ab ca.</span> ' + q(geld(p).removeprefix('ab ca. '))
 
 
-def karten(group, items, startseite=False):
+# Die drei freigestellten Gehäuse der Wochenserie stehen im selben Bild.
+REIHE = {
+    'cybertitan-turbo-rx-7600': 0,
+    'shinobee-8690-rx-9060-xt': 50,
+    'megaport-falcon-408-de-rtx-5070': 100,
+}
+
+
+def symbol(icon):
+    return f'<svg class="st-ic" aria-hidden="true"><use href="#i-{icon}"/></svg>'
+
+
+def kartenbild(key, p):
+    if key in REIHE:
+        return f'<span aria-hidden="true" class="studio-pc" style="--at:{REIHE[key]}%"></span>'
+    return (f'<img src="{q(p["kartenbild"])}" alt="" width="{p["breite"]}" height="{p["hoehe"]}" '
+            'loading="lazy" decoding="async">')
+
+
+def kurzinfo(group, p):
+    if group == PCS:
+        ram, ssd = p['stichworte'][:2]
+        speicher = ram.split(' GB')[0] + ' GB RAM · ' + ssd
+        zeilen = [('gpu', p['karte']['GPU']), ('cpu', p['karte']['CPU']), ('ram', speicher)]
+    else:
+        icon = {'grafikkarten':'gpu', 'arbeitsspeicher':'ram', 'ssds':'ssd'}[p['kategorie']]
+        zeilen = [(icon, p['details'])]
+    def merkmal(icon):
+        if icon != 'ssd':
+            return symbol(icon)
+        return ('<svg class="st-ic" viewBox="0 0 24 24" aria-hidden="true">'
+                '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="6" cy="12" r="1.5"/>'
+                '<path d="M11 10h6v4h-6zM20 9v6"/></svg>')
+    return ''.join(f'<span>{merkmal(icon)}{q(wert)}</span>' for icon,wert in zeilen)
+
+
+def karten(group, items):
     """Daten für Kopf, Kurzinfo und die aufklappbare Ausstattung aus einem Modell lesen."""
     if not items:
         return '<p class="empty">Für diese Auswahl liegt in dieser Ausgabe kein geprüftes Angebot vor.</p>'
     auswahl = dict(items)
-    titel = 'h3' if startseite else 'h2'
     cards = []
     for key, p in items:
         if group == PCS:
             ram, ssd = p['stichworte'][:2]
-            kurz = [p['karte']['GPU'].split(' · ')[0], p['karte']['CPU'], ram.split(' GB')[0] + ' GB RAM']
             daten = [*p['karte'].items(), ('RAM', ram), ('SSD', ssd.removesuffix(' SSD')),
                      ('System', p['merkmale'].get('Betriebssystem', 'Keine Angabe'))]
         else:
-            kurz = p['details'].split(' · ')
             daten = list(p['merkmale'].items())
         zeilen = ''.join(f'<div><dt>{q(k)}</dt><dd>{q(v)}</dd></div>' for k, v in daten)
-        fakten = ' <i aria-hidden="true">·</i> '.join(f'<span>{q(s)}</span>' for s in kurz)
         hinweis = kartenhinweis(p, auswahl)
         text = f'<p>{q(hinweis)}</p>' if hinweis else ''
         name = q(p['kurz'])
@@ -103,13 +127,13 @@ def karten(group, items, startseite=False):
         cards.append(
             f'<div class="choice-slot" data-card data-price="{p["budget_ab_euro"]}"><article class="choice">'
             f'<a class="photo" href="{url}" aria-label="{name} ansehen" tabindex="-1">'
-            f'<img src="{q(p["kartenbild"])}" alt="" width="{p["breite"]}" height="{p["hoehe"]}" loading="lazy" decoding="async">'
+            f'{kartenbild(key, p)}'
             '<small>Symbolbild</small></a>'
-            f'<div class="summary"><div class="role">{rolle}</div><{titel}><a href="{url}">{name}</a></{titel}>'
+            f'<div class="summary"><div class="role">{rolle}</div><h2><a href="{url}">{name}</a></h2>'
             f'<div class="price-line">{preiszeile(p)}</div></div>'
-            f'<div class="why"><div class="basics">{fakten}</div>{text}</div>'
+            f'<div class="why"><div class="basics">{kurzinfo(group, p)}</div>{text}</div>'
             f'<div class="rowend"><details><summary>Ausstattung<span class="sr"> von {name}</span></summary>'
-            f'<dl>{zeilen}</dl></details><a class="gotopc" aria-label="Details zu {name}" href="{url}">Details</a></div>'
+            f'<dl>{zeilen}</dl></details><a class="gotopc" aria-label="Details zu {name}" href="{url}">Details{symbol("arrow")}</a></div>'
             '</article></div>')
     return ('<div class="choices" data-cards>' + ''.join(cards) + '</div>'
             '<p class="footnote">Die Preise sind gerundete Richtwerte. Den aktuellen Preis findest du beim Händler.</p>')
@@ -174,7 +198,7 @@ def platzcheck(data):
 def alternativlink(group,p,data):
     replacement=p.get('alternative')
     if not replacement or not data.get(replacement,{}).get('aktiv'):
-        return f'<a class="text-link" href="/{group}/">Aktuelle {GRUPPEN[group]} ansehen</a>'
+        return f'<a class="text-link" href="/{group}/">{symbol("grid")}Aktuelle {GRUPPEN[group]} ansehen</a>'
     ziel=f'/{group}/angebote/{replacement}/'
     name=q(data[replacement]["name"])
     if p['aktiv']:
@@ -194,7 +218,7 @@ def detail(group,p,data):
         a=p['angebot']
         akc=(f'<div class="price-line">{preiszeile(p)}</div>'
              f'<a class="btn btn-dark shop" href="{q(a["url"])}" rel="sponsored nofollow noopener" '
-             f'aria-label="Zum Angebot – {q(p["kurz"])} bei Amazon">Zum Angebot</a> <small class="affiliate">Werbelink</small>'
+             f'aria-label="Zum Angebot – {q(p["kurz"])} bei Amazon">Zum Angebot{symbol("arrow")}</a> <small class="affiliate">Werbelink</small>'
              f'<div class="offer-meta"><span>Gerundeter Richtwert. Den aktuellen Preis inklusive Versand siehst du bei Amazon.</span>'
              f'<span>{OFFENLEGUNG}</span></div>')
         captions='Symbolbild · Das Produkt kann abweichen.'
@@ -237,7 +261,7 @@ def detail(group,p,data):
             f'<h1>{model_title}</h1><p class="detail-sub">{q(details)}</p>{akc}</div></div>'
             f'<div class="detail-bottom"><section><h2>{q(heading)}</h2>{intro}{nextlink}</section>'
             f'<section><h2>Ausstattung im Überblick</h2><dl class="fact-list">{facts}</dl>'
-            f'<a class="text-link" href="/{group}/{p["kategorie"]}/">{back} ansehen</a></section></div></div>')
+            f'<a class="text-link" href="/{group}/{p["kategorie"]}/">{symbol("grid")}{back} ansehen</a></section></div></div>')
 
 
 def beratung(group,sub,cfg,data):
@@ -269,7 +293,7 @@ def beratung(group,sub,cfg,data):
             +'<p class="comparison-method">Wir vergleichen die angegebenen technischen Daten. Eigene Leistungsmessungen liegen uns für diese Auswahl nicht vor. '
              '<a href="/so-vergleichen-wir/">So vergleicht PCScout</a>.</p></div>'
             f'<aside class="related-line">{BUCH}<div><span class="store">Passender Ratgeber</span>'
-            f'<a href="/ratgeber/{guide}/" class="text-link">{q(label)}</a></div></aside>')
+            f'<a href="/ratgeber/{guide}/" class="text-link">{q(label)} {symbol("arrow")}</a></div></aside>')
 
 
 def validieren(group,data,site,registry):
@@ -329,7 +353,6 @@ def wochenliste(home, items, origin):
 
 
 def produktseiten(site,lesen,lokal,layout,origin):
-    week=lesen('angebote/wochenansicht.json')
     registry=lesen('angebote/redaktionsstand.json')
     themes=lesen('angebote/seiten.json')
     output={}
@@ -391,20 +414,4 @@ def produktseiten(site,lesen,lokal,layout,origin):
             output[route]=layout(route,p['seo_titel'],p['seo_beschreibung'],crumbs,detail(group,p,data),p['bild'],item={'typ':'angebot'},
                                  seitenstil='<link rel="stylesheet" href="/assets/produktkarten.css">' +
                                             ('<link rel="stylesheet" href="/assets/kaufhilfe.css">' if p.get('vergleich') else ''))
-        if group!=PCS:
-            continue
-        home=(site/'index.html').read_text(encoding='utf-8')
-        keys=list(dict.fromkeys([k for k in week["woche"] if k in active]+list(active)))[:3]
-        wochen_pcs = [(k,data[k]) for k in keys]
-        home=slot(home,'liste',lokal(karten(group,wochen_pcs,startseite=True),'/'))
-        home=wochenliste(home,wochen_pcs,origin)
-        primary=week['fokus'] if week['fokus'] in active else next(iter(keys),None)
-        feature = '<picture><source media="(max-width: 640px)" srcset="assets/img/hero-small.webp"></source><img src="assets/img/hero.webp" height="800" width="1200" alt="Schwarzer Gaming-Tower mit Glaswand und limettengrün beleuchteten Lüftern" fetchpriority="high"></picture>'
-        if primary:
-            pick = data[primary]
-            feature = (f'<a class="focus-config" href="/gaming-pcs/angebote/{primary}/" '
-                       f'aria-label="Zum Wochenmodell {q(pick["kurz"])} (Symbolbild)">{feature}</a>')
-        home=slot(home,'fokus',lokal(feature,'/'))
-        home=slot(home,'filter',lokal(kartenfilter(PCS),'/'))
-        output['/']=home
     return output

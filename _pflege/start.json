@@ -12,5 +12,28 @@
     "gaming-pc-144-oder-240-fps",
     "gaming-pc-unter-800-euro",
     "rtx-5060-oder-rx-7600-fertig-pc"
-  ]
+  ],
+  "aufmacher": "gaming-pc-144-oder-240-fps",
+  "kurztexte": {
+    "gaming-pc-komplettset-1000-euro": {
+      "titel": "Ein ganzes Gaming-Setup für 1.000 €",
+      "text": "So viel bleibt für den PC, wenn Monitor, Maus und Tastatur ins Budget müssen.",
+      "rubrik": "Komplettset"
+    },
+    "gaming-pc-144-oder-240-fps": {
+      "titel": "144 oder 240 FPS?",
+      "text": "Welche CPU und Grafikkarte brauchst du für CS2, Fortnite und Valorant?",
+      "link": "Zum FPS-Ratgeber"
+    },
+    "gaming-pc-unter-800-euro": {
+      "titel": "Was ist für 800 € drin?",
+      "text": "Was die RTX 3050 in Full HD schafft und worauf du beim Kauf achten solltest.",
+      "rubrik": "Kaufberatung"
+    },
+    "rtx-5060-oder-rx-7600-fertig-pc": {
+      "titel": "RTX 5060 oder RX 7600?",
+      "text": "Drei Spiele im Vergleich. Rechne nach, ob sich der Aufpreis im Fertig-PC lohnt.",
+      "rubrik": "Grafikkarten"
+    }
+  }
 }

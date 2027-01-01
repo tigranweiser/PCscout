@@ -1,0 +1,6 @@
+<footer class="studio-footer"><div class="wrap st-foot"><a class="st-logo" href="/" aria-label="PCScout – Startseite"><svg class="st-mark" aria-hidden="true" viewbox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" rx="9" fill="#cdff45"></rect><g stroke="#162012" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M29.7 21.3a10.6 10.6 0 1 1-11-11.8"></path><path d="M25.1 21.4a5.9 5.9 0 1 1-6-7"></path><path d="m20 20 10.6-10.6m-6 .1 5.9-.1-.1 5.9"></path></g></svg><span>PC<span class="st-light">Scout</span></span></a>
+<nav aria-label="Weitere Informationen"><a href="/so-vergleichen-wir/">So vergleichen wir</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></nav>
+</div></footer>
+<dialog id="st-lookup" aria-labelledby="st-search-title"><form method="dialog" class="st-dialogtop"><h2 id="st-search-title">PCScout durchsuchen</h2><button class="st-button" aria-label="Suche schließen">$ende</button></form>
+<label class="st-query">$suche<input type="search" autocomplete="off" placeholder="Modell, Spiel oder Thema" aria-label="Suchbegriff" autofocus></label>
+<div class="st-results" aria-label="Suchergebnisse"></div><span class="sr" role="status"></span></dialog>

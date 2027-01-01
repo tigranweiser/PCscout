@@ -10,6 +10,7 @@
   const pages = new Map([...main.querySelectorAll('.offline-view')].map(page => [page.id, page]));
   const navItems = menu ? [...menu.querySelectorAll('a')] : [];
   const mediaSmall = window.matchMedia('(max-width: 680px)');
+  const narrowMenu = window.matchMedia('(max-width: 860px)');
   let activeRoute;
   let articleHeadings = [];
   let chapterLinks = [];
@@ -33,7 +34,7 @@
     const actions = toggle.closest('.mast-actions');
     function placeMenu() {
       if (!actions) return;
-      const small = mediaSmall.matches;
+      const small = narrowMenu.matches;
       if (small === (actions.nextElementSibling === menu)) return;
       setMenu(false);
       if (small) actions.after(menu);

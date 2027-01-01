@@ -1,0 +1,221 @@
+/* Studio – Leseansicht für Ratgeber und Vergleiche */
+@media screen {
+  .wrap.mouse-page.pc-pilot {
+    --edge:#dde1e5; --es-line:var(--edge); --rule:var(--edge);
+    --copy:#30363d; --soft:#535c64; --muted:var(--soft); --link:#215c42;
+    --kopf:#090a0d; --pine:#16191d; --spring:#ccff49;
+    --read:60ch; --body:clamp(1.05rem,1.3vw,1.125rem);
+    --radius:16px; --panel-radius:var(--radius); --panel-line:var(--edge);
+    --panel-line-active:#bbc4c9; --panel-shadow:none; --panel-shadow-hover:0 10px 24px #1724330b;
+    --pad-card:clamp(17px,1.8vw,26px);
+    --ease:cubic-bezier(.17,.8,.24,1);
+    color:#131617; max-width:1200px;
+  }
+  /* Das Titelbild darf weiter laufen als die eigentliche Lesespalte. */
+  @media(min-width:1000px){
+    body:has(.pc-pilot) #inhalt>.wrap:first-child,.wrap.mouse-page.pc-pilot {
+      width:min(1200px,calc(100% - clamp(64px,11vw,190px)));
+    }
+    .pc-pilot .pc-layout {
+      max-width:1140px;margin-inline:auto;gap:clamp(38px,5.75vw,94px);
+      grid-template-columns:minmax(0,766px) minmax(232px,1fr);
+    }
+    :is(.pc-pilot,.pc-reading) .article-index {
+      --rail:#d3d9dc; --spot:#cdff49; --selected:#23593f;
+      border:1px solid #dfe3e6; border-radius:16px; background:white;
+      padding:20px clamp(15px,1.6vw,24px);top:calc(var(--bar) + 22px);
+    }
+    :is(.pc-pilot,.pc-reading) .article-index-heading {
+      margin:0 0 9px;font-size:1.04rem;line-height:1.3;letter-spacing:-.034em;color:#131617;
+    }
+    :is(.pc-pilot,.pc-reading) .article-index-links {
+      --axis:7px;max-height:calc(100vh - var(--bar) - 114px);
+      max-height:calc(100dvh - var(--bar) - 114px);scrollbar-color:#ccd2d6 transparent;
+    }
+    :is(.pc-pilot,.pc-reading) .article-index-links a {font-size:.89rem;min-height:40px;padding-block:8px;letter-spacing:-.018em}
+    :is(.pc-pilot,.pc-reading) .article-index-links a:not([aria-current]):not(:hover){color:#535c64}
+    :is(.pc-pilot,.pc-reading) .article-index-dot {box-shadow:0 0 0 2px white}
+  }
+  .pc-pilot .pilot-head {
+    border-radius:var(--radius);min-height:clamp(335px,27vw,400px);
+    padding:clamp(30px,3.55vw,52px);margin-bottom:clamp(36px,3.4vw,54px);
+  }
+  .pc-pilot .pilot-head .pilot-intro h1 {
+    font-size:clamp(2.34rem,3.83vw,3.5rem);line-height:1.055;
+    font-weight:680;letter-spacing:-.057em;color:white;text-wrap:balance;
+  }
+  .pc-pilot .pilot-head.lang .pilot-intro h1 {font-size:clamp(2.08rem,3.25vw,3rem);line-height:1.09;letter-spacing:-.05em}
+  .pc-pilot .pilot-intro>p {
+    font-weight:440;line-height:1.55;letter-spacing:-.018em;color:#d9dce1;
+    text-wrap:balance;max-width:48ch;font-size:clamp(1.025rem,1.3vw,1.165rem);
+  }
+  .pc-pilot .pilot-meta {color:#bac0c7;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .pc-pilot .pilot-meta a,.pc-pilot .pilot-head .pc-jump:not([hidden]){color:var(--spring)}
+  .pc-pilot .pilot-head figure {width:53%;overflow:hidden}
+  .pc-pilot .pilot-head:is(.bild-foto,.bild-sport,.bild-turm,.bild-panorama,.bild-szene,.bild-produkt) figure::before {
+    background:linear-gradient(90deg,var(--kopf) 0%,#090a0df7 8%,#090a0dcc 17%,#090a0d6b 29%,#090a0d13 42%,transparent 51%);
+  }
+  .pc-pilot .pilot-head.bild-produkt figure{background:radial-gradient(ellipse at 70% 43%,#f8faff,#e0e5ef);padding-left:11%}
+  .pc-pilot .pilot-head.bild-produkt figure::before {
+    background:linear-gradient(90deg,var(--kopf),#090a0df7 8%,#090a0dba 18%,#090a0d52 29%,transparent 43%);
+  }
+  .pc-pilot .pilot-head.bild-turm figure{background:#0d120e}
+  .pc-pilot .pilot-head.bild-turm figure img{object-fit:contain}
+  .pc-pilot .pilot-head figcaption{font-size:.7rem;letter-spacing:0}
+  .pc-pilot .pilot-head:not(.bild-produkt) figcaption {
+    padding:5px 9px;border-radius:6px;color:white;background:#090a0dbd;
+    text-shadow:none;
+  }
+  .pc-pilot .pilot-head.bild-szene figure::after {display:none}
+
+  /* Lesetypografie und Empfehlungen */
+  .pc-pilot .gear-prose {
+    color:var(--copy);font-weight:425;line-height:1.67;letter-spacing:-.015em;
+  }
+  .pc-pilot .gear-prose > h2,
+  .pc-pilot .gear-prose :is(.mouse-section,.mouse-size,section:not([class]),.faq)>h2 {
+    color:#131617;font-size:clamp(1.625rem,2.4vw,2.18rem);line-height:1.14;
+    font-weight:675;letter-spacing:-.048em;text-wrap:pretty;
+  }
+  .pc-pilot .gear-prose :is(h3,h4) {color:#15181c;font-weight:656;letter-spacing:-.03em}
+  .pc-pilot .gear-prose :is(.ep-pair,.ep-spec,.ep-parts,.gear-product-copy,.mouse-section,.guide-duo) strong,
+  .pc-pilot .gear-prose>p strong {color:#16191c;font-weight:655}
+  .pc-pilot .gear-prose p a:not(.btn) {text-decoration-color:#8fafa2}
+  .pc-pilot .gear-prose :is(.quick,.ep-spec,.ep-pair section,.guide-duo>section,.es-plot,.es-model,.es-extra,.gear-product,.mouse-model,.ms-panel,.mouse-finder,.hardware-tool,.ssd-planner,.pc-tool,.screen-demo) {
+    border:1px solid var(--edge);background:#fff;box-shadow:none;border-radius:var(--radius)
+  }
+  .pc-pilot .gear-prose :is(.quick,.ep-spec){padding:var(--pad-card)}
+  .pc-pilot .gear-prose :is(.ep-pair,.guide-duo) {gap:clamp(12px,1.2vw,18px)}
+  .pc-pilot .ep-pair h3 svg {background:var(--spring);stroke:var(--ink);border-radius:7px;padding:2px}
+  .pc-pilot .ep-pair section+section svg {background:#e8ecf1}
+  .pc-pilot .ep-pair section p {color:#454b52;font-size:1rem}
+  .pc-pilot .gear-prose>.fact,.pc-pilot .gear-prose .ep-note {
+    background:#eaf1ed;border-left:3px solid #387554;padding:16px 21px;border-radius:0 11px 11px 0
+  }
+  .pc-pilot .guide-duo>section {padding:clamp(14px,1.45vw,22px)}
+  .pc-pilot .guide-duo dl>div:last-child {padding-bottom:0;border-bottom:0}
+  .pc-pilot .guide-duo dl>div {gap:.4rem;font-size:.88rem}
+  .pc-pilot .gear-prose a.ep-next {color:#131617;background:white}
+  .pc-pilot .gear-prose :is(.ep-next img,.gear-product-image,.mouse-model .mouse-model-art) {border-radius:10px}
+  .pc-pilot .gear-prose :is(.gear-product-image,.mouse-model .mouse-model-art,.es-picture[data-freigestellt]) {background:#eef1f6}
+  .pc-pilot .gear-prose :is(.gear-product-copy,.mouse-model-copy,.es-model-title) h3 {
+    font-size:clamp(1.32rem,1.88vw,1.675rem);line-height:1.14;letter-spacing:-.045em;
+  }
+  .pc-pilot .gear-prose :is(.gear-product-copy,.mouse-model-copy,.es-model-title) :is(.model,.cmp-label) {
+    color:#276044;font-weight:638;letter-spacing:-.01em;
+  }
+  .pc-pilot .gear-prose :is(.mouse-model-copy,.es-model-title) .cmp-label::before,.pc-pilot .gear-product-copy .tag::before {display:none}
+  .pc-pilot .gear-prose .mouse-buy .btn-shop,.pc-pilot .gear-prose a.ep-link {
+    background:#131617;color:white;border:0;border-radius:9px;min-height:45px;padding:11px 17px;
+    font-size:.92rem;font-weight:620;letter-spacing:-.018em;gap:13px;
+    transition:background .22s,color .22s;
+  }
+  .pc-pilot .gear-prose .mouse-buy .btn-shop svg {color:var(--spring)}
+  .pc-pilot.es-page .es-plot-row a {color:#1b2226;text-decoration-color:#afbac1}
+  .pc-pilot .es-plot .es-track {background:#eef0f3}
+  .pc-pilot .es-bars li .es-track i {background:#65977a}
+  .pc-pilot .es-bars li:first-child .es-track i {background:#215c42}
+  .pc-pilot .es-pros li {background:#f4f6f7;border:0;border-radius:6px;padding:.3rem .55rem}
+  @media(min-width:621px) {
+    .pc-pilot.es-page .es-model {
+      --es-pad:clamp(18px,2vw,26px);
+      grid-template-areas:"photo title" "photo detail" "pros pros";
+      grid-template-columns:minmax(0,35%) minmax(0,1fr);
+      grid-template-rows:auto 1fr auto;
+    }
+    .pc-pilot.es-page .es-model .es-picture {
+      margin:var(--es-pad) 0 var(--es-pad) var(--es-pad);
+      border-radius:11px;height:auto;min-height:0;align-self:start;aspect-ratio:1/1.17;
+    }
+    .pc-pilot.es-page .es-model-body {border:0;padding-top:5px}
+    .pc-pilot.es-page .es-pros {
+      display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;
+      border:0;border-top:1px solid var(--edge);padding:16px var(--es-pad);
+    }
+    .pc-pilot.es-page .es-pros h4 {margin:0}
+  }
+
+  /* Tabellen mit freistehender Beschriftung und durchgehenden Zeilen */
+  .pc-pilot .gear-prose .pc-table-wrap {background:transparent;overflow-x:auto}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) {
+    border-collapse:separate;border-spacing:0;letter-spacing:-.015em;color:#30363d;
+    background:white;border:1px solid var(--edge);border-radius:14px;overflow:visible;
+  }
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) caption {
+    letter-spacing:-.032em;color:#131617;font-weight:650;line-height:1.3;
+  }
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) thead th {
+    background:#e9ecf0;color:#333b41;border-top:0;font-weight:604;letter-spacing:-.012em;
+  }
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) thead th:first-child {border-top-left-radius:13px}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) thead th:last-child {border-top-right-radius:13px}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) :is(tbody,tfoot) tr:last-child>*:first-child {border-bottom-left-radius:13px}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) :is(tbody,tfoot) tr:last-child>*:last-child {border-bottom-right-radius:13px}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) tbody tr+tr > * {border-top:0}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) tbody tr:last-child>*,
+  .pc-pilot .gear-prose .pc-bill tfoot :is(th,td) {border-bottom:0}
+  .pc-pilot .gear-prose :is(.ep-bench,.guide-table) tbody tr:hover {background:#f3f6f4}
+  .pc-pilot .gear-prose .pc-bill tfoot :is(th,td) {color:#1a3e2e;background:#e8f4ec}
+  /* Interaktive Werkzeuge */
+  .pc-pilot .gear-prose :is(.hardware-tool,.ssd-planner,.pc-tool,.screen-demo,.mouse-finder) {
+    --tool-ink:#131617;--tool-muted:#535c64;--tool-line:#d8dfe3;color:var(--copy)
+  }
+  .pc-pilot .gear-prose :is(.hardware-tool,.mouse-finder,.ssd-planner,.screen-demo) :is(button,input,select,label,fieldset) {border-color:#cdd4db}
+  .pc-pilot .gear-prose :is(.pc-input,.mouse-finder select,.storage-fields input,.fps-example-buttons button,.screen-demo label) {
+    color:#21272c;border-radius:9px
+  }
+  .pc-pilot .gear-prose :is(.fps-example-buttons button[aria-pressed=true],.screen-demo input:checked+label,.ms-presets button[aria-pressed=true]) {
+    background:#15191e;color:#fff;border-color:#15191e
+  }
+  .pc-pilot .gear-prose .fps-track {background:#e5e9f1}
+  .pc-pilot .gear-prose .fps-track>span {background:#576477}
+  .pc-pilot .gear-prose .fps-picked .fps-track>span {background:#286746}
+  .pc-pilot .gear-prose .fps-rate-top [data-fps-share] {background:#e7ebf1;color:#28303a}
+  .pc-pilot .gear-prose .fps-picked [data-fps-share] {background:#dff1d8;color:#19452d}
+  .pc-pilot .gear-prose .ms-presets {background:#eef1f4}
+  .pc-pilot .gear-prose .ms-field:not(.show-contours) {
+    --surface-left:#bbc2d5;--surface-middle:#e2e5f4;--surface-right:#aeb8cc
+  }
+  .pc-pilot .gear-prose .hardware-tool .tool-result {background:#eef4f1;color:#1a4933;border-color:#478160}
+  .pc-pilot .gear-prose .gs-frame {background:#10151a}
+  .pc-pilot .gear-prose .gs-choice {background:#272e35}
+  .pc-pilot .gear-prose .gs-result {background:#202a31}
+  .pc-pilot .gear-prose :is(.gs-pick,.gs-end,.gs-dome) {border-color:var(--edge);border-radius:var(--radius);background:white}
+  .pc-pilot .gear-prose .pc-output strong {color:var(--spring)}
+
+  @media(max-width:880px){
+    .pc-pilot .pilot-head {padding:0;min-height:0}
+    .pc-pilot .pilot-head figure {width:100%}
+    .pc-pilot .pilot-head:is(.bild-sport,.bild-foto,.bild-panorama,.bild-turm,.bild-szene,.bild-produkt) figure::before {
+      background:linear-gradient(180deg,var(--kopf),#090a0dcc 9%,#090a0d50 24%,transparent 40%)
+    }
+    .pc-pilot .pilot-head.bild-produkt figure {padding:clamp(34px,8.5vw,56px) 0 6px}
+  }
+  @media(max-width:740px) {
+    .wrap.mouse-page.pc-pilot {--body:1.03rem;--radius:14px}
+    .pc-pilot .pilot-head {margin-top:17px;margin-bottom:28px}
+    .pc-pilot .pilot-head .pilot-intro {padding:clamp(21px,5vw,34px) clamp(18px,5vw,34px) 5px}
+    .pc-pilot .pilot-head .pilot-intro h1 {font-size:clamp(1.55rem,7.85vw,2.6rem)}
+    .pc-pilot .pilot-head.lang .pilot-intro h1 {font-size:clamp(1.475rem,7.14vw,2.42rem)}
+    .pc-pilot .pilot-intro>p {font-size:1rem;line-height:1.5}
+    .pc-pilot .gear-prose > h2,
+    .pc-pilot .gear-prose :is(.mouse-section,.mouse-size,section:not([class]),.faq)>h2 {
+      font-size:clamp(1.5rem,6.45vw,1.8rem);line-height:1.16;
+    }
+    .pc-pilot .gear-prose :is(.gear-product-image,.mouse-model .mouse-model-art) {border-radius:0}
+  }
+  @media(hover:hover) and (pointer:fine) {
+    .pc-pilot .gear-prose :is(.mouse-buy .btn-shop,a.ep-link):hover {
+      background:var(--spring);color:#131617;transform:none;
+    }
+    .pc-pilot .gear-prose :is(.mouse-buy .btn-shop,a.ep-link):hover svg {color:#131617;stroke:currentColor}
+  }
+  @media(prefers-reduced-motion:no-preference) {
+    @keyframes studio-motiv {from{opacity:.76;scale:1.03} to{opacity:1;scale:1}}
+    .pc-pilot .pilot-head:not(.bild-produkt) figure img {animation:studio-motiv .72s var(--ease)}
+    .pc-pilot .gear-prose :is(.gear-product-image,.mouse-model-art,.es-picture) img {transition:scale .45s var(--ease)}
+    @media(hover:hover) and (pointer:fine) {
+      .pc-pilot .gear-prose :is(.gear-product,.mouse-model,.es-model):hover :is(.gear-product-image,.mouse-model-art,.es-picture) img {scale:1.035}
+    }
+  }
+}
